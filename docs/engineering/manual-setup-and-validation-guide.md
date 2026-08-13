@@ -31,31 +31,28 @@ Set-Location 'D:\2D_Game_new'
 
 Dấu hiệu thành công là hai script kết thúc với thông báo validation passed. Các script đọc cấu trúc repo, JSON, package pins, link, dependency asmdef, narrative graph/localization/outcome và code-policy regex; .NET SDK compile syntax pure Farming/Fishing/LiveOpsProgression/Narrative Domain. Chúng không refresh/compile Unity project và không chạy NUnit/scene/game.
 
-## 2A. Git baseline, DOTween intake và hai Codex CLI worktree — `PENDING USER-RUN`
+## 2A. Git baseline `PASS`; DOTween intake và hai Codex CLI worktree — `PENDING USER-RUN`
 
 Hai CLI không được cùng sửa `D:\2D_Game_new`. Mỗi CLI cần một Git worktree/branch riêng; package vendor chỉ import **một lần** trên integration branch trước khi tạo hai worktree. Official Codex worktree guidance cũng yêu cầu project nằm trong Git repository để mỗi phiên có checkout/branch độc lập.
 
 ### Trạng thái và prerequisite
 
-- Repo root hiện đã có `.git` cục bộ trên branch `main` do một lượt chuẩn bị trước, nhưng chưa có commit/remote/push. Không cần chạy `git init` lần nữa và agent không được tự xóa `.git`.
+- Repo root đã có baseline trên branch `main`, tracking `origin/main` tại `https://github.com/nhatbang181/LangHong.git`; commit xác nhận ngày 2026-08-13 là `d969de7809091dca0e8f4eed3f20d5f51efda2e8`. Không chạy `git init` hoặc tạo baseline commit lần nữa.
 - Root `.gitignore` bỏ qua hai rollback Unity source `game/LangHong.Unity*` và `tmp/`; canonical source duy nhất để commit là `game/LangHong`.
-- Git LFS phải sẵn sàng trước baseline để các file PSD/PSB/Aseprite/audio/video/font/FBX/Blend dùng rules trong `.gitattributes`.
+- Git LFS đã upload `1982` object/`738 MB` trong baseline push. `.gitattributes` giữ source art/audio/video/font/FBX/Blend cùng PNG/JPG/GIF/WebP/TGA/BMP ở LFS để Git history thường không phình theo binary reference/content.
 - Đóng Unity và hai CLI trước khi tạo/move worktree. Không đặt worktree con bên trong `D:\2D_Game_new`.
 
-### Baseline do người dùng chạy — khoảng 3–10 phút, chưa tính upload LFS
+### Xác nhận baseline trước package intake — khoảng 1 phút
 
 ```powershell
 Set-Location 'D:\2D_Game_new'
 git status --short --branch
-git lfs install --local
-git check-ignore -v 'game/LangHong.Unity' 'tmp/art-redo'
-git lfs track
-git add --all
-git status --short
-git commit -m 'chore: establish Lang Hong production baseline'
+git rev-parse HEAD
+git rev-parse origin/main
+git lfs status
 ```
 
-Trước `git add --all`, review file video/reference lớn và secret; không commit `.env`, key/keystore/token hoặc Unity `Library/Temp/Logs/UserSettings`. `git check-ignore` phải xác nhận rollback/scratch bị ignore. Sau commit mới thêm remote riêng của người dùng và push bằng URL/quyền do người dùng chọn; không ghi URL/token vào docs hoặc command history chia sẻ.
+Worktree phải sạch và hai SHA phải trùng nhau trước khi import package. Tiếp tục không commit `.env`, key/keystore/token hoặc Unity `Library/Temp/Logs/UserSettings`; không ghi credential vào remote URL hoặc command history chia sẻ.
 
 ### DOTween optional intake — khoảng 5–20 phút + compile, chỉ người dùng chạy
 
@@ -84,7 +81,7 @@ git worktree list
 - Không mở cùng canonical Unity project từ hai worktree cùng lúc; Unity `Library`/package import/serialized authoring chỉ ở integration checkout do người dùng điều phối.
 - Hai lane không merge/push lẫn nhau. Integrator review từng commit, rebase/cherry-pick/merge theo milestone, rồi cập nhật `CURRENT`/`PRODUCTION_EVIDENCE`/`CHANGELOG` một lần.
 
-**Dấu hiệu thành công:** baseline có commit + remote do người dùng kiểm soát; `git worktree list` có ba checkout khác path/branch; rollback/scratch không staged; LFS rule active; DOTween nếu chọn đã compile từ một integration commit và static rule chặn ngoài Presentation. Cho đến khi người dùng cung cấp log/commit/evidence, toàn bộ mục này là `PENDING USER-RUN`.
+**Dấu hiệu thành công:** Git baseline/remote/LFS đã `PASS`; phần còn lại cần `git worktree list` có ba checkout khác path/branch, DOTween nếu chọn compile từ một integration commit và static rule chặn ngoài Presentation. DOTween/worktree/Unity evidence vẫn `PENDING USER-RUN` cho tới khi người dùng cung cấp log/commit tương ứng.
 
 ## 3. Mở project và setup lần đầu
 

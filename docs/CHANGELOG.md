@@ -1,5 +1,12 @@
 # Documentation and Architecture Changelog
 
+## 2026-08-13 — GitHub production baseline và image/reference Git LFS
+
+- Nối workspace với `nhatbang181/LangHong` bằng merge không force-push; `main` local/remote cùng ở `d969de7` sau baseline và remote-history merge.
+- Giữ canonical Unity source `game/LangHong`; ignore rollback `game/LangHong.Unity*`, `tmp` và generated folders trước commit.
+- Mở rộng Git LFS cho PNG/JPG/GIF/WebP/TGA/BMP cùng các binary rule sẵn có; push thành công `1982` object/`738 MB` để Git history thường không chứa khoảng 700 MB image/reference blob.
+- Chưa import DOTween hoặc tạo hai worktree; Unity/runtime/build evidence không đổi, Google Docs `SYNC PENDING`.
+
 ## 2026-08-13 — Hai Codex CLI workstream và DOTween presentation boundary
 
 - Thêm hai execution prompt tách file/module ownership: Lane A platform/server/release và Lane B client/gameplay/content; global/package/serialized files được giữ cho integration để tránh hai CLI giẫm nhau.
