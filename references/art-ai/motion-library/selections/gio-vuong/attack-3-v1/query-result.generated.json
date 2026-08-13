@@ -1,0 +1,48 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "gio-vuong.attack-3-v1",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+                           "relativePath":  "user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  6,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "different_character_proportions",
+                                               "motion_only_not_style",
+                                               "preview_spacing_is_not_runtime_timing",
+                                               "recovery_needs_extension_for_clean_cancel"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

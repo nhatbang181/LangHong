@@ -1,0 +1,4 @@
+Action family: pale-cyan wind projectile, four complete drawings in a 2x2 grid.
+Direction reference: the same selected wind-release row used by attack-3-wind-release.
+Sequence: ignition -> crescent build -> compact travel -> strongest travel. FX only: no attacker, target or impact. Solid #FF00FF background.
+

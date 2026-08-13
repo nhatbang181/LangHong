@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "queryId": "vua-gio.fan-deploy-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["fan_deploy"],
+    "mechanics": ["grounded"]
+  },
+  "softPreferences": [
+    { "field": "props", "values": ["electronic_fan"], "weight": 5 },
+    { "field": "usefulFor", "values": ["place_prop"], "weight": 3 },
+    { "field": "usefulFor", "values": ["activate_switch"], "weight": 3 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

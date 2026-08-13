@@ -1,0 +1,7 @@
+Create one project-internal combat character master derived from the locked identity reference.
+
+Representation: combat_master only. Preserve the same mature Vietnamese bald man, strict screen-right side profile, light patterned short-sleeve shirt, black trousers, and dark shoes. Use a neutral grounded rig-preparation stance with feet on one baseline and roughly three skeletal head-heights from cranium to shoes. Keep the visible near arm slightly forward from the torso, show the far arm as a controlled deeper layer, and keep near/far legs readable without creating a wide stance.
+
+Match the reference's crisp medium-resolution pixel-inspired rendering, deliberate clusters, selective material-colored dark outline, restrained 4-6 step ramps, and screen-upper-left lighting. Use a perfectly flat solid #FF00FF background with generous padding. No floor, shadow, text, grid, weapon, prop, VFX, duplicate character, 45-degree chest turn, blur, micro-noise, or uniform dithering.
+
+The first generation was rejected because it stretched the body toward realistic 4-5-head anatomy and fused the arm against the torso. The selected v002 corrects those two issues while preserving identity and clothing.

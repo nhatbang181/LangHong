@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>disable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../game/LangHong/Assets/_Project/Foundation/DomainPrimitives/*.cs" />
+    <Compile Include="../../game/LangHong/Assets/_Project/Modules/Farming/Domain/*.cs" />
+    <Compile Include="../../game/LangHong/Assets/_Project/Modules/Fishing/Domain/*.cs" />
+    <Compile Include="../../game/LangHong/Assets/_Project/Modules/LiveOpsProgression/Domain/*.cs" />
+    <Compile Include="../../game/LangHong/Assets/_Project/Modules/Narrative/Domain/*.cs" />
+  </ItemGroup>
+</Project>

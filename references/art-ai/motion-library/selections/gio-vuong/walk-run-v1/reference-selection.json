@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.walk-run-v1.reference-selection",
+  "queryId": "gio-vuong.walk-run-v1",
+  "decision": "SELECTED_FOR_ROUGH",
+  "primary": {
+    "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+    "path": "references/art-ai/motion-library/user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png",
+    "role": "walk_run_pose_order_and_support_phase",
+    "reason": "Exact side-view grounded humanoid match; walk, run, and all three combo attacks come from one coherent verified family."
+  },
+  "secondary": [],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": null, "recovery": "storyboard-authored", "propOrFx": null },
+  "learn": ["alternating support", "contact-down-passing-up order", "arm-leg opposition", "run compression-drive-flight order"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "preview spacing as runtime timing"],
+  "rejectedCandidates": [
+    { "id": "motionref.user-batch-007.action-sheets-preview-012-fox-kicker-locomotion", "reason": "Valid secondary mechanics but nonhuman tail and different balance silhouette; coherent human primary ranks higher." }
+  ],
+  "approvedBy": "user-data-priority-direction",
+  "approvedAt": "2026-08-10"
+}

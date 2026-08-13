@@ -1,0 +1,1 @@
+Selected exact right-facing side frame from identity_master.phase0_villager.v001. It preserves mannequin.lang_hong.overworld.standard_adult.v0_3 at target 48 px and approximately 3.0 skeletal heads. No new anatomy generation was performed.

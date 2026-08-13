@@ -1,0 +1,13 @@
+Use case: stylized-concept
+Asset type: project-native overworld adult mannequin benchmark
+Style profile: style.lang_hong.overworld_pixel_inspired.v0_2_candidate / 0.2.0
+Representation: mannequin
+Input image: the project-owned filled geometry envelope is not an art-style reference. Preserve its overall height, head ellipse size, shoulder width, hip width, arm length, leg length, feet baseline, 2x2 positions and padding. Replace the geometric shapes with clean adult overworld mannequin sprites inside those silhouettes.
+
+Create exactly four views in the existing order: south/front 3/4, west 3/4, east 3/4, north/back 3/4. Use the same gender-neutral adult body and identical scale in all cells. Keep the body near three skeletal-cranium heights tall. Keep the large-but-angular adult head envelope; mature read comes from a narrow jaw, broad shoulders, tapered torso, separated straight legs and small feet, not from shrinking the head. No identity, face, hair, clothing or accessories.
+
+Render clean medium-resolution pixel-inspired 2D overworld sprites with simplified connected clusters: four cool-gray values, selective one-logical-pixel dark blue-violet contour, upper-left light and lower-right cool shadow. No muscle detail and no internal outline around every anatomical piece.
+
+Use a perfectly uniform flat #FF00FF background. Remove all guide colors, boxes, centerlines, bones and joint dots. No visible grid, text, labels, measurements, UI, floor plane, shadows or watermark.
+
+Reject tall realistic anatomy, more than 3.2 head units, a tiny head, baby face, spherical chibi head, toy-like hands, stubby fused legs, photographic shading, painterly rendering, retro chunkiness, pure-black uniform outlines, stipple, micro-noise, dithering, gradients, antialiasing and blur.

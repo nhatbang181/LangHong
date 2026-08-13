@@ -1,0 +1,5 @@
+Action: two-hand wind release body, four complete drawings in a 2x2 grid.
+Identity authority: exact master combat_master-1.png.
+Primary choreography reference: references/art-ai/motion-library/selections/vua-gio/review-pack-v1/palm/wind-release-support/source-row-exact.png.
+Sequence: hands gather -> knees and pelvis compress -> both palms release forward -> recover. Body only: no projectile, target, fan or impact. Solid #FF00FF background.
+

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.fantasy-forest-objects-pack-001",
+  "title": "Fantasy forest objects reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "fantasy_forest_biome",
+  "purpose": "Internal analysis reference for magical forest landmark families and size progressions.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.fantasyforest001.showcase", "path": "images/01-fantasy-forest-objects-showcase-sheet.png", "sha256": "19482F990F2FF7DCE04F60C0914AA6D9BD06CEA606E5E9D8193889FE0B3D8DE7", "dimensions": [720, 480], "semanticTags": ["fantasy_forest", "ancient_tree", "crystal_roots", "mushroom", "heart_tree", "willow", "sculptural_tree"], "usefulFor": ["forest_landmark_taxonomy", "magical_tree_silhouette", "biome_hierarchy"], "limitations": ["large_irregular_objects", "requires_one_by_one_production_authoring", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.fantasyforest001.ancient-mushroom-glowing-variants", "path": "images/02-ancient-tree-mushroom-glowing-tree-variants.png", "sha256": "788A85E3FA307195FD4CB06EE63A685EF21FFFF45ADD64802C6314C2FE38388D", "dimensions": [720, 480], "semanticTags": ["fantasy_forest", "ancient_tree", "crystal_roots", "mushroom_tree", "glowing_tree", "blue_tree", "size_variants"], "usefulFor": ["landmark_to_small_variant", "magical_tree_family", "mushroom_size_progression"], "limitations": ["mixed_light_emission_candidates", "large_collision_props", "not_runtime_footprint_authority", "source_license_unverified"] },
+    { "id": "propref.fantasyforest001.tree-mushroom-size-variants", "path": "images/03-fantasy-tree-mushroom-size-variants.png", "sha256": "A44C6BA1713CF1ED6F862B42A3569989DFCCAE39BD7960A463106A14B3A2CF32", "dimensions": [720, 480], "semanticTags": ["fantasy_forest", "white_tree", "heart_tree", "sculptural_tree", "willow", "mushroom", "size_variants"], "usefulFor": ["tree_family_progression", "size_progression", "forest_set_dressing"], "limitations": ["large_irregular_objects", "requires_one_by_one_production_authoring", "baked_rgb_background", "source_license_unverified"] }
+  ]
+}

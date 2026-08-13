@@ -1,0 +1,23 @@
+{
+  "name": "LangHong.World.Infrastructure",
+  "rootNamespace": "LangHong.World.Infrastructure",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Foundation.ApplicationAbstractions",
+    "LangHong.World.Application",
+    "LangHong.World.Contracts",
+    "Unity.Addressables",
+    "Unity.ResourceManager"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "!UNITY_SERVER"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

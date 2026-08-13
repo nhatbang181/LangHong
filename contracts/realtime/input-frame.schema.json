@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/contracts/realtime/input-frame-v1.schema.json",
+  "title": "InputFrameV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "tick", "sequence", "moveX", "moveY", "aimX", "aimY", "buttons"],
+  "properties": {
+    "version": { "const": 1 },
+    "tick": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "sequence": { "type": "integer", "minimum": 0, "maximum": 65535 },
+    "moveX": { "type": "integer", "minimum": -32767, "maximum": 32767 },
+    "moveY": { "type": "integer", "minimum": -32767, "maximum": 32767 },
+    "aimX": { "type": "integer", "minimum": -32767, "maximum": 32767 },
+    "aimY": { "type": "integer", "minimum": -32767, "maximum": 32767 },
+    "buttons": { "type": "integer", "minimum": 0, "maximum": 65535 }
+  }
+}

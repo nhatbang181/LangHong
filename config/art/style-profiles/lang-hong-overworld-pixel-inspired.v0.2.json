@@ -1,0 +1,95 @@
+{
+  "$schema": "../../schemas/art-style-profile.schema.json",
+  "schemaVersion": 1,
+  "profileId": "style.lang_hong.overworld_pixel_inspired.v0_2_candidate",
+  "version": "0.2.0",
+  "status": "candidate",
+  "canonicalDocument": "docs/product/visual-style-bible.md",
+  "scope": [
+    "overworld_character",
+    "overworld_environment",
+    "dialogue_identity_bridge"
+  ],
+  "referencePolicy": {
+    "analysisOnlyReferencePacks": [
+      "reference_pack.overworld_pixel_inspired.001",
+      "reference_pack.chef_rpg_video.002"
+    ],
+    "conditioningRequiresRightsApproval": true,
+    "allowArtistNamePrompts": false
+  },
+  "projection": {
+    "family": "orthographic_3q_topdown",
+    "directions": ["south", "west", "east", "north"],
+    "feetPivotAuthority": true
+  },
+  "pixelGrammar": {
+    "branch": "medium_resolution_pixel_inspired",
+    "logicalReferenceResolution": { "width": 640, "height": 360 },
+    "baseTilePx": 32,
+    "outerContourPx": 1,
+    "minimumIdentityClusterPx": { "width": 2, "height": 2 },
+    "integerNearestNeighborOnly": true,
+    "uniformDitherAllowed": false
+  },
+  "character": {
+    "archetypeId": "body.standard_adult.overworld.v0_2_candidate",
+    "logicalHeightPx": { "min": 44, "target": 48, "max": 52 },
+    "headMeasurement": "skeletal_cranium_excluding_hair_hat_ears_and_accessories",
+    "standingHeadUnits": { "min": 2.8, "target": 3.0, "max": 3.2 },
+    "landmarksAtTargetHeightPx": {
+      "headTop": 0,
+      "chin": 15,
+      "shoulder": 17,
+      "elbow": 27,
+      "wrist": 33,
+      "hip": 29,
+      "knee": 40,
+      "ankle": 46,
+      "feetBaseline": 48
+    },
+    "widthRatiosToHead": {
+      "shoulders": { "min": 1.25, "max": 1.45 },
+      "hips": { "min": 0.85, "max": 1.1 }
+    },
+    "baldCraniumPolicy": "never_expand_to_hair_or_hat_silhouette_volume",
+    "directions": ["south", "west", "east", "north"]
+  },
+  "color": {
+    "materialRampSteps": { "min": 4, "max": 6 },
+    "shadowHueShift": "slightly_cool_or_violet_blue",
+    "highlightHueShift": "slightly_warm",
+    "outlinePolicy": "selective_material_hued_dark_outline",
+    "microTexturePolicy": "material_descriptive_clusters_only"
+  },
+  "lighting": {
+    "primaryDirection": "screen_upper_left",
+    "shadowDirection": "screen_lower_right",
+    "characterReadabilityIndependentOfRuntimeLight": true
+  },
+  "representationSequence": [
+    "mannequin",
+    "identity_master",
+    "overworld_master",
+    "overworld_animation",
+    "combat_master",
+    "portrait"
+  ],
+  "rejectIf": [
+    "portrait, concept turnaround and gameplay sprite appear in one generated image",
+    "bald cranium is inflated to the volume normally created by hair or a hat",
+    "head is rounder, wider or more baby-like than the accepted adult mannequin",
+    "torso or visible legs are compressed into toy-like chibi proportions",
+    "uniform stipple, sprayed micro-noise, faux dithering or resize-filter blur appears on skin or costume",
+    "outline is pure black and equally heavy around every internal and external edge",
+    "lighting direction contradicts screen upper-left to lower-right",
+    "output only reads when enlarged and fails at target gameplay size"
+  ],
+  "approval": {
+    "mannequin": "pending",
+    "overworldMaster": "pending",
+    "art": "pending",
+    "technical": "pending",
+    "rights": "pending"
+  }
+}

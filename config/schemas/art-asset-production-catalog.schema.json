@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/schemas/art-asset-production-catalog.schema.json",
+  "title": "Làng Hóng Art Asset Production Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "catalogId",
+    "version",
+    "status",
+    "owner",
+    "canonicalPipeline",
+    "styleProfileId",
+    "regionKitId",
+    "runtimeEligible",
+    "generationDefaults",
+    "scaleAuthorities",
+    "batches",
+    "sets"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "catalogId": { "$ref": "#/$defs/stableId" },
+    "version": { "$ref": "#/$defs/semver" },
+    "status": { "enum": ["candidate", "accepted", "retired"] },
+    "owner": { "type": "string", "minLength": 3 },
+    "canonicalPipeline": { "type": "string", "minLength": 5 },
+    "styleProfileId": { "$ref": "#/$defs/stableId" },
+    "regionKitId": { "$ref": "#/$defs/stableId" },
+    "runtimeEligible": { "const": false },
+    "generationDefaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rawBackground",
+        "oneRepresentationPerRawImage",
+        "analysisOnlyReferenceMayCondition",
+        "humanPaintOverRequired",
+        "sourceOfTruth",
+        "attemptToken",
+        "exportRevisionToken"
+      ],
+      "properties": {
+        "rawBackground": { "const": "#FF00FF" },
+        "oneRepresentationPerRawImage": { "const": true },
+        "analysisOnlyReferenceMayCondition": { "const": false },
+        "humanPaintOverRequired": { "const": true },
+        "sourceOfTruth": { "enum": ["aseprite", "kra", "psb", "psd"] },
+        "attemptToken": { "const": "gNNN" },
+        "exportRevisionToken": { "const": "rNNN" }
+      }
+    },
+    "scaleAuthorities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["baseTilePx", "adultTargetHeightPx", "doorModulePx", "mannequinCandidatePath"],
+      "properties": {
+        "baseTilePx": { "type": "integer", "minimum": 8 },
+        "adultTargetHeightPx": { "type": "integer", "minimum": 24 },
+        "doorModulePx": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "integer", "minimum": 8 },
+            "height": { "type": "integer", "minimum": 8 }
+          }
+        },
+        "mannequinCandidatePath": { "type": "string", "minLength": 5 }
+      }
+    },
+    "batches": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["batchId", "order", "purpose", "exitGate"],
+        "properties": {
+          "batchId": { "$ref": "#/$defs/stableId" },
+          "order": { "type": "integer", "minimum": 0 },
+          "purpose": { "type": "string", "minLength": 8 },
+          "exitGate": { "type": "string", "minLength": 8 }
+        }
+      }
+    },
+    "sets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "setId",
+          "batchId",
+          "workingNameVi",
+          "assetClass",
+          "generationMode",
+          "sourceFormat",
+          "sourceRoot",
+          "unityRoot",
+          "addressablesGroup",
+          "atlasId",
+          "labels",
+          "items"
+        ],
+        "properties": {
+          "setId": { "$ref": "#/$defs/stableId" },
+          "batchId": { "$ref": "#/$defs/stableId" },
+          "workingNameVi": { "type": "string", "minLength": 3 },
+          "assetClass": { "enum": ["environment", "prop", "character_costume", "crop", "fish", "vehicle", "ui"] },
+          "generationMode": {
+            "enum": [
+              "authored_tile_topology",
+              "one_object_per_raw_image",
+              "compact_family_pack",
+              "accepted_master_derivation",
+              "modular_kit",
+              "character_matrix"
+            ]
+          },
+          "sourceFormat": { "enum": ["aseprite", "kra", "psb", "psd"] },
+          "sourceRoot": { "type": "string", "minLength": 5 },
+          "unityRoot": { "type": "string", "minLength": 5 },
+          "addressablesGroup": { "$ref": "#/$defs/stableId" },
+          "atlasId": { "$ref": "#/$defs/stableId" },
+          "labels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": { "$ref": "#/$defs/stableId" }
+          },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/assetItem" }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "stableId": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)+$" },
+    "semver": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "fileStem": { "type": "string", "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)+_v[0-9]{3}$" },
+    "semanticSlot": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)*$" },
+    "footprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["widthTiles", "heightTiles"],
+      "properties": {
+        "widthTiles": { "type": "number", "exclusiveMinimum": 0 },
+        "heightTiles": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "assetItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assetId",
+        "assetVersion",
+        "workingNameVi",
+        "displayNameKey",
+        "fileStem",
+        "address",
+        "status",
+        "nextGate",
+        "runtimeEligible",
+        "requiresHumanReview",
+        "footprint",
+        "pivotPolicy",
+        "requiredSlots",
+        "acceptanceCaptures"
+      ],
+      "properties": {
+        "assetId": { "$ref": "#/$defs/stableId" },
+        "assetVersion": { "$ref": "#/$defs/semver" },
+        "workingNameVi": { "type": "string", "minLength": 2 },
+        "displayNameKey": { "type": "string", "pattern": "^asset\\.[a-z0-9]+(?:[._-][a-z0-9]+)+\\.name$" },
+        "fileStem": { "$ref": "#/$defs/fileStem" },
+        "address": { "type": "string", "pattern": "^art/[a-z0-9_/-]+/v[0-9]{3}$" },
+        "status": { "enum": ["cataloged", "brief_locked", "in_production", "technical_export_pass", "runtime_candidate", "approved", "retired"] },
+        "nextGate": { "enum": ["lock_asset_brief", "taxonomy_review", "accept_master", "human_art_review", "unity_import_review", "release_approval", "none"] },
+        "runtimeEligible": { "type": "boolean" },
+        "requiresHumanReview": { "const": true },
+        "footprint": { "$ref": "#/$defs/footprint" },
+        "pivotPolicy": { "enum": ["ground_contact_center", "cell_origin", "door_sill_center", "waterline_center", "ui_center"] },
+        "requiredSlots": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/semanticSlot" }
+        },
+        "acceptanceCaptures": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["gameplay_scale", "noon", "night", "rain", "collision", "occlusion", "state_sequence", "four_directions", "ui_states"] }
+        }
+      }
+    }
+  }
+}

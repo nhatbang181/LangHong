@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.attack-1-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["palm_strike"],
+    "mechanics": ["grounded", "weight_shift"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["straight_arm_extension", "in_place"], "weight": 3 },
+    { "field": "usefulFor", "values": ["palm_startup", "palm_release"], "weight": 2 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

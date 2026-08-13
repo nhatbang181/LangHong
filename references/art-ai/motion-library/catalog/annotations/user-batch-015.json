@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "annotationSetId": "user-batch-015.intake-review.v1",
+  "entries": [
+    {
+      "id": "motionref.user-batch-015.humanoid-enemy-action-sheets-001-green-swordsman-locomotion-attack-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["humanoid", "swordsman", "enemy"], "views": ["front", "back", "side"],
+      "actions": ["run", "run_attack", "walk", "walk_attack"], "props": ["curved_sword"],
+      "mechanics": ["directional_locomotion", "alternating_support", "weapon_arc", "moving_attack", "recovery"],
+      "usefulFor": ["directional_walk", "directional_run", "walk_attack", "run_attack"],
+      "limitations": ["slash_fx_baked_in_preview", "multiple_actions_per_sheet", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Separate sword body pose from wide slash FX in production."
+    },
+    {
+      "id": "motionref.user-batch-015.humanoid-enemy-action-sheets-002-green-swordsman-idle-attack-hurt-death-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["humanoid", "swordsman", "enemy"], "views": ["front", "back", "side"],
+      "actions": ["idle", "attack", "hurt", "death"], "props": ["curved_sword"],
+      "mechanics": ["directional_silhouette", "weapon_arc", "hurt_flash", "collapse", "recovery"],
+      "usefulFor": ["directional_idle", "sword_attack", "directional_hurt", "directional_death"],
+      "limitations": ["slash_fx_baked_in_preview", "hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Death frames vary by direction; runtime timing and final hold require authoring."
+    },
+    {
+      "id": "motionref.user-batch-015.creature-action-sheets-003-rock-golem-idle-walk-attack-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["creature", "rock_golem"], "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "attack"], "props": [],
+      "mechanics": ["heavy_weight", "directional_locomotion", "body_compression", "ground_slam", "contact_flash", "recovery"],
+      "usefulFor": ["heavy_idle", "golem_walk", "ground_slam", "heavy_attack"],
+      "limitations": ["contact_fx_baked_in_preview", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Use body root and mass shift only; split impact flash from the golem body."
+    },
+    {
+      "id": "motionref.user-batch-015.creature-action-sheets-004-rock-golem-death-hurt-run-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["creature", "rock_golem"], "views": ["front", "back", "side"],
+      "actions": ["run", "hurt", "death"], "props": [],
+      "mechanics": ["heavy_run", "directional_locomotion", "hurt_flash", "collapse", "rubble_settle"],
+      "usefulFor": ["golem_run", "golem_hurt", "golem_death", "rubble_collapse"],
+      "limitations": ["hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Final rubble state needs a stable pivot and authored collision disable timing."
+    },
+    {
+      "id": "motionref.user-batch-015.creature-action-sheets-005-ice-slime-locomotion-hurt-death-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["creature", "slime", "ice_slime"], "views": ["front"],
+      "actions": ["idle", "walk", "run", "hurt", "death"], "props": [],
+      "mechanics": ["squash_stretch", "hop", "body_compression", "hurt_flash", "splash_death", "settle"],
+      "usefulFor": ["ice_slime_idle", "ice_slime_locomotion", "ice_slime_hurt", "ice_slime_death"],
+      "limitations": ["mixed_actions_per_sheet", "hurt_flash_is_preview_only", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Preserve shared bottom anchor while allowing vertical hop height."
+    },
+    {
+      "id": "motionref.user-batch-015.creature-action-sheets-006-elemental-slime-three-attack-types-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["creature", "slime", "elemental_slime"], "views": ["front"],
+      "actions": ["ice_attack", "lightning_attack", "demon_attack"], "props": [],
+      "mechanics": ["charge", "vertical_burst", "lightning_arc", "body_expansion", "body_compression", "effect_dissolve", "recovery"],
+      "usefulFor": ["ice_slime_attack", "lightning_slime_attack", "demon_slime_attack"],
+      "limitations": ["multiple_attack_families_per_sheet", "body_and_effects_mixed", "detached_vfx_should_be_separated", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Lightning and vertical particles are FX layers, not body frames."
+    },
+    {
+      "id": "motionref.user-batch-015.creature-action-sheets-007-void-slime-locomotion-hurt-death-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["creature", "slime", "void_slime"], "views": ["front"],
+      "actions": ["idle", "walk", "run", "hurt", "death"], "props": [],
+      "mechanics": ["squash_stretch", "hop", "body_compression", "hurt_flash", "splash_death", "settle"],
+      "usefulFor": ["void_slime_idle", "void_slime_locomotion", "void_slime_hurt", "void_slime_death"],
+      "limitations": ["mixed_actions_per_sheet", "hurt_flash_is_preview_only", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Small detached sparkles should be authored as optional presentation FX."
+    },
+    {
+      "id": "motionref.user-batch-015.creature-action-sheets-008-rock-fire-crystal-slime-attack-types-sheet",
+      "reviewStatus": "reviewed", "subjectTypes": ["creature", "slime", "elemental_slime"], "views": ["front"],
+      "actions": ["rock_explosion_attack", "fire_attack", "crystal_spike_attack"], "props": [],
+      "mechanics": ["anticipation", "explosion", "debris_dissolve", "flame_growth", "ground_spike_emergence", "contact", "recovery"],
+      "usefulFor": ["rock_slime_attack", "fire_slime_attack", "crystal_slime_attack", "elemental_attack_timing"],
+      "limitations": ["multiple_attack_families_per_sheet", "body_and_effects_mixed", "wide_detached_vfx", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Explosion, flame and spike sequences should be separate FX assets with their own contact anchor."
+    }
+  ]
+}

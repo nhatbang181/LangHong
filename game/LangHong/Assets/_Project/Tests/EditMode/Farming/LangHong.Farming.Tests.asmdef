@@ -1,0 +1,22 @@
+{
+  "name": "LangHong.Farming.Tests",
+  "rootNamespace": "LangHong.Farming.Tests",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Farming.Domain"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

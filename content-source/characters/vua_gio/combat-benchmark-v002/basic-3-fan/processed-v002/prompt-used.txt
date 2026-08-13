@@ -1,0 +1,1 @@
+Create one exact 2x3 six-frame industrial floor-fan prop animation matching the locked character pixel grammar. Same fan identity and baseline: off; tilt/brace; motor start; peak rotor; sustained recoil; settle. Fan cage, rotor, hub and base must remain readable. Prop only, no body or wind. Solid #FF00FF; no UI/text/borders.

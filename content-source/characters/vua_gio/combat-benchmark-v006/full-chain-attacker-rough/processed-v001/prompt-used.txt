@@ -1,0 +1,34 @@
+Create one rough attacker-plus-fan motion-block animation sheet for a side-view 2D fighting game. This is a choreography review candidate, not final production art.
+
+Reference roles:
+- Image 1 is the exact character identity and art reference. Preserve this exact adult bald side-profile character: identical bald cranium and forehead-nose-chin profile, one near eye, white short-sleeve collared shirt with the same sparse pale-blue floral pattern, identical approximately 3.7-head adult proportions, torso width, arm and leg thickness, straight dark trousers, and identical dark shoes. Do not redesign, beautify, add hair, add accessories, change age, make chibi, or turn the torso toward camera.
+- Image 2 is a 3-row by 5-column scale-and-root template made from that exact master. Preserve its exact invisible cell locations, fixed camera distance, standing-equivalent anatomical scale, body-root position, grounded foot-contact line, and generous padding. Change only the complete-frame action pose. Do not reproduce visible guides, borders, labels, or separators.
+- Image 3 is only the physical industrial fan shape reference: readable cage, rotor blades, hub, compact support/base. Do not copy any old choreography from another sheet.
+
+Output exactly 15 equal invisible cells in a 3x5 grid, read left-to-right across each row. One continuous Basic 1 -> Basic 2 -> Basic 3 sequence. Every cell contains one intact complete-frame character drawing. Never cut the character into joints or show rig parts. No mannequin. No target, opponent, reaction body, hit spark, wind gust, slash arc, dust, projectile, screen effect, text, UI, labels, numbers, borders, or frame lines. Background must be perfectly uniform solid flat #FF00FF magenta everywhere outside the subjects, with no gradient.
+
+The fan is present for choreography causality but remains compact and close enough that the character never shrinks. Keep the same character scale in all cells, full subject inside the central 60-70% safe area, stable feet baseline, and magenta margin on all four sides. Nothing may cross a cell edge.
+
+Frames:
+1. Exact side guard derived from Image 1; compact folded industrial fan visible at rear hip; balanced stance.
+2. Basic 1 anticipation: pelvis lowers slightly, shoulders counter-rotate, rear foot loads; fan drawn close behind torso.
+3. Basic 1 fast passing pose: torso opens toward screen-right and arm drives the fan rim forward; body anatomy remains exact, no squash/stretch.
+4. Basic 1 contact silhouette: maximum short chest-height rim extension toward screen-right; clean rear heel-to-pelvis-to-shoulder-to-fan force line; no target or impact.
+5. Basic 1 follow-through / Basic 2 bridge: shoulders overshoot slightly, head and shirt hem lag one visual beat, fan retracts low outside the front knee; do not reset to neutral.
+6. Basic 2 compression: pelvis lowers further, front leg bears weight, rear foot remains grounded, fan close to hip preparing a low sweep.
+7. Basic 2 fast low passing pose: intact body performs a low fan sweep toward screen-right at shin height; stable anatomical scale.
+8. Basic 2 low contact / plant start: fan rim reaches low lane while torso counterbalances; base begins meeting the ground directly in front of the attacker.
+9. Basic 2 follow / Basic 3 chain-in: industrial fan is now visibly planted on the same ground baseline just in front of the attacker; attacker releases the fan and brings the small remote hand away from hip; no teleport and no neutral reset.
+10. Basic 3 deep anticipation: planted fan remains stationary; attacker lowers and shifts weight to rear foot, remote near chest, other hand aims along the screen-right lane.
+11. Basic 3 command startup: fingertip presses the small remote, torso begins to open; planted fan remains fixed and readable, rotor just beginning to turn, no wind effect.
+12. Basic 3 fast command release pose: pelvis initiates then shoulders and pointing arm extend diagonally up-right; head lags slightly; planted fan remains stationary with faster rotor, no gust or impact.
+13. Basic 3 peak command/contact silhouette: attacker reaches clear diagonal-up command extension while remaining grounded; the planted fan hub is the unmistakable force origin aimed screen-right; no target and no FX.
+14. Basic 3 follow-through: small torso recoil, far arm and shirt hem continue one visual beat, remote hand starts to lower; fan remains planted and spinning.
+15. Basic 3 recovery/cancel-ready: attacker returns toward side guard without popping, remote still held, planted fan remains as a separate persistent entity; do not retrieve, reel, or fold it.
+
+Art treatment: project-native medium-resolution pixel-inspired sprite art matching Image 1, crisp selective dark outlines, deliberate connected color clusters, small controlled palette, binary-looking edges, no soft airbrush, no noisy dithering, no microtexture, no antialias blur. Light from upper-left. This rough must be easy to compare against Image 1 at gameplay size.
+
+Profile: style.lang_hong.combat_pixel_inspired.v0_3_candidate 0.3.0
+Representation: combat_animation motion-review composite
+Master: combat_deform_master.phase0_villager.v004
+Status: benchmark candidate; pending human motion and identity review

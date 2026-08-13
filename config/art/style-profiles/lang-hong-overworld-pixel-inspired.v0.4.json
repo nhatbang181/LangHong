@@ -1,0 +1,171 @@
+{
+  "$schema": "../../schemas/art-style-profile.schema.json",
+  "schemaVersion": 1,
+  "profileId": "style.lang_hong.overworld_pixel_inspired.v0_4_candidate",
+  "version": "0.4.0",
+  "status": "candidate",
+  "canonicalDocument": "docs/product/visual-style-bible.md",
+  "scope": [
+    "overworld_character",
+    "overworld_environment",
+    "dialogue_identity_bridge",
+    "ui_visual_language"
+  ],
+  "culturalIdentity": {
+    "country": "vietnam",
+    "launchAnchor": "fictional_southern_vietnam_riverside_market_village",
+    "memoryPeriod": "1998_2010_childhood_memory",
+    "identitySignalsMinimum": 3,
+    "folkUsePolicy": "selective_shape_color_pattern_and_ui_accent_with_research",
+    "nostalgiaPolicy": "material_object_sound_and_social_behavior_not_global_filter",
+    "regionalExpansionPolicy": "separate_researched_kits_not_mixed_launch_symbols",
+    "prohibitedShorthands": [
+      "generic_east_asian_cozy_village",
+      "japanese_torii_shoji_or_lantern_street",
+      "chinese_roof_or_lantern_overload",
+      "european_medieval_farm_cottage",
+      "bamboo_or_conical_hat_as_only_vietnam_signal",
+      "mixed_regional_folk_symbols_without_research",
+      "global_sepia_crt_scanline_or_vignette_nostalgia_filter"
+    ]
+  },
+  "uiFeel": {
+    "metaphors": [
+      "school_notebook_and_ledger",
+      "market_ticket_stamp_and_label",
+      "painted_sign",
+      "wood_metal_enamel_by_function"
+    ],
+    "interactionStates": ["idle", "focus_or_selected", "pressed_or_held", "commit_or_result"],
+    "acknowledgeInputMs": { "min": 80, "max": 120 },
+    "commitMs": { "min": 120, "max": 240 },
+    "normalPayoffMs": { "min": 240, "max": 600 },
+    "rarePayoffMs": { "min": 600, "max": 1200 },
+    "fontPolicy": "full_vietnamese_diacritics_at_target_size",
+    "globalCrtFilterAllowed": false,
+    "reducedMotionRequired": true
+  },
+  "environmentConversion": {
+    "method": "semantic_redesign_from_analysis_not_style_transfer",
+    "analysisOnlyMayCondition": false,
+    "largeCollisionPropsOnePerRawImage": true,
+    "treesDeriveFromAcceptedMaster": true,
+    "semanticStateLayersRequired": true,
+    "bakedTextAllowed": false,
+    "bakedFloorAllowed": false
+  },
+  "referencePolicy": {
+    "analysisOnlyReferencePacks": [
+      "reference_pack.overworld_pixel_inspired.001",
+      "reference_pack.chef_rpg_video.002",
+      "propref.top-down-tree-variants-pack-001",
+      "propref.storage-shelf-market-props-pack-001"
+    ],
+    "conditioningRequiresRightsApproval": true,
+    "allowArtistNamePrompts": false
+  },
+  "projection": {
+    "family": "orthographic_3q_topdown",
+    "directions": ["south", "west", "east", "north"],
+    "feetPivotAuthority": true,
+    "cardinalYawDegrees": {
+      "south": 0,
+      "west": -90,
+      "east": 90,
+      "north": 180,
+      "horizontalTolerance": 10
+    },
+    "elevatedCameraCue": "show_top_plane_without_rotating_cardinal_body_yaw"
+  },
+  "pixelGrammar": {
+    "branch": "medium_resolution_pixel_inspired",
+    "logicalReferenceResolution": { "width": 640, "height": 360 },
+    "baseTilePx": 32,
+    "outerContourPx": 1,
+    "minimumIdentityClusterPx": { "width": 2, "height": 2 },
+    "integerNearestNeighborOnly": true,
+    "uniformDitherAllowed": false
+  },
+  "character": {
+    "archetypeId": "body.standard_adult.overworld.v0_3_candidate",
+    "logicalHeightPx": { "min": 44, "target": 48, "max": 52 },
+    "headMeasurement": "skeletal_cranium_excluding_hair_hat_ears_and_accessories",
+    "standingHeadUnits": { "min": 2.8, "target": 3.0, "max": 3.2 },
+    "landmarksAtTargetHeightPx": {
+      "headTop": 0,
+      "chin": 15,
+      "shoulder": 17,
+      "elbow": 27,
+      "wrist": 33,
+      "hip": 29,
+      "knee": 40,
+      "ankle": 46,
+      "feetBaseline": 48
+    },
+    "widthRatiosToHead": {
+      "shoulders": { "min": 1.25, "max": 1.45 },
+      "hips": { "min": 0.85, "max": 1.1 }
+    },
+    "baldCraniumPolicy": "never_expand_to_hair_or_hat_silhouette_volume",
+    "directions": ["south", "west", "east", "north"],
+    "sideView": {
+      "torsoWidthRatioToSouth": { "min": 0.62, "target": 0.68, "max": 0.74 },
+      "farLimbVisibilityRatio": { "min": 0.1, "target": 0.2, "max": 0.3 },
+      "farFootVerticalOffsetPx": { "min": 0, "target": 1, "max": 2 },
+      "headSilhouette": "asymmetric_forehead_nose_chin_profile",
+      "shoulderHipDepth": "stacked_not_equal_exposure",
+      "eyePolicy": "one_dominant_near_eye",
+      "frontEyePolicy": "two_symmetric_minimum_2x2_clusters",
+      "backFacePolicy": "no_facial_markers",
+      "mirrorPolicy": "mirror_after_acceptance_unless_identity_asymmetry_requires_redraw"
+    }
+  },
+  "color": {
+    "materialRampSteps": { "min": 4, "max": 6 },
+    "shadowHueShift": "slightly_cool_or_violet_blue",
+    "highlightHueShift": "slightly_warm",
+    "outlinePolicy": "selective_material_hued_dark_outline",
+    "microTexturePolicy": "material_descriptive_clusters_only"
+  },
+  "lighting": {
+    "primaryDirection": "screen_upper_left",
+    "shadowDirection": "screen_lower_right",
+    "characterReadabilityIndependentOfRuntimeLight": true
+  },
+  "representationSequence": [
+    "mannequin",
+    "identity_master",
+    "overworld_master",
+    "overworld_animation",
+    "combat_master",
+    "portrait"
+  ],
+  "rejectIf": [
+    "portrait, concept turnaround and gameplay sprite appear in one generated image",
+    "west or east view rotates the chest toward camera into a 45-degree pose",
+    "west or east view uses a symmetric oval head without a directional forehead-nose-chin profile",
+    "west or east view exposes both shoulders, arms or legs equally instead of stacking depth",
+    "south view has fewer or more than two symmetric eye markers, or either eye disappears at target gameplay size",
+    "north view contains accidental eye or face markers",
+    "bald cranium is inflated to the volume normally created by hair or a hat",
+    "head is rounder, wider or more baby-like than the accepted adult mannequin",
+    "torso or visible legs are compressed into toy-like chibi proportions",
+    "uniform stipple, sprayed micro-noise, faux dithering or resize-filter blur appears on skin or costume",
+    "outline is pure black and equally heavy around every internal and external edge",
+    "lighting direction contradicts screen upper-left to lower-right",
+    "output only reads when enlarged and fails at target gameplay size",
+    "scene reads as generic Japanese, Chinese, Korean or European fantasy before it reads as Vietnamese",
+    "Vietnamese identity depends only on bamboo, conical hats or baked Vietnamese text",
+    "nostalgia depends on a global sepia, CRT, scanline or vignette filter",
+    "analysis-only reference silhouette, layout, asset or recognizable UI treatment is traced or style-transferred",
+    "large tree, building, bridge or collision-critical prop is cut directly from a mixed showcase sheet",
+    "environment art contains baked text, baked floor or contact shadow that conflicts with runtime placement"
+  ],
+  "approval": {
+    "mannequin": "pending",
+    "overworldMaster": "pending",
+    "art": "pending",
+    "technical": "pending",
+    "rights": "pending"
+  }
+}

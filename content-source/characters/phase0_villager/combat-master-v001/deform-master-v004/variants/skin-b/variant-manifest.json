@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "variantId": "phase0_villager.skin_b.deform.v004",
+  "sourcePath": "../../processed-exact-side/combat_master-1.png",
+  "sourceSha256": "sha256:626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9",
+  "outputPath": "body-complete.png",
+  "outputSha256": "sha256:ee9c3d1c34e84cc4b7e57853e3078861f73383939c842ab724931231c02073ba",
+  "operation": "deterministic_region_palette_remap",
+  "silhouetteChanged": false,
+  "alphaSilhouetteSha256": "sha256:96513aa455be44e3c411176f7622634ff5d9613e93b1b17c3605cd769ad76c58",
+  "runtimeEligible": false
+}

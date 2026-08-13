@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.mineral-crystal-size-variants-pack-001",
+  "title": "Mineral crystal size variants reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "mineral_resource_node",
+  "purpose": "Internal analysis reference for mineral silhouette families and large-to-small resource-node progression.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [{
+    "id": "propref.mineral001.crystal-size-variants",
+    "path": "images/01-mineral-crystal-size-variants-sheet.png",
+    "sha256": "9C44424739DA76FA1D2C610BD043E251488C91432ACB62322C89F32B298F7BEC",
+    "dimensions": [720, 480],
+    "semanticTags": ["environment_prop", "mineral", "crystal", "ore", "resource_node", "size_variants", "color_variants"],
+    "usefulFor": ["silhouette_family", "large_to_small_progression", "material_contrast", "resource_node_variant_planning"],
+    "limitations": ["mixed_material_families_per_sheet", "baked_rgb_background", "spacing_is_not_runtime_footprint_authority", "source_license_unverified"]
+  }]
+}

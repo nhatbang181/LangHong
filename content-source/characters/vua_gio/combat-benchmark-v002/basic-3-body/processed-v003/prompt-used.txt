@@ -1,0 +1,1 @@
+Corrected 2x3 body-only fan-finisher candidate. Exact standard-adult v0.3 skeleton and identity master, approximately 3.0 skeletal heads, shallow anticipation only, every pose at least 88% neutral height, stable root/feet line. Sequence: ready; shallow reach; brace; activate; recoil; recover. No fan or VFX in body layer. Solid #FF00FF.

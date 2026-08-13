@@ -1,0 +1,131 @@
+{
+  "$schema": "../../../../config/schemas/character-art-brief.schema.json",
+  "schemaVersion": 1,
+  "briefId": "artbrief.character.phase0_villager.v1",
+  "assetId": "character.phase0_villager.source",
+  "status": "draft",
+  "canonStatus": "benchmark_only",
+  "owner": "art-character",
+  "workingName": "Nhân vật làng mẫu Phase 0 — không canon",
+  "characterId": "character.phase0_villager",
+  "identityProfileId": "identity.phase0_villager.v1",
+  "purpose": "Benchmark hai rig, costume swap, AI-assisted concept và animation source round-trip trên cùng một identity.",
+  "rigTargets": ["combat_side", "overworld_3q"],
+  "gameplayContexts": [
+    {
+      "contextId": "context.combat_mobile_landscape",
+      "rigTarget": "combat_side",
+      "camera": "side-view, toàn thân, silhouette ưu tiên đòn đánh",
+      "targetCharacterHeightPx": 280
+    },
+    {
+      "contextId": "context.social_mobile_landscape",
+      "rigTarget": "overworld_3q",
+      "camera": "3/4 top-down, toàn thân, đọc được giữa đám đông",
+      "targetCharacterHeightPx": 48
+    }
+  ],
+  "artDirection": {
+    "styleProfileId": "style.lang_hong.overworld_pixel_inspired.v0_4_candidate",
+    "culturalPillars": [
+      "Nông thôn Việt Nam đương đại, ấm áp và có chi tiết đời sống thật",
+      "Trang phục cấu tạo hợp lý, tránh ghép biểu tượng văn hóa ngẫu nhiên",
+      "Gương mặt biểu cảm, vui nhưng không chibi hóa quá mức"
+    ],
+    "silhouetteKeywords": ["thân thiện", "nhanh nhẹn", "dễ nhận ở kích thước gameplay"],
+    "paletteProfileId": "palette.lang_hong.warm_rural.v1",
+    "prohibitedElements": [
+      "logo hoặc watermark",
+      "chữ giả do AI sinh",
+      "phụ kiện văn hóa không có lý do",
+      "chi tiết biến mất ở target gameplay size"
+    ]
+  },
+  "semanticParts": [
+    "body/head",
+    "body/torso",
+    "body/arm_upper_l",
+    "body/arm_lower_l",
+    "body/hand_l",
+    "body/arm_upper_r",
+    "body/arm_lower_r",
+    "body/hand_r",
+    "body/leg_upper_l",
+    "body/leg_lower_l",
+    "body/foot_l",
+    "body/leg_upper_r",
+    "body/leg_lower_r",
+    "body/foot_r",
+    "face/eyes",
+    "face/mouth",
+    "hair/back",
+    "hair/front",
+    "costume/upper",
+    "costume/lower",
+    "accessory/back",
+    "accessory/front"
+  ],
+  "cosmetics": {
+    "costumeCount": 3,
+    "hairCount": 2,
+    "accessoryCount": 1,
+    "requiredSlots": ["costume/upper", "costume/lower", "hair/back", "hair/front", "accessory/front"],
+    "fallbackRequired": true
+  },
+  "animations": [
+    { "clipId": "locomotion.idle", "rigTargets": ["combat_side", "overworld_3q"], "loop": true, "aiRole": "motion_reference_only" },
+    { "clipId": "locomotion.run", "rigTargets": ["combat_side", "overworld_3q"], "loop": true, "aiRole": "motion_reference_only" },
+    { "clipId": "combat.basic_attack", "rigTargets": ["combat_side"], "loop": false, "aiRole": "pose_reference_only" },
+    { "clipId": "reaction.hit", "rigTargets": ["combat_side"], "loop": false, "aiRole": "pose_reference_only" },
+    { "clipId": "social.emote_wave", "rigTargets": ["combat_side", "overworld_3q"], "loop": false, "aiRole": "motion_reference_only" }
+  ],
+  "technical": {
+    "sourceFormat": "psb",
+    "canvasByRig": [
+      { "rigTarget": "combat_side", "widthPx": 2048, "heightPx": 2048 },
+      { "rigTarget": "overworld_3q", "widthPx": 2048, "heightPx": 2048 }
+    ],
+    "pixelsPerUnit": 100,
+    "pivotPolicy": "bottom_center_template_v1",
+    "transparentBackground": true,
+    "textureClass": "texture.character_source_2k"
+  },
+  "aiPolicy": {
+    "allowedToolIds": ["openai.gpt-image-2", "adobe.firefly-image", "pixellab.pixel-service"],
+    "blockedCandidateToolIds": ["scenario.image-service"],
+    "generationPurpose": "concept_and_variant_only",
+    "requireReferenceConditioning": true,
+    "requireHumanPaintOver": true,
+    "allowArtistNamePrompts": false,
+    "rawOutputLocation": "restricted_art_storage",
+    "shipRawGeneration": false
+  },
+  "rightsReview": {
+    "status": "approved",
+    "requiredInputRights": ["project_owned", "licensed", "public_domain"],
+    "notes": "Người dùng xác nhận quyền sử dụng ảnh và consent cho character design trong Codex task ngày 2026-08-08. Raw photo chỉ là restricted source reference, không import runtime; ship vẫn cần human paint-over, layered source, art/technical approval và provenance hoàn chỉnh. Không dùng tên artist làm style prompt."
+  },
+  "acceptance": {
+    "requiredPreviews": [
+      "combat rig trên stage ở target camera",
+      "overworld rig trong nhóm 12 NPC",
+      "ba costume và hai tóc trên cả hai rig",
+      "idle, run, attack, hit và wave ở tốc độ thật"
+    ],
+    "hardGates": [
+      "identity nhất quán giữa hai rig",
+      "semantic part contract đầy đủ",
+      "source mở và sửa được bởi artist thứ hai",
+      "không raw AI output trong runtime tree",
+      "provenance và rights review complete trước approval",
+      "gameplay timing không đọc từ sprite hoặc Animator event"
+    ]
+  },
+  "outputs": [
+    { "outputId": "output.phase0_villager.combat_source", "rigTarget": "combat_side", "deliverable": "Layered PSB + game-size preview + native Unity rig candidate" },
+    { "outputId": "output.phase0_villager.overworld_source", "rigTarget": "overworld_3q", "deliverable": "Layered PSB + crowd preview + native Unity rig candidate" },
+    { "outputId": "output.phase0_villager.combat_spine_challenger", "rigTarget": "combat_side", "deliverable": "Same-source Spine benchmark export, không phải production baseline" }
+  ],
+  "createdAtUtc": "2026-08-08T00:00:00Z",
+  "updatedAtUtc": "2026-08-08T00:00:00Z"
+}

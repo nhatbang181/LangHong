@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-sprite-user-trial-004",
+  "createdAt": "2026-08-09",
+  "sourceTool": "AutoSprite",
+  "sourceToolVersion": "unknown",
+  "purpose": "Record user review of AutoSprite trials and retain only the accepted walk sheet as motion reference.",
+  "selectedReference": {
+    "path": "walk-selected-reference.png",
+    "sha256": "C580C77B5BC4D19F9562458AFD70ED54151A537222D08147A642B81AF4464B3F",
+    "dimensions": [1280, 1280],
+    "grid": [5, 5],
+    "status": "selected_motion_reference_only",
+    "usefulFor": [
+      "walk weight transfer",
+      "opposed arm and leg motion",
+      "side-view foot contact and passing poses"
+    ],
+    "limitations": [
+      "not approved as runtime sheet",
+      "25 cells are not an approved authored timeline",
+      "must be reduced to intentional unique walk drawings before production",
+      "exact combat master remains the character identity and proportion authority"
+    ]
+  },
+  "derivedMotionAnalysis": {
+    "status": "reference_timing_inspection_only",
+    "frameOrder": "source row-major, not approved as production timing",
+    "frames": "walk-analysis/frames-row-major/frame-01.png through frame-25.png",
+    "slowPreview": "walk-analysis/row-major-25f-slow.gif",
+    "labeledContactSheet": "walk-analysis/contact-sheet-f01-f25.png",
+    "rowPreviews": [
+      "walk-analysis/row-1-5f.gif",
+      "walk-analysis/row-2-5f.gif",
+      "walk-analysis/row-3-5f.gif",
+      "walk-analysis/row-4-5f.gif",
+      "walk-analysis/row-5-5f.gif"
+    ],
+    "finding": "The reference has clear contact, passing and weight-transfer poses, but production must explicitly select and order unique drawings; a generated 2x4 sheet must not be accepted from row-major plausibility alone.",
+    "poseDictionary": {
+      "wideStrideShapes": ["F01", "F08", "F14", "F20", "F21", "F25"],
+      "singleSupportPassingShapes": ["F04", "F05", "F10", "F11", "F16", "F17", "F22"],
+      "compressedOrCloseShapes": ["F06", "F12", "F18", "F23", "F24"],
+      "rule": "These cells are silhouette references only. Near/far leg identity and final temporal order are authored by the corrected storyboard, not inferred from row-major order."
+    }
+  },
+  "reviewedButNotRetained": [
+    {
+      "sha256": "1430AB89350EE933004531FC0D554F0E5DFC4BBCE753E161DD6941A6590BA997",
+      "status": "rejected_attack_direction",
+      "reason": "paper-fan identity and unrelated pose groups do not form a coherent electronic-fan attack"
+    },
+    {
+      "sha256": "E7C95BCF5BD21B64B7A65ACAA5262E36B5E86EDD6359BC943B232C16A4B8258B",
+      "status": "rejected_attack_direction",
+      "reason": "electronic fan disappears after two cells and the remaining cells are near-duplicate guard poses"
+    },
+    {
+      "sha256": "2CD0954E8E9A32BD5B0E4D9F1EB0795FA8C7924C9853D78CDB74C879A2F2FA84",
+      "status": "rejected_attack_direction",
+      "reason": "attacker, fan and oversized wind FX are baked together with inconsistent prop state and action order"
+    },
+    {
+      "sha256": "91A7239E49D87F26250EA9494BB47506F14F08296EBA48248EBB0A5F6FE506B4",
+      "status": "rejected_attack_direction",
+      "reason": "fan scale and form change across cells and the sequence reads as prop display rather than an attack"
+    },
+    {
+      "sha256": "8B73F6627B4E095DD6631036244F472C86A79DCD5596F63CE9BD7A7F10464259",
+      "status": "rejected_attack_direction",
+      "reason": "paper-fan choreography conflicts with the electronic-fan fantasy and repeats poses without clear contact causality"
+    }
+  ],
+  "rightsAndUse": {
+    "classification": "user_generated_autosprite_output",
+    "allowedUse": "local motion analysis only",
+    "visualConditioningAllowed": false,
+    "runtimeEligible": false,
+    "identityOrStyleAuthority": false,
+    "licenseStatus": "pending_tool_and_model_allowlist_review"
+  }
+}

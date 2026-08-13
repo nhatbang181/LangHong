@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.attack-1-sweep-v2.reference-selection",
+  "queryId": "gio-vuong.attack-1-sweep-v2",
+  "decision": "PENDING_HUMAN_REVIEW",
+  "primary": {
+    "id": "motionref.user-batch-009.action-sheets-preview-024-staff-warrior-green-part-2",
+    "path": "references/art-ai/motion-library/user-batch-009/action-sheets-preview/024-staff-warrior-green-part-2.png",
+    "role": "wide_sweep_startup_contact_followthrough",
+    "reason": "Only reviewed exact match with readable two-hand hip-led sweep and follow-through."
+  },
+  "secondary": [],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": "primary", "recovery": "storyboard-authored", "propOrFx": "separate wind arc" },
+  "learn": ["hip-led sweep", "rear-foot pivot", "wide contact arc"],
+  "doNotCopy": ["identity", "outfit", "source staff", "source proportions", "cast row"],
+  "rejectedCandidates": [],
+  "approvedBy": null,
+  "approvedAt": null
+}

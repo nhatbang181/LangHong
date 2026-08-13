@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-08-08",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=mwkZXDmEKq4",
+    "videoId": "mwkZXDmEKq4",
+    "title": "Chef RPG | 100 Ngày Trở Thành Vua Đầu Bếp",
+    "uploader": "Saikuno",
+    "durationSeconds": 6960,
+    "presentationWidth": 1920,
+    "presentationHeight": 1080
+  },
+  "capture": {
+    "workingWidth": 854,
+    "workingHeight": 480,
+    "sourceFrameRate": 30,
+    "sampleRateFps": 1,
+    "frameCount": 60,
+    "bursts": [
+      { "startSecond": 420, "durationSeconds": 10 },
+      { "startSecond": 600, "durationSeconds": 10 },
+      { "startSecond": 720, "durationSeconds": 10 },
+      { "startSecond": 4500, "durationSeconds": 10 },
+      { "startSecond": 5100, "durationSeconds": 10 },
+      { "startSecond": 6600, "durationSeconds": 10 }
+    ]
+  },
+  "rights": {
+    "status": "pending",
+    "allowedUse": "internal_visual_analysis_only",
+    "conditioningAllowed": false,
+    "trainingAllowed": false,
+    "runtimeAllowed": false,
+    "marketingAllowed": false
+  }
+}

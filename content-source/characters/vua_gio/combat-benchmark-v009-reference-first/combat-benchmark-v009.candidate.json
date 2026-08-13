@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "vua-gio-combat-benchmark-v009-reference-first",
+  "status": "rough-review-candidate",
+  "artDirectionAccepted": false,
+  "productionReady": false,
+  "identityAuthority": "content-source/characters/phase0_villager/combat-master-v001/deform-master-v004/processed-exact-side/combat_master-1.png",
+  "motionPolicy": "reference-first-no-blind-pick",
+  "simulationHz": 60,
+  "targetBakedIntoAttacker": false,
+  "fanGameplayContract": "one-burst-same-skill-timeline-no-persistent-entity",
+  "selectedFamilies": [
+    { "id": "idle", "drawings": 4, "selected": "idle/processed/candidate-v001" },
+    { "id": "walk", "drawings": 8, "selected": "walk/processed/candidate-v001" },
+    { "id": "attack-1-palm", "drawings": 4, "selected": "attack-1-palm/processed/candidate-v001" },
+    { "id": "attack-2-kick", "drawings": 6, "selected": "attack-2-kick/processed/candidate-v002-selected" },
+    { "id": "attack-3-wind-release", "drawings": 4, "selected": "attack-3-wind-release/processed/candidate-v001" },
+    { "id": "fx-wind-projectile", "drawings": 4, "selected": "fx-wind-projectile/processed/candidate-v001" },
+    { "id": "fan-prop", "drawings": 4, "selected": "fan-prop/processed/candidate-v002-selected" }
+  ],
+  "rejectedEvidence": [
+    {
+      "path": "attack-2-kick/raw/raw-v001-rejected-high-knee-ending.png",
+      "reason": "final drawing holds raised knee instead of grounded replant"
+    },
+    {
+      "path": "fan-prop/raw/raw-v001.png",
+      "reason": "materialization frame keyed empty and active wind touched cell edge"
+    }
+  ],
+  "openGaps": [
+    "fan deploy body motion exact reference remains NO_MATCH",
+    "human cleanup and art approval pending",
+    "target reactions and contact composites not generated",
+    "Unity import and runtime validation PENDING USER-RUN"
+  ]
+}

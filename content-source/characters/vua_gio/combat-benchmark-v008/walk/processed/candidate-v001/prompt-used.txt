@@ -1,0 +1,22 @@
+STYLE PROFILE: style.lang_hong.combat_pixel_inspired.v0_4_candidate, version 0.4.0, candidate.
+REPRESENTATION: combat_animation, side-view facing screen-right, body-only walk.
+
+Create exactly one 2D sprite animation sheet: 2 rows x 4 columns, exactly 8 equal invisible cells, read left-to-right across row 1 then row 2. Solid flat #FF00FF background. No borders, labels, text, guides, shadows, props, fan, wind, dust, FX, target, or ground plane.
+
+Image 1 is the exclusive exact identity, anatomy, outfit, proportion and pixel-language master. Preserve the same adult bald cranium, one near eye, strict side-profile nose/chin, white short-sleeve collared shirt with sparse pale-blue floral clusters, dark straight trousers, dark shoes, approximately 3.7 skeletal heads tall, and the exact arm, leg and shoe thickness. Do not redesign, beautify, make chibi, add hair, alter the shirt, or rotate into three-quarter view.
+
+Image 2 is the 2x4 scale-and-root anchor. Preserve its exact cell locations, camera distance, standing-equivalent anatomical scale, body-root position, grounded foot-contact line and safe padding. Change only the complete-frame body poses. Never cut the character into parts and never deform a single bitmap.
+
+Image 3 is a walk pose dictionary only. It is not a timeline and must not be copied row-major. Use only its believable grounded stride, low foot clearance, arm-leg opposition and weight transfer.
+
+Eight in-place walk drawings with near/far limb identity held consistently through the whole cycle:
+1. Contact A: near heel lands forward, far toe remains behind; far arm forward, near arm back.
+2. Down A: weight settles onto near foot, both knees flex slightly, far heel leaves ground; pelvis lowers subtly.
+3. Passing A: near leg supports directly under pelvis, far foot passes low beside it; hands cross their neutral swing region.
+4. Up A: far foot and knee advance low toward the next contact, near heel begins to lift; never read as standing still with one heel raised.
+5. Contact B: far heel lands forward, near toe pushes behind; arm opposition fully swaps.
+6. Down B: weight settles onto far foot, both knees flex slightly, near heel leaves ground; same low pelvis amplitude as drawing 2.
+7. Passing B: far leg supports directly under pelvis, near foot passes low; hands cross neutral without changing near/far identity.
+8. Up B: near foot advances low, far heel lifts, creating a direct seamless path back to drawing 1.
+
+Keep root in-place, full body inside the central 60-70% safe area, identical standing-equivalent scale, stable feet baseline, low natural knee lift, slight controlled pelvis bob only. Arms must swing opposite the advancing leg. No duplicated poses, no foot teleport, no backwards frame, no leg identity swap, no marching high knee, no moonwalk, no idle heel-lift pose, no zoom, no soft blur, no uniform dithering or micro-noise. Crisp deliberate pixel-inspired clusters, selective one-pixel dark contour, binary-looking edges. Entire subject and every limb fully inside each cell with magenta margin on all sides.

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-sprite-local-analysis-003",
+  "createdAt": "2026-08-09",
+  "purpose": "Local pose-clarity and secondary-motion analysis for redesigning Vua Gio attacks before regeneration.",
+  "sources": [
+    {
+      "path": "references/Animation/spryte-walk.png",
+      "sha256": "DEAA52AB26804B9E06ABD51140A9D6035C6F7A1B24EA05E1EF8AAE157CE805ED",
+      "dimensions": [2560, 2560],
+      "grid": [5, 5],
+      "labeledReview": "walk-labeled-5x5.png"
+    },
+    {
+      "path": "references/Animation/spryte-idle.png",
+      "sha256": "CE83EC44A3B95A197B3868FB02ED1692DC18CB7A42C05930C25D830FA168727E",
+      "dimensions": [2560, 2560],
+      "grid": [5, 5],
+      "labeledReview": "idle-labeled-5x5.png"
+    },
+    {
+      "path": "references/Animation/spryte-run.png",
+      "sha256": "B5520F1A636674850F6B69F06EBB1716A4EBAC9529144132971F443CE8F6F836",
+      "dimensions": [2560, 2560],
+      "grid": [5, 5],
+      "labeledReview": "run-labeled-5x5.png"
+    }
+  ],
+  "rightsAndUse": {
+    "classification": "user_supplied_local_reference",
+    "allowedUse": "pose analysis only",
+    "visualConditioningAllowed": false,
+    "runtimeEligible": false,
+    "identityOrStyleAuthority": false
+  },
+  "observations": {
+    "useful": [
+      "Each readable pose has one dominant action line rather than unrelated arm gestures.",
+      "Run poses clearly oppose arms and legs and show contact, compression, passing and airborne extremes.",
+      "Hair and cloth lag the pelvis and torso instead of initiating motion.",
+      "The character scale and facing remain broadly consistent across pose variants."
+    ],
+    "doNotCopy": [
+      "The 5x5 row-major order is not a trustworthy animation timeline; pose clusters are shuffled and repeated.",
+      "Idle cells are near-duplicates and include inconsistent white/gray backgrounds and baked shadows.",
+      "The reference character, proportions, costume, rendering style and hair motion are not Vua Gio art references.",
+      "The sheets contain no attack contact, prop causality, hit/block/whiff timing or target reaction evidence."
+    ],
+    "derivedRules": [
+      "One action family per generated sheet.",
+      "Every pose must have a named mechanical purpose: ready, acquire/load, release, contact, follow or recovery.",
+      "A prop state cannot change without a visible acquisition, placement or opening pose.",
+      "Secondary motion follows the body by one visual beat.",
+      "Duplicate poses are allowed only as intentional holds or shared endpoints, never as filler."
+    ]
+  }
+}

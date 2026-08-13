@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "intakeId": "identity-intake.phase0_villager.001",
+  "assetId": "character.phase0_villager.style_anchor",
+  "assetVersion": "0.1.0",
+  "status": "rights_confirmed_reference_only",
+  "canonStatus": "non_canon_generation_candidate",
+  "owner": "art-character",
+  "purpose": "identity_and_outfit_review_only",
+  "identityCandidate": {
+    "definingTrait": "completely_bald_head",
+    "face": "adult Vietnamese man; oval head; high forehead; straight dark eyebrows; narrow almond eyes; defined cheekbones; straight nose; medium lips; calm slightly serious expression",
+    "body": "lean average build with slightly broad shoulders",
+    "outfit": "light lavender-gray patterned short-sleeve button-up, black knee-length shorts, dark sandals"
+  },
+  "inputs": [
+    {
+      "path": "references/01-face-primary.png",
+      "role": "primary_face_identity",
+      "sha256": "sha256:a17374daa06b3c5698ff6b803ef32f295a159d4655b9e186f830a541d494b115"
+    },
+    {
+      "path": "references/02-standing-outfit.png",
+      "role": "standing_proportion_and_outfit",
+      "sha256": "sha256:af193d24917fc55d11b1e8a6a325f46ef6bc8c840186af876eecf9be1f952390"
+    },
+    {
+      "path": "references/03-seated-angle-outfit.png",
+      "role": "secondary_face_angle_and_outfit",
+      "sha256": "sha256:f8ff94f912f581abfe08d6876fc00d309dde73a65b0212b29d865fc0e5e9fe7e"
+    }
+  ],
+  "rights": {
+    "status": "user_confirmed_for_character_design",
+    "personConsentConfirmed": true,
+    "imageUsageRightsConfirmed": true,
+    "conditioningAllowed": true,
+    "productionUseAllowed": true,
+    "shipAllowed": false
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "generatedAtUtc": "2026-08-08T06:47:38.0360910Z",
+    "promptHash": "sha256:91a272e9ca2bcdd7ca2a47f9829edb583d24af60714b0c153059bbc444b2129d",
+    "workflowHash": "sha256:e7a21e451dfd7603c565cf98d57ce8c9b5c96b0d14e2472a8d9eb9c166d0b2eb"
+  },
+  "output": {
+    "path": "generation/character-style-anchor-v001.png",
+    "sha256": "sha256:c75f3e4701f5760accb4e5bedc04f6dad6fe8418293246f0a4fcc053887af692",
+    "selected": false,
+    "humanPaintOver": false,
+    "layeredSource": false,
+    "technicalApproval": false,
+    "artApproval": false,
+    "rightsApproval": true
+  },
+  "reviewNotes": [
+    "Use only to review facial identity, bald silhouette and outfit direction.",
+    "Do not use as mannequin, final sprite, animation authority, conditioning input or runtime asset.",
+    "Full-body and gameplay-thumbnail proportions require the accepted v0.3 mannequin contract.",
+    "The user explicitly confirmed consent and image-usage rights in the Codex task on 2026-08-08; raw photos remain restricted source references and are not runtime assets.",
+    "Ship approval remains false until human paint-over, layered source, art review and technical review are complete."
+  ]
+}

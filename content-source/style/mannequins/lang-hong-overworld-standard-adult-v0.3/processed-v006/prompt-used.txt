@@ -1,0 +1,10 @@
+Use case: style-transfer
+Asset type: project-native four-direction overworld mannequin benchmark
+
+Use Image 1 as the appearance reference: preserve its soft sculpted gray pixel-inspired rendering, organic connected silhouette, subtle cool shadows and pale highlights. Use Image 2 as the authoritative geometry guide: follow its 2x2 order, measured adult proportions, landmarks, cardinal yaw and feet line, but reproduce no guide marks. Use Image 3 as the side-profile reference: retain its near-90-degree west/east anatomy, asymmetric nose/chin direction, stacked shoulder/hip depth and limited far-limb visibility, while replacing its green diagnostic palette and robotic segmentation with Image 1's organic finish.
+
+Create exactly one square 2x2 sheet on uniform solid #FF00FF. Order: SOUTH/front, WEST, EAST, NORTH/back. Use one neutral bald adult mannequin per cell with identical scale/anatomy and aligned feet. No labels, separators, guides, shadows, props, clothes, hair, identity, portrait, UI, text or scenery.
+
+Use a continuous organic body without mechanical joints or mannequin seams. Neutral pearl-gray/lavender-gray ramp, selective deep violet-gray contour, cool shadows and warm highlights; deliberate connected clusters, 4–6 value steps per material and at most eight non-background colors. About 3.0 skeletal heads tall, narrow angular bald cranium, readable neck, natural shoulders/torso/hips/limbs and small functional feet; not baby-chibi or tall fashion proportions.
+
+South/front has exactly two tiny symmetric dark eye markers. West/east are true 90-degree cardinal side profiles, never 45-degree bodies: modest forehead–nose–chin profile, exactly one near eye, chest not facing camera, stacked shoulders/hips, one dominant near arm/leg and only a 10–30% far-limb sliver. East/west mirror anatomically. North/back has no facial marks. Elevated top-down camera may show only a subtle top plane on cranium/shoulders.

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sourceGrid": {
+    "rows": 3,
+    "columns": 4,
+    "readOrder": "row_major"
+  },
+  "slots": [
+    { "frame": 0, "slot": "head/base", "file": "parts/head-base.png" },
+    { "frame": 1, "slot": "body/torso", "file": "parts/body-torso.png" },
+    { "frame": 2, "slot": "body/pelvis", "file": "parts/body-pelvis.png" },
+    { "frame": 3, "slot": "costume/upper-overlay", "file": "parts/costume-upper-overlay.png" },
+    { "frame": 4, "slot": "arm/far/upper", "file": "parts/arm-far-upper.png" },
+    { "frame": 5, "slot": "arm/far/lower-hand", "file": "parts/arm-far-lower-hand.png" },
+    { "frame": 6, "slot": "arm/near/upper", "file": "parts/arm-near-upper.png" },
+    { "frame": 7, "slot": "arm/near/lower-hand", "file": "parts/arm-near-lower-hand.png" },
+    { "frame": 8, "slot": "leg/far/upper", "file": "parts/leg-far-upper.png" },
+    { "frame": 9, "slot": "leg/far/lower-foot", "file": "parts/leg-far-lower-foot.png" },
+    { "frame": 10, "slot": "leg/near/upper", "file": "parts/leg-near-upper.png" },
+    { "frame": 11, "slot": "leg/near/lower-foot", "file": "parts/leg-near-lower-foot.png" }
+  ],
+  "status": "candidate_requires_human_layer_cleanup",
+  "runtimeEligible": false
+}

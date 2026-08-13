@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "mannequin.lang_hong.overworld.standard_adult.v0_3",
+  "status": "pending_human_art_review",
+  "canonStatus": "benchmark_candidate_only",
+  "owner": "art-character",
+  "recordedAtUtc": "2026-08-08T00:00:00Z",
+  "styleProfile": {
+    "profileId": "style.lang_hong.overworld_pixel_inspired.v0_3_candidate",
+    "version": "0.3.0",
+    "path": "../../../../config/art/style-profiles/lang-hong-overworld-pixel-inspired.v0.3.json"
+  },
+  "representation": "mannequin",
+  "identityApplied": false,
+  "conditioning": {
+    "projectOwnedGeometryGuide": {
+      "path": "references/mannequin-geometry-guide.png",
+      "sha256": "sha256:121e31e8bf63026d085cd60a47b3f446032f8dba580340bc4cce42dc432b9f55"
+    },
+    "projectOwnedCandidateReferences": [
+      "mannequin.v004.appearance_only",
+      "mannequin.v005.cardinal_side_geometry"
+    ],
+    "analysisOnlyReferencePacksUploaded": false,
+    "identityPhotosUploaded": false,
+    "notes": "Reference packs 001/002 were inspected locally to derive abstract rules but were not uploaded to ImageGen. v006/v007 used only the project-owned guide plus project-owned AI candidate v004 for rendering language and v005 for cardinal side geometry; no identity photos were uploaded."
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "providerTimestampAvailable": false,
+    "attempts": [
+      {
+        "attemptId": "mannequin.v005",
+        "status": "superseded_by_v007",
+        "rawPath": "generations/mannequin-raw-v005.png",
+        "rawSha256": "sha256:c5dd97ca4b21c5a7b929e3828e315e46074d85b221e268bce6f13463716e1dda",
+        "promptPath": "generations/mannequin-v005.prompt.txt",
+        "promptSha256": "sha256:ae9473b4d7e4621e9c3cba43096b27624286c5755f96d653f19c855742967dcf"
+      },
+      {
+        "attemptId": "mannequin.v006",
+        "status": "rejected_target_size_face_gate",
+        "rawPath": "generations/mannequin-raw-v006.png",
+        "rawSha256": "sha256:fd11bb4edc559e23a78c61160fd0ed33045d3280f215a2bada8cc1dab06076f7",
+        "promptPath": "generations/mannequin-v006.prompt.txt",
+        "promptSha256": "sha256:2d8c63afe67f1395db23e17c0fdd4faa3c117ebc78ae398216b62713e20b47f8",
+        "reason": "Organic v004-like rendering and v0.3 cardinal geometry passed visual review, but the front eye markers vanished under nearest-neighbor downscaling to 48 px."
+      },
+      {
+        "attemptId": "mannequin.v007",
+        "status": "pending_human_art_review",
+        "rawPath": "generations/mannequin-raw-v007.png",
+        "rawSha256": "sha256:d4edda6acab53420f629e189632eda0b89b61922650fd86a64f9fb8e78cf8ab5",
+        "promptPath": "generations/mannequin-v007.prompt.txt",
+        "promptSha256": "sha256:600035a06007fbc7cf14c897cfdd5278432b244c988bf01c93837e82620aa1a7"
+      }
+    ]
+  },
+  "processing": {
+    "processor": "generate2dsprite",
+    "resampling": "nearest",
+    "paletteColors": 8,
+    "binaryAlpha": true,
+    "componentMode": "all",
+    "cellSizePx": 64,
+    "targetBodyHeightPx": 48,
+    "technicalQc": {
+      "passed": true,
+      "frameCount": 4,
+      "outputSubjectHeightMeanPx": 47.25,
+      "bodyScaleCv": 0.1295067291496462,
+      "bodyScaleCvLimit": 0.15,
+      "bodyScaleCvRationale": "Four cardinal mannequin views intentionally change projected body area: side torso target is 0.68x south width. Height and feet-anchor gates remain strict.",
+      "anchorYStd": 0.017935059217426892,
+      "edgeTouchCount": 0,
+      "pasteClampedCount": 0,
+      "visibleRgbaColorCount": 8,
+      "alphaValues": [0, 255]
+    }
+  },
+  "output": {
+    "sheetPath": "processed-v007/sheet-transparent.png",
+    "sheetSha256": "sha256:ee02288aad37131733ddcf3c443f3e6e86cf5e5deb6ce02d0f4d5dfadef00fd2",
+    "previewPath": "processed-v007/mannequin-preview-6x.png",
+    "previewSha256": "sha256:507d14b45d4d7652b491b3375ad58b1e459e4bc7dbb7ab6ae3566a0fcf9e631c",
+    "targetBackgroundPreviewPath": "processed-v007/mannequin-target-backgrounds.png",
+    "targetBackgroundPreviewSha256": "sha256:8b96a690b093b9db28402e98fa639bd401cb7ab063133d6df6bfde7e785b89df",
+    "selected": true,
+    "humanPaintOver": false,
+    "layeredSource": false
+  },
+  "artReview": {
+    "passed": false,
+    "status": "direction_approved_for_identity_spike",
+    "sideProfileGate": "passed_candidate_review",
+    "frontEyeMarkerGate": "passed_target_size_candidate_review",
+    "renderingGate": "passed_candidate_review",
+    "observations": [
+      "v007 combines v004's organic pearl-gray rendering with v005/v0.3 cardinal side geometry.",
+      "South retains two symmetric dark eye clusters at 48 px; west/east retain one near-eye cluster each; north has no face marker.",
+      "West/east use asymmetric forehead-nose-chin profiles, stacked near/far depth and no chest-facing-camera leakage.",
+      "All four views remain aligned at 47-48 logical pixels and read on light, mid-value, and dark backgrounds."
+    ],
+    "reviewQuestions": [
+      "Approve v007's organic gray rendering plus near-90-degree west/east silhouette as the mannequin direction for the game?",
+      "Approve the two-front-eye/one-side-eye/no-back-eye marker system before identity and clothing are applied?",
+      "Should the side nose/chin projection be softened during human paint-over, or retained for maximum gameplay readability?"
+    ]
+  },
+  "approval": {
+    "mannequin": "approved_for_identity_spike_not_production",
+    "art": "pending",
+    "technical": "passed_candidate_qc_only",
+    "rights": "project_owned_geometry_only"
+  }
+}

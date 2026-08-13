@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.top-down-ruins-material-variants-pack-001",
+  "title": "Top-down ruins material variants reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "top_down_ruin",
+  "purpose": "Internal analysis reference for ruin material families, breakup states and landmark-to-debris progression.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.ruins001.showcase", "path": "images/01-top-down-ruins-showcase-sheet.png", "sha256": "2F58E5E8726AD65789B65701F6B49EEB70449829F78F1CBFD161EFA07434C1A3", "dimensions": [720, 480], "semanticTags": ["top_down", "ruin", "landmark", "bone", "brick", "stone", "sandstone", "tree", "snow"], "usefulFor": ["ruin_taxonomy", "landmark_silhouette", "material_family_comparison"], "limitations": ["collision_bearing_objects", "requires_one_by_one_production_authoring", "not_runtime_footprint_authority", "source_license_unverified"] },
+    { "id": "propref.ruins001.bone-tree-brick-stone-variants", "path": "images/02-bone-tree-brick-stone-ruin-variants.png", "sha256": "D91D3A250383C97900763EEF0BD44B22B88B480300F175685BBD2695E46DD03B", "dimensions": [720, 480], "semanticTags": ["top_down", "ruin", "bone", "tree_stone", "brick", "stone_circle", "size_variants", "debris"], "usefulFor": ["breakup_progression", "size_progression", "debris_family"], "limitations": ["collision_bearing_objects", "requires_one_by_one_production_authoring", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.ruins001.moss-tower-sandstone-snow-variants", "path": "images/03-moss-tower-sandstone-snow-ruin-variants.png", "sha256": "CCBB9CC928E76DD103C4B640E3C990F3DCCBDFF2290243A650AF9F2E5D181425", "dimensions": [720, 480], "semanticTags": ["top_down", "ruin", "moss", "tower", "sandstone", "snow", "size_variants", "debris"], "usefulFor": ["biome_material_variants", "breakup_progression", "landmark_to_debris"], "limitations": ["collision_bearing_objects", "requires_one_by_one_production_authoring", "baked_rgb_background", "source_license_unverified"] }
+  ]
+}

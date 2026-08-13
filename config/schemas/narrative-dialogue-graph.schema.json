@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.local/schemas/narrative-dialogue-graph.schema.json",
+  "title": "Làng Hóng narrative dialogue graph pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "packId",
+    "contentVersion",
+    "localizationSource",
+    "allowedOutcomeIds",
+    "graphs"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "packId": {
+      "$ref": "#/$defs/stableId"
+    },
+    "contentVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "localizationSource": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowedOutcomeIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/stableId"
+      }
+    },
+    "graphs": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/$defs/graph"
+      }
+    }
+  },
+  "$defs": {
+    "stableId": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 128,
+      "pattern": "^[a-z0-9][a-z0-9_.-]*$"
+    },
+    "graph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "startNodeId",
+        "nodes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/stableId"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "startNodeId": {
+          "$ref": "#/$defs/stableId"
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 128,
+          "items": {
+            "$ref": "#/$defs/node"
+          }
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "speakerId",
+        "lineKey",
+        "choices"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/stableId"
+        },
+        "speakerId": {
+          "$ref": "#/$defs/stableId"
+        },
+        "lineKey": {
+          "$ref": "#/$defs/stableId"
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/choice"
+          }
+        }
+      }
+    },
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "textKey",
+        "terminal",
+        "requiredAllFacts",
+        "forbiddenAnyFacts",
+        "outcomeIds"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/stableId"
+        },
+        "textKey": {
+          "$ref": "#/$defs/stableId"
+        },
+        "terminal": {
+          "type": "boolean"
+        },
+        "nextNodeId": {
+          "$ref": "#/$defs/stableId"
+        },
+        "requiredAllFacts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/stableId"
+          }
+        },
+        "forbiddenAnyFacts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/stableId"
+          }
+        },
+        "outcomeIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 8,
+          "items": {
+            "$ref": "#/$defs/stableId"
+          }
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "terminal": {
+              "const": true
+            }
+          },
+          "not": {
+            "required": [
+              "nextNodeId"
+            ]
+          }
+        },
+        {
+          "required": [
+            "nextNodeId"
+          ],
+          "properties": {
+            "terminal": {
+              "const": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

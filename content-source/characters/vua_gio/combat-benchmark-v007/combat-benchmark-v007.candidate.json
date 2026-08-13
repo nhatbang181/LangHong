@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "combat_benchmark.vua_gio.v007.recreate_body_review",
+  "createdAt": "2026-08-09",
+  "status": "revision_required_after_user_motion_review",
+  "runtimeEligible": false,
+  "canonicalSpec": "docs/features/combat/vua-gio-character-kit.md",
+  "styleProfile": {
+    "path": "config/art/style-profiles/lang-hong-combat-pixel-inspired.v0.4.json",
+    "profileId": "style.lang_hong.combat_pixel_inspired.v0_4_candidate",
+    "version": "0.4.0",
+    "status": "candidate"
+  },
+  "references": {
+    "exactMaster": {
+      "path": "../../phase0_villager/combat-master-v001/deform-master-v004/processed-exact-side/combat_master-1.png",
+      "sha256": "626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9",
+      "role": "exclusive identity, anatomy, costume and proportion authority"
+    },
+    "walkMotion": {
+      "path": "../../../../references/art-ai/combat-motion-packs/auto-sprite-user-trial-004/walk-selected-reference.png",
+      "role": "weight-transfer and cadence reference only"
+    },
+    "anchor2x2": "references/body-anchor-2x2.png",
+    "anchor2x3": "references/body-anchor-2x3.png",
+    "anchor2x4": "references/body-anchor-2x4.png"
+  },
+  "generationPolicy": {
+    "source": "built_in_imagegen",
+    "processor": "generate2dsprite deterministic processor",
+    "completeFrameSwap": true,
+    "bodyFanFxTargetSeparate": true,
+    "fanPropGenerated": false,
+    "fxGenerated": false,
+    "targetGenerated": false,
+    "unityOpened": false
+  },
+  "actions": {
+    "walk": {
+      "status": "rejected_user_motion_frame_order",
+      "grid": [2, 4],
+      "uniqueDrawings": 8,
+      "selectedRaw": "walk/raw/raw-v003.png",
+      "selectedRawSha256": "19BE76D8230A26007AE466B97738C58B7D7D7355D5881AC5755CEF0BB01B61B8",
+      "sheet": "walk/processed/selected-v003/sheet-transparent.png",
+      "sheetSha256": "E91B745D20FDEC572A528EB48DCF0B02BD1B053F46DCDD1DF9E2CFAAF3476978",
+      "contactSheet": "walk/processed/selected-v003/contact-sheet-labeled.png",
+      "previewGif": "walk/processed/selected-v003/preview-slow.gif",
+      "qc": {
+        "frameCount": 8,
+        "emptyFrames": 0,
+        "edgeTouchFrames": 0,
+        "pasteClampedFrames": 0,
+        "bodyScaleCv": 0.06460174132300794,
+        "anchorYStd": 0.06406255281017187,
+        "bodyScaleGate": "pass",
+        "rawAnchorGate": "fail_above_0.05",
+        "outputFeetAlignment": "processor_aligned_review_only",
+        "motionSemanticGate": "fail_user_review_leg_phase_and_loop_order"
+      },
+      "rejectedAttempts": [
+        {"raw": "walk/raw/raw-v001.png", "reason": "up poses read as marching high-knee and passing/compression were unclear"},
+        {"raw": "walk/raw/raw-v002.png", "reason": "gait improved but raw row/root alignment exceeded the grounded anchor gate"}
+      ]
+    },
+    "chuongGio": {
+      "status": "selected_review_candidate",
+      "grid": [2, 2],
+      "uniqueDrawings": 4,
+      "designChange": "reduced from six to four unique mechanical poses to eliminate filler and duplicate contact frames",
+      "selectedRaw": "chưởng-gió/raw/raw-v005.png",
+      "selectedRawSha256": "4A0CC5ABB7450D82A16B766607EACBA526EB10328790D0ECD8FA6936C7C2BD4F",
+      "sheet": "chưởng-gió/processed/selected-v005/sheet-transparent.png",
+      "sheetSha256": "002066324AE329ECFB4801E38B403F53606015B3156E67B34982BF9FE960D9DA",
+      "contactSheet": "chưởng-gió/processed/selected-v005/contact-sheet-labeled.png",
+      "previewGif": "chưởng-gió/processed/selected-v005/preview-slow.gif",
+      "qc": {
+        "frameCount": 4,
+        "emptyFrames": 0,
+        "edgeTouchFrames": 0,
+        "pasteClampedFrames": 0,
+        "bodyScaleCv": 0.0729537544657153,
+        "anchorYStd": 0.03435331308130984,
+        "groundedTechnicalGate": "pass"
+      }
+    },
+    "kick": {
+      "status": "rejected_user_motion_no_strike_read",
+      "grid": [2, 4],
+      "uniqueDrawings": 8,
+      "requestedMeaning": "low turning kick at ankle or shin lane",
+      "generatedMeaning": "low-to-mid straight push kick",
+      "selectedRaw": "quét-gió/raw/raw-v003.png",
+      "selectedRawSha256": "3BFCF3A0E07497E6866D5016BACEC0A91C40AF7B21EBEDE552D0755C39288252",
+      "sheet": "quét-gió/processed/candidate-v003/sheet-transparent.png",
+      "sheetSha256": "88C3137852B0622B4AB7782B9996F91DBF1E4D0EBE9BDC139AFBF0899043D057",
+      "contactSheet": "quét-gió/processed/candidate-v003/contact-sheet-labeled.png",
+      "previewGif": "quét-gió/processed/candidate-v003/preview-slow.gif",
+      "qc": {
+        "frameCount": 8,
+        "emptyFrames": 0,
+        "edgeTouchFrames": 0,
+        "pasteClampedFrames": 0,
+        "bodyScaleCv": 0.03807980950062753,
+        "anchorYStd": 0.03361232774310867,
+        "technicalContainment": "pass",
+        "motionSemanticGate": "fail_user_review_leg_raise_without_hip_drive_contact_or_recoil"
+      }
+    },
+    "batQuatBody": {
+      "status": "pending_separate_fan_entity_contract_review",
+      "grid": [2, 4],
+      "uniqueDrawings": 8,
+      "selectedRaw": "bật-quạt-body/raw/raw-v001.png",
+      "selectedRawSha256": "D0B7C511FFF92F4604AC260CA7FF42BD706FBE77F946560DC50D3570EA449792",
+      "sheet": "bật-quạt-body/processed/selected-v001/sheet-transparent.png",
+      "sheetSha256": "DF6B07B8AD43CE902444E23F15C0CC1E91786893AB5DF75692F1A425C34AB7E3",
+      "contactSheet": "bật-quạt-body/processed/selected-v001/contact-sheet-labeled.png",
+      "previewGif": "bật-quạt-body/processed/selected-v001/preview-slow.gif",
+      "qc": {
+        "frameCount": 8,
+        "emptyFrames": 0,
+        "edgeTouchFrames": 0,
+        "pasteClampedFrames": 0,
+        "bodyScaleCv": 0.041965621068274346,
+        "anchorYStd": 0.0296471759400091,
+        "technicalContainment": "pass",
+        "fanCausality": "body animation may request spawn and activate cues, but the authoritative 60 Hz simulation owns fan entity lifetime and hitbox windows independently"
+      }
+    }
+  },
+  "reviewGate": {
+    "userMustDecide": [
+      "approve a corrected walk pose-order storyboard derived from explicit reference cells before any regeneration",
+      "accept the four-drawing palm strike",
+      "approve a corrected kick storyboard with visible hip drive, contact and recoil before any regeneration",
+      "choose whether the separate fan entity emits one burst or periodic pulses while it persists",
+      "accept deploy-body crouch and hand path before generating electronic fan states EF-1 through EF-5"
+    ],
+    "nextAfterApproval": "regenerate only rejected body actions from approved pose-order boards; after attacker approval generate canonical electronic fan prop states, composite only with BQ body, then generate separate wind FX and target reactions"
+  }
+}

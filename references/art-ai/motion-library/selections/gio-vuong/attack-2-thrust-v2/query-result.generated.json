@@ -1,0 +1,105 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "gio-vuong.attack-2-thrust-v2",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "props",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-005.action-sheets-012-spear-user-action-sheet",
+                           "relativePath":  "user-batch-005/action-sheets/012-spear-user-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  3,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "simplified_silhouette",
+                                               "motion_only_not_style",
+                                               "preview_spacing_is_not_runtime_timing"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-045-spear-monk-part-1",
+                           "relativePath":  "user-batch-007/action-sheets-preview/045-spear-monk-part-1.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  3,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "long_spear_changes_reach",
+                                               "motion_only_not_style",
+                                               "run_attack_needs_authored_recovery"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-046-spear-monk-part-2",
+                           "relativePath":  "user-batch-007/action-sheets-preview/046-spear-monk-part-2.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  0,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "no_wide_sweep",
+                                               "motion_only_not_style",
+                                               "fall_rows_not_attacker_reference"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

@@ -1,0 +1,75 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "vua-gio.palm-wind-v1",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+                           "relativePath":  "user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  7,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "attack_has_no_clear_follow_through",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-014-orange-haired-martial-artist-part-2",
+                           "relativePath":  "user-batch-007/action-sheets-preview/014-orange-haired-martial-artist-part-2.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  5,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "kick_is_high_roundhouse_family",
+                                               "recovery_is_incomplete",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

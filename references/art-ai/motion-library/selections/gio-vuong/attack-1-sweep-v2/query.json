@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.attack-1-sweep-v2",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["staff_sweep"],
+    "props": ["polearm"],
+    "mechanics": ["wide_sweep", "two_hand_grip", "hip_rotation"]
+  },
+  "softPreferences": [
+    { "field": "usefulFor", "values": ["sweep_anticipation", "sweep_contact_arc", "sweep_follow_through"], "weight": 3 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

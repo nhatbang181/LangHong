@@ -1,0 +1,18 @@
+STYLE PROFILE: style.lang_hong.combat_pixel_inspired.v0_4_candidate, version 0.4.0, candidate.
+REPRESENTATION: combat_animation, side-view facing screen-right, body-only front thrust kick.
+
+Create exactly one 2D sprite animation sheet: 2 rows x 3 columns, exactly 6 equal invisible cells, read left-to-right across row 1 then row 2. Solid flat #FF00FF background. No borders, labels, text, guides, shadows, props, fan, wind, dust, FX, target, or ground plane.
+
+Image 1 is the exclusive exact identity, anatomy, outfit, proportion and pixel-language master. Preserve the same adult bald cranium, one near eye, strict side-profile nose/chin, white short-sleeve collared shirt with sparse pale-blue floral clusters, dark straight trousers, dark shoes, approximately 3.7 skeletal heads tall, and the exact arm, leg and shoe thickness. Do not redesign, make chibi, add hair, alter the shirt, or rotate into three-quarter/back view.
+
+Image 2 is the 2x3 scale-and-root anchor. Preserve its exact cell locations, camera distance, standing-equivalent anatomical scale, body-root position, grounded support-foot line and safe padding. Change only the complete-frame body poses. Natural compression and kick extension may change pose bbox, but never zoom or resize anatomy between cells.
+
+One coherent six-drawing empty-hand front thrust kick aimed at the opponent's low abdomen, driven by the pelvis and heel/sole—not a held leg raise:
+1. Side combat guard: both feet grounded, hands protecting torso, balanced and empty-handed.
+2. Load/compress: support foot takes weight, support knee flexes, pelvis shifts slightly back and down, kicking heel draws behind; readable anticipation.
+3. Short chamber: kicking knee travels forward but heel stays tucked beneath pelvis; support knee remains flexed, arms counterbalance. This is a brief transition, not a held pose.
+4. Fast extension passing drawing: pelvis drives sharply toward screen-right before the lower leg opens; heel travels horizontally toward target, torso counter-leans, support foot braces. Strong forward force, no hold.
+5. Contact extreme: heel/sole clearly reaches the low-abdomen contact lane, kicking leg nearly straight but knee not hyperlocked, pelvis at furthest forward point, support leg visibly bears reaction force, arms counterbalance. This is unmistakably a strike.
+6. Recoil/replant: heel snaps back under pelvis and kicking foot descends toward ground; torso unwinds, still visibly between contact and guard rather than duplicating drawing 1.
+
+Keep full body inside the central 60-70% safe area, identical standing-equivalent scale, shared grounded support-foot baseline, exact side profile and consistent limb identity. No fan, projectile or FX. No high kick, vertical leg lift, frozen straight leg, ballet pose, floating support foot, sliding root, duplicated contact, extra person, target, impact, motion trail, text, border or guide. Crisp deliberate pixel-inspired clusters, selective one-pixel dark contour, binary-looking edges, no soft blur, uniform dithering or micro-noise. Entire subject and every limb fully inside each cell with magenta margin on all sides.

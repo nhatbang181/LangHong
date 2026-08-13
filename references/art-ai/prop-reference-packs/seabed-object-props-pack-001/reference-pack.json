@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.seabed-object-props-pack-001",
+  "title": "Seabed object props reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "seabed_underwater",
+  "purpose": "Internal analysis reference for underwater set-dressing families and size/material variation.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.seabed001.showcase", "path": "images/01-seabed-objects-showcase-sheet.png", "sha256": "11CBE3D64E9A47AB073D33AF8E1F602AF2082AA706FDDC7D6CD8EF0E801E4028", "dimensions": [720, 480], "semanticTags": ["seabed", "underwater", "mermaid_statue", "crab_object", "coral", "shell", "anchor", "starfish", "fish_skeleton"], "usefulFor": ["underwater_prop_taxonomy", "material_contrast", "hero_prop_silhouette"], "limitations": ["mixed_prop_scales", "not_runtime_footprint_authority", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.seabed001.wreck-coral-statue-shell-variants", "path": "images/02-seabed-wreck-coral-statue-shell-variants.png", "sha256": "867E1FDED8BA04719229EA1F76B8C2C323548FC0F241B1F24B1099D02CFEF2DB", "dimensions": [720, 480], "semanticTags": ["seabed", "underwater", "boat_wreck", "coral", "anchor", "mermaid_statue", "shell", "sea_urchin", "size_variants"], "usefulFor": ["wreck_family", "coral_size_progression", "underwater_set_dressing"], "limitations": ["contains_large_collision_props", "large_props_require_one_by_one_authoring", "baked_rgb_background", "source_license_unverified"] }
+  ]
+}

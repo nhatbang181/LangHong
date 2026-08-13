@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.weapon-locomotion-v2",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["walk", "run"],
+    "props": ["spear", "polearm"],
+    "mechanics": ["two_hand_grip"]
+  },
+  "softPreferences": [
+    { "field": "usefulFor", "values": ["polearm_locomotion", "polearm_carry", "weapon_counterbalance"], "weight": 3 },
+    { "field": "mechanics", "values": ["alternating_support", "weapon_counterbalance"], "weight": 2 }
+  ],
+  "fallbackSteps": [
+    {
+      "name": "staff_counterbalance_fallback",
+      "reason": "Allow a staff carrier only for locomotion counterbalance while preserving reviewed humanoid side-view walk/run and two-hand grip.",
+      "requiredFields": ["reviewStatus", "subjectTypes", "views", "actions", "mechanics"]
+    }
+  ],
+  "maxCandidates": 5
+}

@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/schemas/realtime-benchmark-plan.schema.json",
+  "title": "Làng Hóng Realtime Benchmark Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "benchmarkId",
+    "status",
+    "owner",
+    "featureSpec",
+    "candidates",
+    "workload",
+    "networkMatrix",
+    "measurements",
+    "acceptance",
+    "manualExecution",
+    "outputs"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "benchmarkId": { "$ref": "#/$defs/stableId" },
+    "status": { "enum": ["proposed", "locked", "running", "complete", "superseded"] },
+    "owner": { "type": "string", "minLength": 3 },
+    "featureSpec": { "type": "string", "minLength": 3 },
+    "candidates": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["candidateId", "adapter", "topology", "packageVersion", "licenseCostEvidence"],
+        "properties": {
+          "candidateId": { "$ref": "#/$defs/stableId" },
+          "adapter": { "type": "string", "minLength": 3 },
+          "topology": { "enum": ["dedicated_server", "server_mode"] },
+          "packageVersion": { "type": ["string", "null"] },
+          "licenseCostEvidence": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "workload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["playersPerMatch", "simulationTickHz", "stateSendRateHz", "simulatedPlayersPerProcess", "arenaPackingTargets", "lifecycleMatches", "soakMinutes", "targetClients", "targetServer"],
+      "properties": {
+        "playersPerMatch": { "const": 2 },
+        "simulationTickHz": { "const": 60 },
+        "stateSendRateHz": { "type": "integer", "minimum": 10, "maximum": 60 },
+        "simulatedPlayersPerProcess": { "$ref": "#/$defs/positiveIntegers" },
+        "arenaPackingTargets": { "$ref": "#/$defs/positiveIntegers" },
+        "lifecycleMatches": { "type": "integer", "minimum": 100 },
+        "soakMinutes": { "$ref": "#/$defs/positiveIntegers" },
+        "targetClients": { "$ref": "#/$defs/nonEmptyStrings" },
+        "targetServer": { "type": "string", "minLength": 3 }
+      }
+    },
+    "networkMatrix": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cartesianProduct", "rttMs", "jitterMs", "packetLossPercent", "reconnectCases"],
+      "properties": {
+        "cartesianProduct": { "const": true },
+        "rttMs": { "$ref": "#/$defs/nonNegativeNumbers" },
+        "jitterMs": { "$ref": "#/$defs/nonNegativeNumbers" },
+        "packetLossPercent": { "$ref": "#/$defs/nonNegativeNumbers" },
+        "reconnectCases": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "measurements": { "$ref": "#/$defs/nonEmptyStrings" },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["permanentDesyncCountMax", "serverTickP99MsMax", "clientFpsP95Min", "memoryGrowthPercentMaxAfterLifecycle", "correctionP95WorldUnitsMax", "bandwidthPerPlayerKbpsMax", "costPer1000MatchesUsdMax", "qualitativeControlGate", "mustLockBeforeExecution"],
+      "properties": {
+        "permanentDesyncCountMax": { "type": "integer", "minimum": 0 },
+        "serverTickP99MsMax": { "type": "number", "exclusiveMinimum": 0 },
+        "clientFpsP95Min": { "type": "number", "exclusiveMinimum": 0 },
+        "memoryGrowthPercentMaxAfterLifecycle": { "type": "number", "minimum": 0 },
+        "correctionP95WorldUnitsMax": { "type": ["number", "null"], "minimum": 0 },
+        "bandwidthPerPlayerKbpsMax": { "type": ["number", "null"], "minimum": 0 },
+        "costPer1000MatchesUsdMax": { "type": ["number", "null"], "minimum": 0 },
+        "qualitativeControlGate": { "type": "string", "minLength": 8 },
+        "mustLockBeforeExecution": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "manualExecution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["userAuthorizationRequired", "autoInstallPackages", "autoRunUnity", "autoProvisionPaidService"],
+      "properties": {
+        "userAuthorizationRequired": { "const": true },
+        "autoInstallPackages": { "const": false },
+        "autoRunUnity": { "const": false },
+        "autoProvisionPaidService": { "const": false }
+      }
+    },
+    "outputs": { "$ref": "#/$defs/nonEmptyStrings" }
+  },
+  "$defs": {
+    "stableId": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)+$" },
+    "nonEmptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "positiveIntegers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "integer", "minimum": 1 }
+    },
+    "nonNegativeNumbers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "number", "minimum": 0 }
+    }
+  }
+}

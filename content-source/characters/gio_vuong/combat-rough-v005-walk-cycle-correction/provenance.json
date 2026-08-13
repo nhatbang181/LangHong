@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "gio-vuong-walk-v005-cycle-correction",
+  "status": "pending_human_motion_art_review",
+  "runtimeEligible": false,
+  "createdAt": "2026-08-12",
+  "humanOwner": "pending_assignment",
+  "inputs": [
+    {
+      "role": "identity_authority",
+      "path": "../combat-master-v001/processed-exact-side/combat_master-1.png",
+      "rightsBasis": "project_owned_user_confirmed"
+    },
+    {
+      "role": "motion_authority",
+      "path": "../combat-rough-v003-reference-retarget/walk/references/walk-motion-row.png",
+      "rightsBasis": "licensed_user_provided_reference"
+    }
+  ],
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "mode": "two_reference_conditioned_edit_then_action_family_continuation",
+    "rejectedRaw": "walk/raw/walk-v005-rejected-full-v001.png",
+    "firstHalfRaw": "walk/raw/walk-v005-first-half-source-v002.png",
+    "oppositeHalfRaw": "walk/raw/walk-v005-opposite-half-v001.png",
+    "assemblyScript": "scripts/assemble_walk_candidate.py",
+    "assembledRaw": "walk/raw/walk-v005-assembled-2x4.png",
+    "assembledRawSha256": "fab61037a274ec60d2aad56ae74b0fc6e4e43fa73904a3c26cc2a306b2174e2d"
+  },
+  "postprocess": {
+    "toolId": "agent-sprite-forge.generate2dsprite",
+    "sheetPath": "walk/processed/candidate-v001/sheet-transparent.png",
+    "sheetSha256": "7b20cb72eb50f61955eec15321dd168434de3cb8ec698b1b9cf82412501d6166",
+    "gifPath": "walk/processed/candidate-v001/animation.gif",
+    "gifSha256": "a2ca6466c2cc14923d1fc17ac0428c16500fc27d06458dc8f9e9ef25650bbe0"
+  },
+  "approvals": {
+    "art": "pending",
+    "technical": "pending",
+    "rights": "pending",
+    "userMotion": "pending"
+  }
+}

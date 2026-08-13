@@ -1,0 +1,49 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "gio-vuong.attack-3-lunge-v2",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "props",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-045-spear-monk-part-1",
+                           "relativePath":  "user-batch-007/action-sheets-preview/045-spear-monk-part-1.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  6,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "long_spear_changes_reach",
+                                               "motion_only_not_style",
+                                               "run_attack_needs_authored_recovery"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

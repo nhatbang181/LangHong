@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Edit target: mannequin raw v006.
+Style profile: style.lang_hong.overworld_pixel_inspired.v0_3_candidate version 0.3.0.
+Representation: mannequin benchmark candidate.
+
+Change only the intentional eye markers so they remain readable after nearest-neighbor downscaling to a 48-pixel-tall character. Preserve canvas, #FF00FF background, 2x2 order, character positions, scale, feet line, silhouette, body proportions, bald cranium, side profiles, back view, gray/lavender palette, outline, shading, pixel clusters and all body geometry.
+
+South/front: exactly two symmetric dark violet-gray square eye clusters at equal height, each approximately 16–18 source pixels wide/high, with face color between them; no nose or mouth. West and east: exactly one near-eye marker each at the same source cluster size. North/back: no facial marks. Add no eyebrows, pupils, highlights, mouth, nose line, ears, text or guides.

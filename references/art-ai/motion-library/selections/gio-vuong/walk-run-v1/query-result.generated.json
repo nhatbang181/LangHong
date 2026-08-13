@@ -1,0 +1,159 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "gio-vuong.walk-run-v1",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+                           "relativePath":  "user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  6,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "different_character_proportions",
+                                               "motion_only_not_style",
+                                               "preview_spacing_is_not_runtime_timing",
+                                               "recovery_needs_extension_for_clean_cancel"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-012-fox-kicker-locomotion",
+                           "relativePath":  "user-batch-007/action-sheets-preview/012-fox-kicker-locomotion.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  3,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "nonhuman_tail_secondary_motion",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-026-schoolgirl-kick-action-sheet",
+                           "relativePath":  "user-batch-007/action-sheets-preview/026-schoolgirl-kick-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  0,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "kick_height_and_torso_angle_differ",
+                                               "multi_action_preview_not_timing_source",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-008.action-sheets-preview-005-dark-mage-core-part-1",
+                           "relativePath":  "user-batch-008/action-sheets-preview/005-dark-mage-core-part-1.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  0,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "staff_and_robe_change_silhouette",
+                                               "fx_baked_in_preview",
+                                               "motion_only_not_style"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-022-female-wind-projectile-sheet",
+                           "relativePath":  "user-batch-010/action-sheets-preview/022-female-wind-projectile-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  0,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "weak_anticipation",
+                                               "weak_follow_through",
+                                               "fx_baked_in_preview",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

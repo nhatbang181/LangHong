@@ -1,0 +1,16 @@
+{
+  "name": "LangHong.Narrative.Domain",
+  "rootNamespace": "LangHong.Narrative.Domain",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

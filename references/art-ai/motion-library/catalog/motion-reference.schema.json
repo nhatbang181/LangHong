@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lang-hong.motion-reference.v1",
+  "title": "Làng Hóng Motion Reference Catalog Entry",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "relativePath",
+    "sha256",
+    "dimensions",
+    "reviewStatus",
+    "subjectTypes",
+    "views",
+    "actions",
+    "props",
+    "mechanics",
+    "rights"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "minLength": 1 },
+    "relativePath": { "type": "string", "minLength": 1 },
+    "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" },
+    "dimensions": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "duplicateOf": { "type": ["string", "null"] },
+    "reviewStatus": { "enum": ["unreviewed", "reviewed", "rejected"] },
+    "subjectTypes": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "views": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "actions": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "props": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "mechanics": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "usefulFor": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "limitations": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "notes": { "type": "string" },
+    "rights": {
+      "type": "object",
+      "required": ["classification", "allowedRoles", "visualConditioningAllowed", "runtimeEligible"],
+      "properties": {
+        "classification": { "type": "string" },
+        "allowedRoles": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "visualConditioningAllowed": { "type": "boolean" },
+        "runtimeEligible": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "identityAuthority": { "const": false },
+    "styleAuthority": { "const": false }
+  },
+  "additionalProperties": false
+}

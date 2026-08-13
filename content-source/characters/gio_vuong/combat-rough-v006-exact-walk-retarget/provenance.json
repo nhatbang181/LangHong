@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "gio-vuong-walk-v006-exact-retarget",
+  "status": "pending_human_motion_art_review",
+  "runtimeEligible": false,
+  "createdAt": "2026-08-12",
+  "humanOwner": "pending_assignment",
+  "inputs": [
+    {
+      "role": "identity_authority",
+      "path": "../combat-master-v001/processed-exact-side/combat_master-1.png",
+      "rightsBasis": "project_owned_user_confirmed"
+    },
+    {
+      "role": "motion_authority",
+      "path": "walk/references/walk-motion-row-authority.png",
+      "rightsBasis": "licensed_user_provided_reference"
+    },
+    {
+      "role": "exact_layout_edit_target",
+      "path": "walk/references/walk-motion-plate-2x4.png",
+      "rightsBasis": "mechanical_derivative_of_motion_authority"
+    }
+  ],
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "mode": "exact_motion_plate_reskin_edit",
+    "rejectedRaw": "walk/raw/walk-v006-motion-plate-retarget-v001.png",
+    "selectedRaw": "walk/raw/walk-v006-motion-plate-retarget-v002.png",
+    "selectedRawSha256": "0e8701219dd7cbffb604e45b0a0909ce1437c345bcd43b3614b5d8a7e99e38ea"
+  },
+  "postprocess": {
+    "toolId": "agent-sprite-forge.generate2dsprite",
+    "sheetPath": "walk/processed/candidate-v004/sheet-transparent.png",
+    "sheetSha256": "5bd80b35fe1310f0e4829f2e52f7f851e0ddb16001f2829eeeeaac30119c20a5",
+    "gifPath": "walk/processed/candidate-v004/animation.gif",
+    "gifSha256": "802ad235c0be7f8947e7551dfeadfa9eab24dc9aba7d04283bf5044872744ff8",
+    "comparisonPath": "walk/review/motion-vs-retarget-candidate-v004.png",
+    "comparisonSha256": "ccd4d808a576617bca62e62f59f75810160dd1f0e37e2e0b3483bf57396e43f4"
+  },
+  "approvals": {
+    "art": "pending",
+    "technical": "pending",
+    "rights": "pending",
+    "userMotion": "pending"
+  }
+}

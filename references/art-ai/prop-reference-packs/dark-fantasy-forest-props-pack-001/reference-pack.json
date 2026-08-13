@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.dark-fantasy-forest-props-pack-001",
+  "title": "Dark fantasy forest props reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "dark_fantasy_forest_biome",
+  "purpose": "Internal analysis reference for dark-forest biome motifs, prop hierarchy and size variants.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.darkforest001.roots-skeleton-statues-plant", "path": "images/01-twisted-roots-skeleton-statues-carnivorous-plant.png", "sha256": "0CC6F7F74F77AAA6F06FC8093B9E22EA0076E741DE0984BFD6BB37FF9C5A4AEB", "dimensions": [720, 480], "semanticTags": ["dark_forest", "twisted_roots", "skeletal_tree", "statue", "totem", "carnivorous_plant", "size_variants"], "usefulFor": ["biome_motif", "silhouette_hierarchy", "organic_bone_material_mix"], "limitations": ["mixed_prop_scales", "large_props_require_one_by_one_authoring", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.darkforest001.mushroom-groundcover-tree-huts", "path": "images/02-mushroom-groundcover-tree-huts.png", "sha256": "9E3CDB07F467735501504DF9B0459E28143C5BCE2501C9DEACB4F1723672FD06", "dimensions": [720, 480], "semanticTags": ["dark_forest", "mushroom", "groundcover", "tree_hut", "building_prop", "size_variants"], "usefulFor": ["biome_set_dressing", "foliage_to_structure_scale_ladder", "tree_hut_family"], "limitations": ["contains_building_scale_objects", "not_runtime_collision_authority", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.darkforest001.ritual-totems-cauldron-trees", "path": "images/03-ritual-totems-cauldron-twisted-trees.png", "sha256": "7B5C922883156962CCFBF88EE598BE25F17AED409CDB58BCFAADCF173F280ADE", "dimensions": [720, 480], "semanticTags": ["dark_forest", "ritual", "totem", "skull", "cauldron", "twisted_tree", "forest_tree", "size_variants"], "usefulFor": ["ritual_prop_family", "tree_silhouette_progression", "interactable_prop_planning"], "limitations": ["mixed_prop_scales", "not_runtime_footprint_authority", "baked_rgb_background", "source_license_unverified"] }
+  ]
+}

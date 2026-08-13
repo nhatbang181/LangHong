@@ -1,0 +1,4 @@
+Action: idle, four complete drawings in a 2x2 grid.
+Identity authority: exact master combat_master-1.png.
+Motion contract: restrained breathing only; planted feet, side-facing head and unchanged clothing topology. No prop, target, FX, extra limbs or camera rotation. Solid #FF00FF background.
+

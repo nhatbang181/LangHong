@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "mannequin.lang_hong.overworld.standard_adult.v0_2",
+  "status": "rejected_art_gate",
+  "canonStatus": "benchmark_candidate_only",
+  "owner": "art-character",
+  "recordedAtUtc": "2026-08-08T07:33:48.6565846Z",
+  "styleProfile": {
+    "profileId": "style.lang_hong.overworld_pixel_inspired.v0_2_candidate",
+    "version": "0.2.0",
+    "path": "../../../../config/art/style-profiles/lang-hong-overworld-pixel-inspired.v0.2.json"
+  },
+  "representation": "mannequin",
+  "identityApplied": false,
+  "conditioning": {
+    "projectOwnedGeometryGuide": {
+      "path": "references/mannequin-geometry-guide.png",
+      "sha256": "sha256:237f21d193ecde097477f734fd07b57093f1d084bad7428d13180ad9e6cb1f6d"
+    },
+    "analysisOnlyReferencePacksUploaded": false,
+    "identityPhotosUploaded": false,
+    "notes": "Reference packs 001/002 and quarantined identity photos were not used as image-conditioning inputs. Only the deterministic project-owned geometry guide was provided to ImageGen."
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "providerTimestampAvailable": false,
+    "attempts": [
+      {
+        "attemptId": "mannequin.v003",
+        "status": "rejected_aesthetic_gate",
+        "rawPath": "generations/mannequin-raw-v003.png",
+        "rawSha256": "sha256:81aedd0995831f2d84e0ebde7477605d5bad58a1cd3fb39dde4ee914814e2dd5",
+        "reason": "Technically clean but anatomy remained too tall and narrow after text-only geometry control."
+      },
+      {
+        "attemptId": "mannequin.v004",
+        "status": "rejected_aesthetic_gate",
+        "rawPath": "generations/mannequin-raw-v004.png",
+        "rawSha256": "sha256:66ca8611d886b91a92bada07990ae8619117929bbcfccfda44fc092ea3537f38",
+        "promptPath": "generations/mannequin-v004.prompt.txt",
+        "reason": "West/east views read as diagonal 45-degree bodies instead of the near-90-degree side profiles visible in the analysis-only reference packs."
+      }
+    ]
+  },
+  "processing": {
+    "processor": "generate2dsprite",
+    "resampling": "nearest",
+    "paletteColors": 6,
+    "binaryAlpha": true,
+    "cellSizePx": 64,
+    "targetBodyHeightPx": 48,
+    "technicalQc": {
+      "passed": true,
+      "frameCount": 4,
+      "outputSubjectHeightMeanPx": 47.5,
+      "bodyScaleCv": 0.022472088044438492,
+      "anchorYStd": 0.003852743139809988,
+      "edgeTouchCount": 0,
+      "pasteClampedCount": 0,
+      "visibleRgbaColorCount": 6,
+      "alphaValues": [0, 255]
+    }
+  },
+  "output": {
+    "sheetPath": "processed-v004/sheet-transparent.png",
+    "sheetSha256": "sha256:0bc38236cb0a75375873e9bdcc5b11e386d92bc78494d19577a6fe02c3dccbd6",
+    "previewPath": "processed-v004/mannequin-preview-6x.png",
+    "selected": false,
+    "humanPaintOver": false,
+    "layeredSource": false
+  },
+  "artReview": {
+    "passed": false,
+    "status": "rejected_by_user_feedback",
+    "knownDeviation": "West/east cardinal views expose the chest and both limb sets too equally, producing a 45-degree read. This candidate is superseded by style profile/mannequin v0.3.",
+    "reviewQuestions": [
+      "Is the head now small and angular enough to avoid the previous baby-chibi read?",
+      "Should the torso and legs be shortened further toward the measured reference, or is this slightly taller adult silhouette preferred?",
+      "Are the four directions sufficiently distinct before costume and identity are applied?"
+    ]
+  },
+  "approval": {
+    "mannequin": "rejected",
+    "art": "rejected",
+    "technical": "passed_candidate_qc_only",
+    "rights": "project_owned_geometry_only"
+  }
+}

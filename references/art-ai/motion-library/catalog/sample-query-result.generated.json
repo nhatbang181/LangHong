@@ -1,0 +1,17 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "vua-gio.front-thrust-kick.reference-search",
+    "decision":  "NO_MATCH",
+    "autoSelected":  false,
+    "fallbackStage":  null,
+    "fallbackReason":  "No candidate satisfies the exact constraints or any explicitly declared fallback step.",
+    "requiredFields":  [
+
+                       ],
+    "candidates":  [
+
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

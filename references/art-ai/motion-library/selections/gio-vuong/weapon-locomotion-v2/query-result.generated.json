@@ -1,0 +1,105 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "gio-vuong.weapon-locomotion-v2",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "props",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-005.action-sheets-012-spear-user-action-sheet",
+                           "relativePath":  "user-batch-005/action-sheets/012-spear-user-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  5,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "simplified_silhouette",
+                                               "motion_only_not_style",
+                                               "preview_spacing_is_not_runtime_timing"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-045-spear-monk-part-1",
+                           "relativePath":  "user-batch-007/action-sheets-preview/045-spear-monk-part-1.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  3,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "long_spear_changes_reach",
+                                               "motion_only_not_style",
+                                               "run_attack_needs_authored_recovery"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-009.action-sheets-preview-023-staff-warrior-green-part-1",
+                           "relativePath":  "user-batch-009/action-sheets-preview/023-staff-warrior-green-part-1.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "props",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  6,
+                           "requiredHardCount":  6,
+                           "softScore":  2,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "staff_has_no_blade",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

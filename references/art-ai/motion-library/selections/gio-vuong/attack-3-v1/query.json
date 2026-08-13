@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.attack-3-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["front_thrust_kick"],
+    "mechanics": ["grounded", "chamber", "support_leg_braced"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["recoil"], "weight": 3 },
+    { "field": "usefulFor", "values": ["kick_contact", "kick_recovery"], "weight": 3 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

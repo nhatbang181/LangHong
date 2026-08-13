@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "queryId": "vua-gio.front-thrust-kick.reference-search",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["front_thrust_kick"],
+    "mechanics": ["grounded"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["hip_drive"], "weight": 3 },
+    { "field": "usefulFor", "values": ["contact"], "weight": 2 },
+    { "field": "usefulFor", "values": ["recovery"], "weight": 2 }
+  ],
+  "fallbackSteps": [
+    {
+      "name": "same-view-grounded-kick-family",
+      "requiredFields": ["reviewStatus", "subjectTypes", "views", "mechanics"],
+      "reason": "Exact front-thrust action absent; search only the remaining approved body-mechanics constraints."
+    }
+  ],
+  "maxCandidates": 10
+}

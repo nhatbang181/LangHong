@@ -1,0 +1,22 @@
+﻿<Solution>
+  <Project Path="LangHong.LiveOpsProgression.Domain.csproj" />
+  <Project Path="LangHong.Farming.Domain.csproj" />
+  <Project Path="LangHong.Fishing.Domain.csproj" />
+  <Project Path="LangHong.Bootstrap.Editor.csproj" />
+  <Project Path="LangHong.Bootstrap.Client.csproj" />
+  <Project Path="LangHong.LiveOpsProgression.Tests.csproj" />
+  <Project Path="LangHong.Combat.Contracts.csproj" />
+  <Project Path="LangHong.Combat.Domain.Tests.csproj" />
+  <Project Path="LangHong.Combat.Domain.csproj" />
+  <Project Path="LangHong.Combat.Application.csproj" />
+  <Project Path="LangHong.Narrative.Tests.csproj" />
+  <Project Path="LangHong.Narrative.Domain.csproj" />
+  <Project Path="LangHong.Foundation.DomainPrimitives.csproj" />
+  <Project Path="LangHong.Foundation.ApplicationAbstractions.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="LangHong.Combat.Presentation.Tests.csproj" />
+  <Project Path="LangHong.Farming.Tests.csproj" />
+  <Project Path="LangHong.Combat.Presentation.csproj" />
+  <Project Path="LangHong.Fishing.Tests.csproj" />
+  <Project Path="LangHong.Combat.Presentation.Editor.csproj" />
+</Solution>

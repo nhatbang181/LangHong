@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/schemas/ai-art-tool-allowlist.schema.json",
+  "title": "Làng Hóng AI Art Tool Allowlist",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "allowlistVersion", "reviewedAtUtc", "reviewDueAtUtc", "owner", "entries"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "allowlistVersion": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "reviewedAtUtc": { "type": "string", "format": "date-time" },
+    "reviewDueAtUtc": { "type": "string", "format": "date-time" },
+    "owner": { "type": "string", "minLength": 3 },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["toolId", "kind", "provider", "product", "status", "permittedUses", "prohibitedUses", "commercialUseBasis", "termsUrl", "termsReviewedAt", "dataPolicyReview", "allowedInputRights", "disclosure", "owner"],
+        "properties": {
+          "toolId": { "$ref": "#/$defs/stableId" },
+          "kind": { "enum": ["generation_model", "generation_service", "workflow_framework", "dcc", "unity_importer", "animation_runtime"] },
+          "provider": { "type": "string", "minLength": 2 },
+          "product": { "type": "string", "minLength": 2 },
+          "status": { "enum": ["approved_for_internal_spike", "approved_for_production_tooling", "framework_only", "legal_review_required", "prohibited"] },
+          "permittedUses": { "$ref": "#/$defs/nonEmptyStrings" },
+          "prohibitedUses": { "$ref": "#/$defs/nonEmptyStrings" },
+          "commercialUseBasis": { "type": "string", "minLength": 8 },
+          "termsUrl": { "type": "string", "format": "uri" },
+          "termsReviewedAt": { "type": "string", "format": "date" },
+          "dataPolicyReview": { "type": "string", "minLength": 8 },
+          "allowedInputRights": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "enum": ["project_owned", "licensed", "public_domain"] }
+          },
+          "disclosure": { "enum": ["required", "conditional", "none", "review_required"] },
+          "owner": { "type": "string", "minLength": 3 },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "stableId": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)+$" },
+    "nonEmptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2 }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity generated IDE files
+*.csproj
+!tools/validation/LangHong.GameplayProofs.StaticCompile.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unityproj
+*.apk
+*.aab
+*.app
+*.ipa
+
+# IDE / OS
+.idea/
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# .NET backend output
+**/bin/
+**/obj/
+TestResults/
+coverage/
+
+# Local secrets and overrides
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.keystore
+*.jks
+*.key
+*.pem
+config/environments/*.local.json
+
+# Local build/test logs
+artifacts/
+unity-*.log
+*.trx
+
+# Local rollback/source copies created during the Unity 6.5 clean rebuild
+/game/LangHong.Unity/
+/game/LangHong.Unity.Legacy-6000.3.12f1/
+
+# Local scratch output; promote reviewed source/evidence to canonical folders first
+/tmp/
+
+# AI/art raw working data is stored in approved art storage, not runtime repo
+ArtSource/
+**/generations/
+**/raw-prompts/

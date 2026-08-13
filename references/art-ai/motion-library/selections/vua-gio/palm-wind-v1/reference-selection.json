@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "vua-gio.palm-wind-v1.reference-selection",
+  "queryId": "vua-gio.palm-wind-v1",
+  "decision": "REVIEW_REQUIRED",
+  "primary": {
+    "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+    "role": "grounded_palm_body_mechanics"
+  },
+  "secondary": [
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-014-orange-haired-martial-artist-part-2",
+      "role": "alternate_weight_shift_and_release"
+    },
+    {
+      "id": "motionref.user-batch-010.action-sheets-preview-022-female-wind-projectile-sheet",
+      "role": "wind_direction_and_body_fx_separation_only"
+    }
+  ],
+  "learn": ["grounded weight transfer", "hand release direction", "separate projectile or wind FX from body"],
+  "doNotCopy": ["source identity", "source costume", "baked FX", "weak anticipation", "static post-release pose"],
+  "approvedBy": null,
+  "approvedAt": null
+}

@@ -1,0 +1,1093 @@
+﻿{
+    "schemaVersion":  1,
+    "batchId":  "user-batch-012",
+    "generatedAt":  "2026-08-12T15:28:08.5547013Z",
+    "entries":  [
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-001-shark-attacks-death",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/001-shark-attacks-death.png",
+                        "sha256":  "1c096e4ef2e31ac37011c13164187bf1c01cb437988ffe39146025fd0a6be049",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "aquatic_creature",
+                                             "shark"
+                                         ],
+                        "views":  [
+                                      "side",
+                                      "front"
+                                  ],
+                        "actions":  [
+                                        "bite_attack",
+                                        "lunge_attack",
+                                        "turn_attack",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "swim",
+                                          "jaw_open_close",
+                                          "forward_lunge",
+                                          "body_roll",
+                                          "turn_in_depth",
+                                          "collapse"
+                                      ],
+                        "usefulFor":  [
+                                          "aquatic_attack_variants",
+                                          "bite_contact",
+                                          "shark_turn",
+                                          "aquatic_death"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "water_motion_not_grounded",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Pair with entry 002 for the same shark action family.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-002-shark-hurt-idle-special-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/002-shark-hurt-idle-special-walk.png",
+                        "sha256":  "b26b5a2ccf5f68e671a15e4c0fe8dc878e63bb74c30df7c26dd98b3ab1cde17a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "aquatic_creature",
+                                             "shark"
+                                         ],
+                        "views":  [
+                                      "side",
+                                      "top"
+                                  ],
+                        "actions":  [
+                                        "hurt",
+                                        "idle",
+                                        "special",
+                                        "swim"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "swim",
+                                          "tail_oscillation",
+                                          "body_roll",
+                                          "turn_in_depth",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "aquatic_idle",
+                                          "swim_loop",
+                                          "shark_roll_special",
+                                          "hurt_state"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Core-state companion to shark attack/death entry 001.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-003-blue-scorpion-attacks-death",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/003-blue-scorpion-attacks-death.png",
+                        "sha256":  "b4753a464c5749d27e53451d9eb6e57c892a38d78e12814f6091d203fe56fde0",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "arthropod",
+                                             "scorpion_like"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "claw_attack",
+                                        "charge_attack",
+                                        "tail_attack",
+                                        "dash_attack",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "claw_extension",
+                                          "tail_articulation",
+                                          "body_compression",
+                                          "dash",
+                                          "collapse"
+                                      ],
+                        "usefulFor":  [
+                                          "multi_limb_attack_read",
+                                          "tail_strike",
+                                          "creature_dash",
+                                          "arthropod_death"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Pair with entry 004 for the same blue arthropod family.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-004-blue-scorpion-hurt-idle-special-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/004-blue-scorpion-hurt-idle-special-walk.png",
+                        "sha256":  "6e4c02a521d77f956bdd5953251636d8aa56d53a9fa05638b323b34a23cc91ef",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "arthropod",
+                                             "scorpion_like"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "hurt",
+                                        "idle",
+                                        "special",
+                                        "walk",
+                                        "dash"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "leg_cycle",
+                                          "tail_articulation",
+                                          "body_compression",
+                                          "dash",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "arthropod_idle",
+                                          "multi_leg_walk",
+                                          "special_pose_change",
+                                          "dash_loop"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Core-state companion to blue arthropod attack/death entry 003.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-005-red-crustacean-beast-attacks-death",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/005-red-crustacean-beast-attacks-death.png",
+                        "sha256":  "6d8fc22fd4e7d17c785e04daacd3301d55826cf499fd833a28b98df08f290f8f",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "arthropod",
+                                             "crustacean_beast"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "bite_attack",
+                                        "claw_attack",
+                                        "body_attack",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "jaw_open_close",
+                                          "multi_leg_support",
+                                          "body_compression",
+                                          "forward_lunge",
+                                          "collapse"
+                                      ],
+                        "usefulFor":  [
+                                          "low_creature_attack_variants",
+                                          "bite_contact",
+                                          "multi_leg_weight_shift",
+                                          "creature_death"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Pair with entry 006 for the same red crustacean-like creature.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-006-red-crustacean-beast-hurt-idle-special-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/006-red-crustacean-beast-hurt-idle-special-walk.png",
+                        "sha256":  "ec23ada5c8536c535cbd3b8ec66c16463875c2a13507f452e93d1a8db1e88bb5",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "arthropod",
+                                             "crustacean_beast"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "hurt",
+                                        "idle",
+                                        "special",
+                                        "walk"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "multi_leg_walk",
+                                          "body_pulse",
+                                          "jaw_open_close",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "low_creature_idle",
+                                          "multi_leg_walk",
+                                          "special_buildup",
+                                          "hurt_state"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Core-state companion to red crustacean attack/death entry 005.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-009-vulture-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/009-vulture-attack-death-hurt-idle-walk.png",
+                        "sha256":  "b88ed5e86f8c7e89e5ffd4f2dcd160a5155581030091fec213edb38c0db966e7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "bird",
+                                             "vulture"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "flight_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "wing_flap",
+                                          "airborne",
+                                          "grounded",
+                                          "landing_collapse",
+                                          "bird_walk",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "bird_attack",
+                                          "flight_ground_transition",
+                                          "bird_death",
+                                          "bird_walk_cycle"
+                                      ],
+                        "limitations":  [
+                                            "mixed_airborne_and_grounded_states",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Useful for contrasting airborne attack with grounded idle/walk.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-010-green-long-neck-creature-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/010-green-long-neck-creature-attack-death-hurt-idle-walk.png",
+                        "sha256":  "f1b357a32bc4b751e569e60f84085ade6ba13120f7e0c1aa95b7c92b18eaa991",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "low_creature",
+                                             "long_neck_creature"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "lunge_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "neck_extension",
+                                          "body_compression",
+                                          "collapse",
+                                          "leg_cycle",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "low_profile_attack",
+                                          "neck_force_line",
+                                          "compact_creature_death",
+                                          "low_creature_walk"
+                                      ],
+                        "limitations":  [
+                                            "species_read_is_ambiguous",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Named descriptively because original species/title is unknown.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-011-hyena-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/011-hyena-attack-death-hurt-idle-walk.png",
+                        "sha256":  "dc0870c1d0126cf82f20f0a10cd2e408e7d88efebf2817a3265cd8542a94773d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "quadruped",
+                                             "hyena_like"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "bite_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "run",
+                                        "walk"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "jaw_open_close",
+                                          "quadruped_gait",
+                                          "forward_lunge",
+                                          "collapse",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "quadruped_bite",
+                                          "predator_run",
+                                          "quadruped_death",
+                                          "basic_creature_state_set"
+                                      ],
+                        "limitations":  [
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Predator quadruped full state preview.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-012-red-black-snake-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/012-red-black-snake-attack-death-hurt-idle-walk.png",
+                        "sha256":  "0f4b8361c0fb87a606dd14f34c78bccdca1c65b9d20ae30dd740230275f7ea98",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "serpentine_creature",
+                                             "snake"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "lunge_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "crawl"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "serpentine_extension",
+                                          "body_wave",
+                                          "collapse",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "snake_lunge",
+                                          "serpentine_loop",
+                                          "snake_death",
+                                          "low_profile_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "elongated_silhouette_requires_wide_cells",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Use a shared silhouette envelope if recreating a serpentine action.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-015-purple-beetle-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/015-purple-beetle-attack-death-hurt-idle-walk.png",
+                        "sha256":  "bb497f7a8ad6a52a345f9ac1ffd1907423bb63f4a0d70736fc7a94ace9306284",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "arthropod",
+                                             "beetle"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "horn_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "horn_extension",
+                                          "body_compression",
+                                          "multi_leg_walk",
+                                          "collapse",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "beetle_attack",
+                                          "low_creature_walk",
+                                          "arthropod_death",
+                                          "basic_creature_state_set"
+                                      ],
+                        "limitations":  [
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Compact horned arthropod state preview.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-016-brown-boar-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/016-brown-boar-attack-death-hurt-idle-walk.png",
+                        "sha256":  "10afddb4576b1bd62909f305c791cb06cffd6bdf37e56b2b0916ef489b8088ac",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "quadruped",
+                                             "boar"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "charge_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "run",
+                                        "walk"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "head_drive",
+                                          "quadruped_gait",
+                                          "forward_lunge",
+                                          "collapse",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "boar_charge",
+                                          "heavy_quadruped_run",
+                                          "quadruped_death",
+                                          "basic_creature_state_set"
+                                      ],
+                        "limitations":  [
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Heavy quadruped force-line reference.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.creature-action-sheets-preview-018-bat-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/creature-action-sheets-preview/018-bat-attack-death-hurt-idle-walk.png",
+                        "sha256":  "a6d6d54db876e1f1b2019e53de4f6b2c74ccca442a61fe02d7c2b3320fd38135",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "flying_creature",
+                                             "bat"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "flight_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "fly"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "airborne",
+                                          "wing_flap",
+                                          "forward_lunge",
+                                          "fall_collapse",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "bat_attack",
+                                          "flight_loop",
+                                          "flying_creature_death",
+                                          "small_airborne_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "airborne_anchor_differs_from_grounded",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Use center/body anchor rather than grounded feet alignment.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.humanoid-action-sheets-preview-007-blue-white-thrower-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/humanoid-action-sheets-preview/007-blue-white-thrower-attack-death-hurt-idle-walk.png",
+                        "sha256":  "61d9d2ea28199ab800bbd51832acf817696115c57fd95e08d42ef14e660c077e",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "projectile_throw",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+                                      "thrown_projectile"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "throw_release",
+                                          "projectile_separation",
+                                          "collapse",
+                                          "alternating_support",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "throwing_pose",
+                                          "projectile_release",
+                                          "humanoid_death",
+                                          "basic_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "projectile_baked_in_preview",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Body and projectile should be separated in production.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.humanoid-action-sheets-preview-008-yellow-white-swordsman-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/humanoid-action-sheets-preview/008-yellow-white-swordsman-attack-death-hurt-idle-walk.png",
+                        "sha256":  "4a8de6aa43ed0386bf511f2849acc500f2c1f6840b209daab804633bad2362bf",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "sword_slash",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+                                      "curved_sword"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "weapon_arc",
+                                          "anticipation",
+                                          "release",
+                                          "follow_through",
+                                          "collapse",
+                                          "alternating_support"
+                                      ],
+                        "usefulFor":  [
+                                          "sword_slash_sequence",
+                                          "weapon_trail_separation",
+                                          "humanoid_death",
+                                          "basic_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "slash_fx_baked_in_preview",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Curved slash FX is analysis-only and should be a separate production layer.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.humanoid-action-sheets-preview-013-hooded-female-thrower-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/humanoid-action-sheets-preview/013-hooded-female-thrower-attack-death-hurt-idle-walk.png",
+                        "sha256":  "53ceb8ed6687a57d7b1f71529998c1891f793779c4c549115825c9cf74980812",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "projectile_throw",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+                                      "thrown_projectile"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "throw_release",
+                                          "projectile_separation",
+                                          "collapse",
+                                          "alternating_support",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "throwing_pose",
+                                          "projectile_release",
+                                          "hooded_humanoid_death",
+                                          "basic_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "projectile_baked_in_preview",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Hooded female thrower; body and projectile are separate production families.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.humanoid-action-sheets-preview-014-hooded-male-knife-fighter-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/humanoid-action-sheets-preview/014-hooded-male-knife-fighter-attack-death-hurt-idle-walk.png",
+                        "sha256":  "60bd7f3bf452f931195776cb3a12de2f1a1faca6bbee2333e97696b2f2b31a4d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "knife_attack",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+                                      "knife"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "short_weapon_arc",
+                                          "anticipation",
+                                          "release",
+                                          "collapse",
+                                          "alternating_support",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "short_weapon_attack",
+                                          "knife_contact",
+                                          "hooded_humanoid_death",
+                                          "basic_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Short-weapon humanoid state preview.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-012.humanoid-action-sheets-preview-017-gray-armored-thrower-attack-death-hurt-idle-walk",
+                        "relativePath":  "user-batch-012/humanoid-action-sheets-preview/017-gray-armored-thrower-attack-death-hurt-idle-walk.png",
+                        "sha256":  "f7fda055df681677a40316dd6e5b25aeb91e69c5a936923c133cc3a0f39d5249",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid",
+                                             "armored_construct"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "projectile_throw",
+                                        "death",
+                                        "hurt",
+                                        "idle",
+                                        "walk"
+                                    ],
+                        "props":  [
+                                      "thrown_projectile"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "throw_release",
+                                          "projectile_separation",
+                                          "collapse",
+                                          "alternating_support",
+                                          "hurt_flash"
+                                      ],
+                        "usefulFor":  [
+                                          "armored_throwing_pose",
+                                          "projectile_release",
+                                          "compact_construct_death",
+                                          "basic_enemy_state_set"
+                                      ],
+                        "limitations":  [
+                                            "projectile_baked_in_preview",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Species/armor identity is ambiguous; catalog role stays motion-only.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    }
+                ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "variantId": "phase0_villager.skin_b.dusty_teal",
+  "method": "deterministic_palette_remap",
+  "silhouetteChanged": false,
+  "runtimeEligible": false,
+  "files": [
+    {
+      "file": "arm-far-lower-hand.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "arm-far-upper.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "arm-near-lower-hand.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "arm-near-upper.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "body-pelvis.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "body-torso.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "costume-upper-overlay.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "head-base.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "leg-far-lower-foot.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "leg-far-upper.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "leg-near-lower-foot.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "file": "leg-near-upper.png",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    }
+  ]
+}

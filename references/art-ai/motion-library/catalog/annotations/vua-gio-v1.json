@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "annotationSetId": "vua-gio.motion-curation.v1",
+  "entries": [
+    {
+      "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "run", "jump", "palm_strike", "two_hand_push", "front_thrust_kick"],
+      "props": [],
+      "mechanics": ["grounded", "alternating_support", "arm_leg_opposition", "weight_shift", "straight_arm_extension", "two_hand_extension", "chamber", "support_leg_braced", "recoil", "in_place"],
+      "usefulFor": ["locomotion_phase", "palm_startup", "palm_release", "push_startup", "push_contact", "kick_chamber", "kick_contact", "kick_recovery", "combo_pose_family"],
+      "limitations": ["different_character_proportions", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "recovery_needs_extension_for_clean_cancel"],
+      "notes": "Vua Gió: locomotion/palm mechanics. Gió Vương: coherent locomotion and three-stage grounded combo pose family."
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-011-fox-kicker-attacks-hurt-dead",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["kick", "side_kick", "block", "hurt"],
+      "props": [],
+      "mechanics": ["grounded", "chamber", "support_leg_braced", "extension", "recoil"],
+      "usefulFor": ["kick_anticipation", "kick_contact", "kick_recovery"],
+      "limitations": ["high_kick_not_front_thrust", "nonhuman_tail_changes_balance_read", "different_character_proportions", "motion_only_not_style"],
+      "notes": "Vua Gió: kick mechanics only; do not copy height or silhouette."
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-012-fox-kicker-locomotion",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["walk", "run", "jump", "jab"],
+      "props": [],
+      "mechanics": ["grounded", "alternating_support", "arm_leg_opposition"],
+      "usefulFor": ["walk_contact", "walk_passing", "walk_cycle_order"],
+      "limitations": ["nonhuman_tail_secondary_motion", "different_character_proportions", "motion_only_not_style"],
+      "notes": "Vua Gió: secondary walk mechanics only."
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-014-orange-haired-martial-artist-part-2",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["palm_strike", "kick", "block"],
+      "props": [],
+      "mechanics": ["grounded", "weight_shift", "chamber", "hip_rotation", "extension"],
+      "usefulFor": ["palm_release", "kick_chamber", "kick_extension"],
+      "limitations": ["kick_is_high_roundhouse_family", "recovery_is_incomplete", "different_character_proportions", "motion_only_not_style"],
+      "notes": "Vua Gió: palm/kick partial mechanics only."
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-026-schoolgirl-kick-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["walk", "kick", "guard"],
+      "props": [],
+      "mechanics": ["grounded", "chamber", "support_leg_braced", "extension", "recoil"],
+      "usefulFor": ["kick_pose_order", "kick_contact", "kick_recovery"],
+      "limitations": ["kick_height_and_torso_angle_differ", "multi_action_preview_not_timing_source", "different_character_proportions", "motion_only_not_style"],
+      "notes": "Vua Gió: kick ordering only."
+    },
+    {
+      "id": "motionref.user-batch-008.action-sheets-preview-005-dark-mage-core-part-1",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["walk", "run", "magic_cast"],
+      "props": ["staff"],
+      "mechanics": ["grounded", "charge", "release", "follow_through"],
+      "usefulFor": ["cast_anticipation", "cast_release", "secondary_cloth_lag"],
+      "limitations": ["staff_and_robe_change_silhouette", "fx_baked_in_preview", "motion_only_not_style"],
+      "notes": "Vua Gió: cast timing/secondary motion only."
+    },
+    {
+      "id": "motionref.user-batch-010.action-sheets-preview-022-female-wind-projectile-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["walk", "wind_projectile_cast"],
+      "props": [],
+      "mechanics": ["grounded", "hand_cast", "release"],
+      "usefulFor": ["wind_release_direction", "body_fx_separation"],
+      "limitations": ["weak_anticipation", "weak_follow_through", "fx_baked_in_preview", "different_character_proportions", "motion_only_not_style"],
+      "notes": "Vua Gió: wind direction/FX separation only."
+    },
+    {
+      "id": "motionref.user-batch-005.action-sheets-012-spear-user-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "run", "polearm_stance", "polearm_thrust"],
+      "props": ["spear", "polearm"],
+      "mechanics": ["grounded", "two_hand_grip", "rear_foot_drive", "linear_thrust", "recoil", "alternating_support"],
+      "usefulFor": ["polearm_carry", "polearm_stance", "thrust_startup", "thrust_contact", "thrust_recovery"],
+      "limitations": ["simplified_silhouette", "motion_only_not_style", "preview_spacing_is_not_runtime_timing"],
+      "notes": "Gió Vương: primary carry/stance and clean linear thrust mechanics for an improvised pig-spear polearm."
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-045-spear-monk-part-1",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "run", "run_attack", "polearm_thrust"],
+      "props": ["spear", "polearm"],
+      "mechanics": ["grounded", "two_hand_grip", "rear_foot_drive", "linear_thrust", "advancing_lunge", "recoil"],
+      "usefulFor": ["polearm_locomotion", "thrust_startup", "thrust_contact", "advancing_finisher"],
+      "limitations": ["long_spear_changes_reach", "motion_only_not_style", "run_attack_needs_authored_recovery"],
+      "notes": "Gió Vương: strongest exact side-view evidence for a fast advancing polearm finisher."
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-046-spear-monk-part-2",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["polearm_thrust", "polearm_recover", "protect", "fall", "hurt"],
+      "props": ["spear", "polearm"],
+      "mechanics": ["grounded", "two_hand_grip", "linear_thrust", "recoil", "replant"],
+      "usefulFor": ["second_thrust_variation", "thrust_recoil", "polearm_replant"],
+      "limitations": ["no_wide_sweep", "motion_only_not_style", "fall_rows_not_attacker_reference"],
+      "notes": "Gió Vương: secondary thrust/recovery evidence; target fall rows are excluded."
+    },
+    {
+      "id": "motionref.user-batch-009.action-sheets-preview-023-staff-warrior-green-part-1",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "run", "jump", "staff_carry"],
+      "props": ["staff", "polearm"],
+      "mechanics": ["grounded", "two_hand_grip", "alternating_support", "weapon_counterbalance"],
+      "usefulFor": ["weapon_idle", "weapon_walk", "weapon_run", "weapon_secondary_lag"],
+      "limitations": ["staff_has_no_blade", "different_character_proportions", "motion_only_not_style"],
+      "notes": "Gió Vương: secondary locomotion/counterbalance reference after spear-specific rows."
+    },
+    {
+      "id": "motionref.user-batch-009.action-sheets-preview-024-staff-warrior-green-part-2",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["staff_sweep", "staff_thrust", "magic_cast", "hurt", "dead"],
+      "props": ["staff", "polearm"],
+      "mechanics": ["grounded", "two_hand_grip", "hip_rotation", "wide_sweep", "linear_thrust", "follow_through", "recoil"],
+      "usefulFor": ["sweep_anticipation", "sweep_contact_arc", "sweep_follow_through", "short_thrust"],
+      "limitations": ["staff_has_no_blade", "cast_row_not_melee_timing", "motion_only_not_style"],
+      "notes": "Gió Vương: primary sweep mechanics; redraw with the selected improvised polearm and exact master."
+    }
+  ]
+}

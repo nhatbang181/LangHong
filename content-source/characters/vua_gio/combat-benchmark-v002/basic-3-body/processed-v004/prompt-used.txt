@@ -1,0 +1,1 @@
+Scale-corrected v004: preserve v003 shallow pose sequence but match the corrected 75%-cell anchor, yielding 48 px body height in a 64 px cell. Exact standard-adult v0.3 approximately 3.0-head anatomy, same root/feet and side identity. Body only; fan is separate. Solid #FF00FF.

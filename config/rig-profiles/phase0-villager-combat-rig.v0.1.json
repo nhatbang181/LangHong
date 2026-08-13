@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "profileId": "body.standard_adult.combat.v0_1_candidate",
+  "pixelsPerUnit": 192,
+  "sourceCanvasSizePixels": 256,
+  "jointValidationRadiusPixels": 4,
+  "skinLabels": ["SkinA", "SkinB"],
+  "output": {
+    "spriteLibraryAssetPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Phase0VillagerCombatLibrary.asset",
+    "unlitMaterialPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Phase0VillagerCombatUnlit.mat",
+    "prefabPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Phase0VillagerCombatRig.prefab",
+    "idleClipPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Animations/Phase0Villager_Idle.anim",
+    "runClipPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Animations/Phase0Villager_Run.anim",
+    "attackClipPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Animations/Phase0Villager_Attack.anim",
+    "controllerPath": "Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Animations/Phase0VillagerLocomotion.controller",
+    "benchmarkScenePath": "Assets/_Project/Scenes/ArtBenchmarks/Phase0VillagerRigReuse.unity",
+    "neutralEvidenceScreenshotPath": "../../artifacts/art-benchmark/phase0-villager-combat-rig-neutral.png",
+    "evidenceScreenshotPath": "../../artifacts/art-benchmark/phase0-villager-combat-rig-reuse.png",
+    "evidenceJsonPath": "../../artifacts/art-benchmark/phase0-villager-combat-rig-reuse.json"
+  },
+  "animation": {
+    "moveSpeedParameter": "MoveSpeed",
+    "attackTriggerParameter": "Attack",
+    "idleDurationSeconds": 1.0,
+    "runDurationSeconds": 0.6,
+    "attackDurationSeconds": 0.72
+  },
+  "parts": [
+    {"bone":"Pelvis","parent":"","category":"body/pelvis","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/body-pelvis.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/body-pelvis.png","pivotPixels":[128,128],"sortingOrder":30},
+    {"bone":"LegFarUpper","parent":"Pelvis","category":"leg/far/upper","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/leg-far-upper.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/leg-far-upper.png","pivotPixels":[127,73],"parentAnchorPixels":[116,146],"sortingOrder":10},
+    {"bone":"LegFarLower","parent":"LegFarUpper","category":"leg/far/lower-foot","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/leg-far-lower-foot.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/leg-far-lower-foot.png","pivotPixels":[125,79],"parentAnchorPixels":[122,183],"sortingOrder":11},
+    {"bone":"LegNearUpper","parent":"Pelvis","category":"leg/near/upper","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/leg-near-upper.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/leg-near-upper.png","pivotPixels":[128,73],"parentAnchorPixels":[140,146],"sortingOrder":50},
+    {"bone":"LegNearLower","parent":"LegNearUpper","category":"leg/near/lower-foot","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/leg-near-lower-foot.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/leg-near-lower-foot.png","pivotPixels":[117,79],"parentAnchorPixels":[131,183],"sortingOrder":51},
+    {"bone":"Torso","parent":"Pelvis","category":"body/torso","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/body-torso.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/body-torso.png","pivotPixels":[131,184],"parentAnchorPixels":[128,76],"sortingOrder":31},
+    {"bone":"ArmFarUpper","parent":"Torso","category":"arm/far/upper","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/arm-far-upper.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/arm-far-upper.png","pivotPixels":[130,84],"parentAnchorPixels":[96,82],"sortingOrder":20},
+    {"bone":"ArmFarLower","parent":"ArmFarUpper","category":"arm/far/lower-hand","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/arm-far-lower-hand.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/arm-far-lower-hand.png","pivotPixels":[125,83],"parentAnchorPixels":[128,174],"sortingOrder":21},
+    {"bone":"ArmNearUpper","parent":"Torso","category":"arm/near/upper","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/arm-near-upper.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/arm-near-upper.png","pivotPixels":[125,84],"parentAnchorPixels":[162,82],"sortingOrder":60},
+    {"bone":"ArmNearLower","parent":"ArmNearUpper","category":"arm/near/lower-hand","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/arm-near-lower-hand.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/arm-near-lower-hand.png","pivotPixels":[127,83],"parentAnchorPixels":[127,174],"sortingOrder":61},
+    {"bone":"Head","parent":"Torso","category":"head/base","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/head-base.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/head-base.png","pivotPixels":[125,174],"parentAnchorPixels":[129,69],"sortingOrder":70},
+    {"bone":"CostumeUpperOverlay","parent":"Torso","category":"costume/upper-overlay","skinA":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinA/costume-upper-overlay.png","skinB":"Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Textures/SkinB/costume-upper-overlay.png","pivotPixels":[128,181],"parentAnchorPixels":[131,184],"sortingOrder":80}
+  ]
+}

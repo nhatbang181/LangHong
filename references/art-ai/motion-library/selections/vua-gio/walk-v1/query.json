@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "vua-gio.walk-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["walk"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["alternating_support"], "weight": 3 },
+    { "field": "mechanics", "values": ["arm_leg_opposition"], "weight": 2 },
+    { "field": "usefulFor", "values": ["walk_cycle_order"], "weight": 2 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

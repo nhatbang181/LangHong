@@ -1,0 +1,8 @@
+STRICT IN-PLACE SPRITE RETARGET / RESKIN EDIT. Edit the supplied 2x4 motion plate cell-for-cell on a perfectly solid #FF00FF magenta background. Keep all eight silhouettes, pose geometry and order; change only character identity, costume and weapon appearance.
+
+Reference roles:
+- The supplied 2x4 plate is the immutable edit target. Preserve every pose one-for-one in the same cell, including head height, torso lean, shoulder/pelvis relationship, leading leg, knee bend, stride, planted foot, arm swing, hand height and upright pole path.
+- The exact master is the immutable identity authority: the same bald Vietnamese adult man in true right-facing side view, black short-sleeve patterned shirt with gold ornament, narrow red inner shirt, black trousers and shoes, compact approximately 3.7-head proportions, same limb thickness and shoes.
+- The weapon reference supplies appearance only: Cay Phong Gio with a long thin dark-steel shaft, grey wedge tip and small red grip wrapping. It stays upright and follows the motion plate's pole path.
+
+This is a reskin, not new choreography. F1-F4 are the first contact/down/pass/up half. F5-F8 are the opposite-leg contact/down/pass/up half. No invented, averaged, duplicated, mirrored or reversed poses. One head, two arms, two hands, two legs and two feet only. No ghost limbs, extra limbs, backwards joints, front-facing torso, costume drift, text, borders, target, VFX, shadow, scenery or ground. Keep all pixels inside each cell with generous magenta margin.

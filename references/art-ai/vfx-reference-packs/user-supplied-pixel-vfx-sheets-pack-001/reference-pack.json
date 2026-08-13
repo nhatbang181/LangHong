@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "vfxref.user-supplied-pixel-vfx-sheets-pack-001",
+  "title": "User-supplied pixel VFX sheets reference pack 001",
+  "receivedAt": "2026-08-12",
+  "purpose": "Internal analysis dictionary for pixel VFX lifecycle, silhouette, origin, layering and effect-family decomposition.",
+  "source": {
+    "classification": "user_supplied_reference",
+    "title": "unknown",
+    "author": "unknown",
+    "tool": "unknown",
+    "sourceUrl": null,
+    "licenseStatus": "unverified"
+  },
+  "rights": {
+    "classification": "user_supplied_reference_unverified",
+    "allowedRoles": [
+      "analysis_only"
+    ],
+    "visualConditioningAllowed": false,
+    "trainingAllowed": false,
+    "runtimeEligible": false,
+    "marketingEligible": false,
+    "identityAuthority": false,
+    "styleAuthority": false
+  },
+  "commonLimitations": [
+    "mixed effect families per sheet",
+    "labels and spacing are not runtime timing authority",
+    "background is baked RGB blue",
+    "source authorship and license are unverified",
+    "must be cropped to a selected row before focused analysis"
+  ],
+  "entries": [
+    {
+      "id": "vfxref.pack001.elemental-offense-defense",
+      "path": "images/01-elemental-offense-defense-sheet.png",
+      "sha256": "AF1EEFD752068B0DE51BCA0CFB102EF5D805F3F0F7AAD6291A716F1B1F421A4F",
+      "dimensions": [720, 480],
+      "semanticTags": ["lightning", "lightning_bolt", "sun_strike", "explosion", "spikes", "fire_wall", "shield", "black_hole", "fireball", "projectile", "impact", "ground_contact", "aura"],
+      "usefulFor": ["travel_loop", "vertical_strike", "impact_expand_peak_collapse", "ring_loop", "grounded_flame_lifecycle"]
+    },
+    {
+      "id": "vfxref.pack001.fire-poison-implosion-cube",
+      "path": "images/02-fire-poison-implosion-cube-sheet.png",
+      "sha256": "D4D3D7C055D9D2A0ED303A13E3C2DC2864D58997F45316E475140CC0883A7DE2",
+      "dimensions": [720, 480],
+      "semanticTags": ["cube", "transformation", "fire_blast", "fire", "poison", "implosion", "status", "impact"],
+      "usefulFor": ["compact_transform", "flame_build_dissipate", "status_blob_loop", "radial_implosion"]
+    },
+    {
+      "id": "vfxref.pack001.roots-damage-aura-laser-spark-charm",
+      "path": "images/03-roots-damage-aura-laser-spark-charm-sheet.png",
+      "sha256": "F5DCDAFF20C48D362B179597BF7EA1B65DD488B10B0563E7D3D01571C320B305",
+      "dimensions": [720, 480],
+      "semanticTags": ["roots", "damage_aura", "laser", "spark", "charm", "ground_contact", "beam", "aura", "status"],
+      "usefulFor": ["fixed_baseline_growth", "ring_aura_loop", "beam_grow_hold_taper", "micro_contact_marker"]
+    },
+    {
+      "id": "vfxref.pack001.starfall-petrification-healing-invisible-blink",
+      "path": "images/04-starfall-petrification-healing-invisible-blink-sheet.png",
+      "sha256": "AF8927DD9539B2DCAB03939E57859364E88A6AEAD6F6A4897C7808EB367F0444",
+      "dimensions": [720, 480],
+      "semanticTags": ["starfall", "petrification", "healing_aura", "invisibility", "blink", "status", "teleport", "support"],
+      "usefulFor": ["descent_contact", "material_status_buildup", "support_baseline", "dissolve_teleport"]
+    },
+    {
+      "id": "vfxref.pack001.petrification-invisible-blink-breakdown",
+      "path": "images/05-petrification-invisible-blink-breakdown.png",
+      "sha256": "E6588458EF95EBDB4996E95084B970AB7476222D5CFA51BD646F469926D23674",
+      "dimensions": [720, 480],
+      "semanticTags": ["petrification", "invisibility", "blink", "character_bound", "status", "teleport", "breakdown"],
+      "usefulFor": ["body_fx_layering", "palette_state_transition", "silhouette_dissolve", "teleport_entry_exit"]
+    },
+    {
+      "id": "vfxref.pack001.bamboo-summoning-lightning-tornado-freeze",
+      "path": "images/06-bamboo-summoning-lightning-tornado-freeze-sheet.png",
+      "sha256": "0E8D18E71016E5003C994C2A90C0FA3BF4991C658AE3DE293BC6F1411DEED6F2",
+      "dimensions": [720, 480],
+      "semanticTags": ["bamboo_wall", "summoning", "book", "ball_lightning", "tornado", "freeze", "ground_contact", "projectile", "vortex", "status"],
+      "usefulFor": ["grounded_summon_growth", "prop_summon", "hover_projectile_loop", "vortex_loop", "freeze_baseline"]
+    },
+    {
+      "id": "vfxref.pack001.spear-sphere-arrows-healing-icicle",
+      "path": "images/07-spear-sphere-arrows-healing-icicle-sheet.png",
+      "sha256": "157A7777CF29B5E3A0ED6B7B9FA3B36152F74A110892E576E344E6B61172B264",
+      "dimensions": [720, 480],
+      "semanticTags": ["spear_attack", "sphere", "arrows", "healing", "icicle", "weapon_attached", "projectile", "support"],
+      "usefulFor": ["weapon_energy_trajectory", "orb_lifecycle", "projectile_rain", "support_marker", "falling_shard"]
+    },
+    {
+      "id": "vfxref.pack001.icicle-summoning-freeze-breakdown",
+      "path": "images/08-icicle-summoning-freeze-breakdown.png",
+      "sha256": "2ABDBAF629B9B40C6453FCBBFDC2FF0ABB94C7E9AAC1F4E8573CD440AB342F3A",
+      "dimensions": [720, 480],
+      "semanticTags": ["icicle", "summoning", "book", "freeze", "character_bound", "status", "breakdown"],
+      "usefulFor": ["attacker_status_prop_decomposition", "character_bound_freeze_transition", "summon_prop_causality"]
+    }
+  ]
+}
+

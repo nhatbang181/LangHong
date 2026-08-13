@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.attack-2-thrust-v2.reference-selection",
+  "queryId": "gio-vuong.attack-2-thrust-v2",
+  "decision": "PENDING_HUMAN_REVIEW",
+  "primary": {
+    "id": "motionref.user-batch-005.action-sheets-012-spear-user-action-sheet",
+    "path": "references/art-ai/motion-library/user-batch-005/action-sheets/012-spear-user-action-sheet.png",
+    "role": "linear_thrust_startup_contact_recoil",
+    "reason": "Cleanest exact side-view force line and least ambiguous spear contact."
+  },
+  "secondary": [
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-046-spear-monk-part-2",
+      "role": "recoil_and_replant"
+    }
+  ],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": "primary", "recovery": "secondary", "propOrFx": "small separate pressure cone" },
+  "learn": ["rear-foot drive", "both hands slide into thrust", "tip-first force line", "replant"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "source spear design"],
+  "rejectedCandidates": [],
+  "approvedBy": null,
+  "approvedAt": null
+}

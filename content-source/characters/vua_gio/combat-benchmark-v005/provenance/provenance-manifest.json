@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ai_assisted_motion_block_candidate",
+  "candidateId": "combat_benchmark.vua_gio.full_chain_target_continuity.v005",
+  "tool": {
+    "provider": "OpenAI",
+    "surface": "Codex built-in ImageGen",
+    "model": "gpt-image-2",
+    "processor": "generate2dsprite"
+  },
+  "inputs": [
+    {
+      "role": "attacker_exact_master",
+      "rightsBasis": "project_owned",
+      "sha256": "sha256:626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9"
+    },
+    {
+      "role": "target_intact_skin_variant",
+      "rightsBasis": "project_owned",
+      "sha256": "sha256:ee9c3d1c34e84cc4b7e57853e3078861f73383939c842ab724931231c02073ba"
+    },
+    {
+      "role": "fan_reference",
+      "rightsBasis": "project_owned",
+      "sha256": "sha256:d3a8fcc0892f4a7faba748f4fad379d023a40f9254339c4bfc3c7f8b78f48351"
+    },
+    {
+      "role": "deterministic_layout_guide",
+      "rightsBasis": "project_owned",
+      "sha256": "sha256:17be31857cfee4db57d808996abeb6a16a93932d59fb78379d32710ddb231008"
+    }
+  ],
+  "selectedOutputs": [
+    {
+      "role": "transparent_review_sheet",
+      "sha256": "sha256:6bea34a9350c22e357ec35b33ff69ed0727b4278ab206d98e4342fe473b21583"
+    },
+    {
+      "role": "review_gif",
+      "sha256": "sha256:39e07f5679f10d5308d84b06e446401a06c1cc36592688fcd520c65e416c1cef"
+    },
+    {
+      "role": "contact_sheet",
+      "sha256": "sha256:8958ffec572186af13bfd8adf5a6a786e1ae78c101ae4ae3a0cc6c86bfd7811e"
+    }
+  ],
+  "humanOwner": "pending_assignment",
+  "humanWork": {
+    "motionSelection": "agent_selected_pending_user_review",
+    "paintOver": "pending",
+    "layerSeparation": "pending",
+    "bridgeFrameCleanup": "pending",
+    "fanFoldReelCleanup": "pending"
+  },
+  "approval": {
+    "art": "pending",
+    "technical": "candidate_containment_only",
+    "rights": "pending_release_review",
+    "runtime": "not_authorized",
+    "ship": "blocked"
+  }
+}

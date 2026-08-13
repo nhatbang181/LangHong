@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "profileId": "style.lang_hong.combat_pixel_inspired.v0_1_candidate",
+  "version": "0.1.0",
+  "status": "rejected",
+  "rejectionReason": "Introduced a separate 5.8-head combat anatomy after the project had already locked the standard-adult v0.3 mannequin and identity master at approximately 3.0 skeletal heads. Do not use this profile or its derived v001 body assets.",
+  "canonicalDocument": "docs/product/visual-style-bible.md",
+  "scope": [
+    "combat_character_master",
+    "combat_body_animation",
+    "combat_vfx"
+  ],
+  "referencePolicy": {
+    "analysisOnlyReferencePacks": [
+      "reference_pack.bleach_vs_naruto.clean_room.001"
+    ],
+    "conditioningRequiresRightsApproval": true,
+    "allowArtistNamePrompts": false,
+    "copyThirdPartyCharacterOrVfxDesign": false
+  },
+  "projection": {
+    "family": "orthographic_side_view",
+    "actorFacing": "screen_right",
+    "bodyYawDegrees": 90,
+    "yawToleranceDegrees": 5,
+    "cameraPitchDegrees": 0,
+    "feetPivotAuthority": true
+  },
+  "pixelGrammar": {
+    "branch": "medium_resolution_pixel_inspired_combat",
+    "sourceCellPx": 512,
+    "targetCellPx": 256,
+    "targetStandingHeightPx": 176,
+    "standingHeightTolerancePx": 9,
+    "outerContourPxAtTarget": 2,
+    "integerNearestNeighborOnly": true,
+    "uniformDitherAllowed": false,
+    "microNoiseAllowed": false
+  },
+  "character": {
+    "archetypeId": "body.standard_adult.combat.v0_1_candidate",
+    "standingHeadUnits": {
+      "min": 5.4,
+      "target": 5.8,
+      "max": 6.2
+    },
+    "anatomy": "stylized adult human with readable shoulders, elbows, hips, knees and ankles; never super-deformed",
+    "sideView": {
+      "nearEyeCount": 1,
+      "farEyeVisible": false,
+      "headSilhouette": "directional forehead-nose-lips-chin profile",
+      "limbDepth": "near limbs dominant; far limbs partially occluded",
+      "stance": "grounded fighting stance with knees softly bent and weight readable",
+      "baldCraniumPolicy": "skeletal adult cranium; never enlarged into chibi or hair volume"
+    }
+  },
+  "rendering": {
+    "shapeLanguage": "clean connected pixel clusters with hand-authored contour rhythm",
+    "outlinePolicy": "selective dark blue-violet and material-hued outlines; no uniform pure-black cage",
+    "shading": "two to four deliberate cel-shaded value steps per material",
+    "skin": "clean planes with restrained warm highlight and cool shadow; no pores or generated texture",
+    "fabric": "large readable folds; shirt motif reduced to sparse intentional marks",
+    "metalAndWind": "cool cyan-neutral highlights with blue-gray deep edge",
+    "antiAiRules": [
+      "no painterly smearing",
+      "no resize-filter blur",
+      "no sprayed texture",
+      "no random single-pixel noise",
+      "no ambiguous fingers",
+      "no malformed remote or fan geometry"
+    ]
+  },
+  "lighting": {
+    "primaryDirection": "screen_upper_left",
+    "shadowDirection": "screen_lower_right",
+    "characterReadabilityIndependentOfRuntimeLight": true,
+    "bakedHighlightIntensity": "restrained"
+  },
+  "vfx": {
+    "windShape": "industrial pressure wedges, compact crescents and rotor rings",
+    "palette": "cool neutral-white and cyan core, blue-gray edge, restrained dusty-pink character reflection",
+    "transparencyIntent": "hard readable core with sparse breakup at fringe",
+    "separateFromBody": true,
+    "impactDifference": {
+      "hit": "directional burst with compressed core",
+      "block": "flattened deflection ring"
+    }
+  },
+  "rejectIf": [
+    "character reads as chibi, childlike or under five skeletal heads tall",
+    "side view rotates into a three-quarter or forty-five-degree pose",
+    "two equally visible eyes appear in strict side view",
+    "body scale or feet baseline changes between grounded frames",
+    "wind effect is baked into the body sheet",
+    "wide effect forces the body to shrink",
+    "lighting contradicts upper-left authored highlight",
+    "output contains text, UI, borders or non-magenta background"
+  ],
+  "approval": {
+    "art": "rejected_skeleton_continuity",
+    "technical": "not_applicable_after_art_rejection",
+    "rights": "identity_reference_confirmed; third_party_reference_analysis_only",
+    "ship": "blocked_rejected"
+  }
+}

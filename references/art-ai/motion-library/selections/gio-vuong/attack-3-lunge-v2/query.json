@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.attack-3-lunge-v2",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["run_attack"],
+    "props": ["spear", "polearm"],
+    "mechanics": ["advancing_lunge", "two_hand_grip", "rear_foot_drive"]
+  },
+  "softPreferences": [
+    { "field": "usefulFor", "values": ["advancing_finisher", "thrust_contact"], "weight": 4 },
+    { "field": "mechanics", "values": ["recoil"], "weight": 2 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

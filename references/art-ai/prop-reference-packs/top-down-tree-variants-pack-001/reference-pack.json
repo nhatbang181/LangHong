@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.top-down-tree-variants-pack-001",
+  "title": "Top-down tree variants reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "top_down_tree_vegetation",
+  "purpose": "Internal analysis reference for tree silhouettes, seasonal families, size tiers and felled-tree variants.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.tree001.types-showcase", "path": "images/01-top-down-tree-types-showcase-sheet.png", "sha256": "A933827A8C364A1343619534E8DD71A8DAAC1658AA3307ACBC2C0B31DB47147C", "dimensions": [720, 480], "semanticTags": ["top_down", "tree", "broadleaf", "fruit_tree", "dead_tree", "snow_tree", "palm", "autumn", "stump"], "usefulFor": ["tree_taxonomy", "seasonal_silhouette", "biome_tree_selection"], "limitations": ["baked_shadows", "large_collision_props", "not_runtime_scale_authority", "source_license_unverified"] },
+    { "id": "propref.tree001.size-season-stump-log", "path": "images/02-tree-size-season-stump-log-variants.png", "sha256": "6FAFDA2D87DD89703E227F6E401D9E2FE92E3F4137E45EB93C8F990B37888222", "dimensions": [720, 480], "semanticTags": ["top_down", "tree", "size_variants", "snow_tree", "pink_tree", "palm", "stump", "log", "fallen_tree", "debris"], "usefulFor": ["large_medium_small_progression", "living_to_felled_state", "tree_resource_states"], "limitations": ["baked_shadows", "mixed_vertical_and_fallen_footprints", "requires_standalone_production_authoring", "source_license_unverified"] }
+  ]
+}

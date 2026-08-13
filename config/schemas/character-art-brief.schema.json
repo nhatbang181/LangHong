@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/schemas/character-art-brief.schema.json",
+  "title": "Làng Hóng Character Art Brief",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "briefId",
+    "assetId",
+    "status",
+    "canonStatus",
+    "owner",
+    "workingName",
+    "characterId",
+    "identityProfileId",
+    "purpose",
+    "rigTargets",
+    "gameplayContexts",
+    "artDirection",
+    "semanticParts",
+    "cosmetics",
+    "animations",
+    "technical",
+    "aiPolicy",
+    "rightsReview",
+    "acceptance",
+    "outputs",
+    "createdAtUtc",
+    "updatedAtUtc"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "briefId": { "$ref": "#/$defs/stableId" },
+    "assetId": { "$ref": "#/$defs/stableId" },
+    "status": { "enum": ["draft", "locked", "in_production", "approved", "retired"] },
+    "canonStatus": { "enum": ["benchmark_only", "candidate", "canon"] },
+    "owner": { "type": "string", "minLength": 3 },
+    "workingName": { "type": "string", "minLength": 3 },
+    "characterId": { "$ref": "#/$defs/stableId" },
+    "identityProfileId": { "$ref": "#/$defs/stableId" },
+    "purpose": { "type": "string", "minLength": 8 },
+    "rigTargets": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/rigTarget" }
+    },
+    "gameplayContexts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["contextId", "rigTarget", "camera", "targetCharacterHeightPx"],
+        "properties": {
+          "contextId": { "$ref": "#/$defs/stableId" },
+          "rigTarget": { "$ref": "#/$defs/rigTarget" },
+          "camera": { "type": "string", "minLength": 3 },
+          "targetCharacterHeightPx": { "type": "integer", "minimum": 24, "maximum": 1024 }
+        }
+      }
+    },
+    "artDirection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["styleProfileId", "culturalPillars", "silhouetteKeywords", "paletteProfileId", "prohibitedElements"],
+      "properties": {
+        "styleProfileId": { "$ref": "#/$defs/stableId" },
+        "culturalPillars": { "$ref": "#/$defs/nonEmptyStrings" },
+        "silhouetteKeywords": { "$ref": "#/$defs/nonEmptyStrings" },
+        "paletteProfileId": { "$ref": "#/$defs/stableId" },
+        "prohibitedElements": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "semanticParts": {
+      "type": "array",
+      "minItems": 12,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9_]+/[a-z0-9_]+$" }
+    },
+    "cosmetics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["costumeCount", "hairCount", "accessoryCount", "requiredSlots", "fallbackRequired"],
+      "properties": {
+        "costumeCount": { "type": "integer", "minimum": 1 },
+        "hairCount": { "type": "integer", "minimum": 1 },
+        "accessoryCount": { "type": "integer", "minimum": 0 },
+        "requiredSlots": { "$ref": "#/$defs/nonEmptyStrings" },
+        "fallbackRequired": { "const": true }
+      }
+    },
+    "animations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["clipId", "rigTargets", "loop", "aiRole"],
+        "properties": {
+          "clipId": { "$ref": "#/$defs/stableId" },
+          "rigTargets": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "$ref": "#/$defs/rigTarget" }
+          },
+          "loop": { "type": "boolean" },
+          "aiRole": { "enum": ["none", "motion_reference_only", "pose_reference_only"] }
+        }
+      }
+    },
+    "technical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceFormat", "canvasByRig", "pixelsPerUnit", "pivotPolicy", "transparentBackground", "textureClass"],
+      "properties": {
+        "sourceFormat": { "enum": ["psb", "psd", "aseprite", "kra"] },
+        "canvasByRig": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rigTarget", "widthPx", "heightPx"],
+            "properties": {
+              "rigTarget": { "$ref": "#/$defs/rigTarget" },
+              "widthPx": { "type": "integer", "minimum": 64, "maximum": 8192 },
+              "heightPx": { "type": "integer", "minimum": 64, "maximum": 8192 }
+            }
+          }
+        },
+        "pixelsPerUnit": { "type": "integer", "minimum": 1, "maximum": 1000 },
+        "pivotPolicy": { "type": "string", "minLength": 3 },
+        "transparentBackground": { "const": true },
+        "textureClass": { "$ref": "#/$defs/stableId" }
+      }
+    },
+    "aiPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allowedToolIds", "blockedCandidateToolIds", "generationPurpose", "requireReferenceConditioning", "requireHumanPaintOver", "allowArtistNamePrompts", "rawOutputLocation", "shipRawGeneration"],
+      "properties": {
+        "allowedToolIds": { "$ref": "#/$defs/stableIds" },
+        "blockedCandidateToolIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/stableId" }
+        },
+        "generationPurpose": { "enum": ["concept_and_variant_only", "pose_reference_only", "pixel_branch_spike"] },
+        "requireReferenceConditioning": { "const": true },
+        "requireHumanPaintOver": { "const": true },
+        "allowArtistNamePrompts": { "const": false },
+        "rawOutputLocation": { "enum": ["restricted_art_storage", "approved_lfs_source"] },
+        "shipRawGeneration": { "const": false }
+      }
+    },
+    "rightsReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "requiredInputRights", "notes"],
+      "properties": {
+        "status": { "enum": ["pending", "approved", "rejected"] },
+        "requiredInputRights": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["project_owned", "licensed", "public_domain"] }
+        },
+        "notes": { "type": "string", "minLength": 3 }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requiredPreviews", "hardGates"],
+      "properties": {
+        "requiredPreviews": { "$ref": "#/$defs/nonEmptyStrings" },
+        "hardGates": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["outputId", "rigTarget", "deliverable"],
+        "properties": {
+          "outputId": { "$ref": "#/$defs/stableId" },
+          "rigTarget": { "$ref": "#/$defs/rigTarget" },
+          "deliverable": { "type": "string", "minLength": 3 }
+        }
+      }
+    },
+    "createdAtUtc": { "type": "string", "format": "date-time" },
+    "updatedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["locked", "in_production", "approved"] } }, "required": ["status"] },
+      "then": { "properties": { "rightsReview": { "properties": { "status": { "const": "approved" } } } } }
+    }
+  ],
+  "$defs": {
+    "stableId": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)+$" },
+    "stableIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/stableId" }
+    },
+    "rigTarget": { "enum": ["combat_side", "overworld_3q", "portrait", "marketing"] },
+    "nonEmptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2 }
+    }
+  }
+}

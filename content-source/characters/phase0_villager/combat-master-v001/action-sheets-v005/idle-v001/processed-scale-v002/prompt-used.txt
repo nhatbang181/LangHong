@@ -1,0 +1,10 @@
+tool=builtin_imagegen
+skill=generate2dsprite
+style_profile=style.lang_hong.overworld_pixel_inspired.v0_3_candidate
+representation=combat_animation
+action=idle
+grid=2x2
+reference_1=deform-master-v004/processed-exact-side/combat_master-1.png (exact identity/art master)
+reference_2=action-sheets-v005/idle-v001/references/idle-anchor-2x2.png (scale/root/feet template)
+
+Create exactly four coherent full-body idle drawings of the exact same right-facing character in a 2x2 grid: neutral settle, subtle inhale, subtle exhale/lowest settle, return toward neutral. Keep both feet and pelvis planted with no whole-body lateral sway. Preserve the bald adult head/profile, compact approximately 3.7-head anatomy, patterned white shirt, dark trousers, dark shoes, palette, camera, root and feet line. Use a perfectly flat solid #FF00FF background; no guides, text, shadow, detached FX, redesign, zoom, mesh stretching or rubber limbs.

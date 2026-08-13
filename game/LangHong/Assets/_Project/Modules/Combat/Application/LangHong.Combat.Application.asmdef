@@ -1,0 +1,19 @@
+{
+  "name": "LangHong.Combat.Application",
+  "rootNamespace": "LangHong.Combat.Application",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Foundation.ApplicationAbstractions",
+    "LangHong.Combat.Domain",
+    "LangHong.Combat.Contracts"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

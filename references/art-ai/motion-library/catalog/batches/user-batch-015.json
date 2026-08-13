@@ -1,0 +1,501 @@
+﻿{
+    "schemaVersion":  1,
+    "batchId":  "user-batch-015",
+    "generatedAt":  "2026-08-12T15:28:08.8976427Z",
+    "entries":  [
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.creature-action-sheets-003-rock-golem-idle-walk-attack-sheet",
+                        "relativePath":  "user-batch-015/creature-action-sheets/003-rock-golem-idle-walk-attack-sheet.png",
+                        "sha256":  "37ab09037125175991943ebdc5607a646c07ded4f8db06d6e2f523c9a17bb63b",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "rock_golem"
+                                         ],
+                        "views":  [
+                                      "front",
+                                      "back",
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "walk",
+                                        "attack"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "heavy_weight",
+                                          "directional_locomotion",
+                                          "body_compression",
+                                          "ground_slam",
+                                          "contact_flash",
+                                          "recovery"
+                                      ],
+                        "usefulFor":  [
+                                          "heavy_idle",
+                                          "golem_walk",
+                                          "ground_slam",
+                                          "heavy_attack"
+                                      ],
+                        "limitations":  [
+                                            "contact_fx_baked_in_preview",
+                                            "multiple_directions_per_sheet",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Use body root and mass shift only; split impact flash from the golem body.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.creature-action-sheets-004-rock-golem-death-hurt-run-sheet",
+                        "relativePath":  "user-batch-015/creature-action-sheets/004-rock-golem-death-hurt-run-sheet.png",
+                        "sha256":  "f16afa977da4bbb8789b0472790998bf6909b75413c8152708f221bf1c79ef56",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "rock_golem"
+                                         ],
+                        "views":  [
+                                      "front",
+                                      "back",
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "run",
+                                        "hurt",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "heavy_run",
+                                          "directional_locomotion",
+                                          "hurt_flash",
+                                          "collapse",
+                                          "rubble_settle"
+                                      ],
+                        "usefulFor":  [
+                                          "golem_run",
+                                          "golem_hurt",
+                                          "golem_death",
+                                          "rubble_collapse"
+                                      ],
+                        "limitations":  [
+                                            "hurt_flash_is_preview_only",
+                                            "multiple_directions_per_sheet",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Final rubble state needs a stable pivot and authored collision disable timing.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.creature-action-sheets-005-ice-slime-locomotion-hurt-death-sheet",
+                        "relativePath":  "user-batch-015/creature-action-sheets/005-ice-slime-locomotion-hurt-death-sheet.png",
+                        "sha256":  "855d0abc2f313accb8ab98d8c50c617f4e0fa8a25c08f018c454aeaef6ad63ae",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime",
+                                             "ice_slime"
+                                         ],
+                        "views":  [
+                                      "front"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "walk",
+                                        "run",
+                                        "hurt",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "squash_stretch",
+                                          "hop",
+                                          "body_compression",
+                                          "hurt_flash",
+                                          "splash_death",
+                                          "settle"
+                                      ],
+                        "usefulFor":  [
+                                          "ice_slime_idle",
+                                          "ice_slime_locomotion",
+                                          "ice_slime_hurt",
+                                          "ice_slime_death"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Preserve shared bottom anchor while allowing vertical hop height.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.creature-action-sheets-006-elemental-slime-three-attack-types-sheet",
+                        "relativePath":  "user-batch-015/creature-action-sheets/006-elemental-slime-three-attack-types-sheet.png",
+                        "sha256":  "fffca7f528920e97c6ece9fe65cd442450bb1fd073bc7e490fcde945fc3c5b99",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime",
+                                             "elemental_slime"
+                                         ],
+                        "views":  [
+                                      "front"
+                                  ],
+                        "actions":  [
+                                        "ice_attack",
+                                        "lightning_attack",
+                                        "demon_attack"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "charge",
+                                          "vertical_burst",
+                                          "lightning_arc",
+                                          "body_expansion",
+                                          "body_compression",
+                                          "effect_dissolve",
+                                          "recovery"
+                                      ],
+                        "usefulFor":  [
+                                          "ice_slime_attack",
+                                          "lightning_slime_attack",
+                                          "demon_slime_attack"
+                                      ],
+                        "limitations":  [
+                                            "multiple_attack_families_per_sheet",
+                                            "body_and_effects_mixed",
+                                            "detached_vfx_should_be_separated",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Lightning and vertical particles are FX layers, not body frames.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.creature-action-sheets-007-void-slime-locomotion-hurt-death-sheet",
+                        "relativePath":  "user-batch-015/creature-action-sheets/007-void-slime-locomotion-hurt-death-sheet.png",
+                        "sha256":  "941c93974cbe5a8ca86fa4a4a0217e85c64a32deb983e0ee0a6703b728914c0a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime",
+                                             "void_slime"
+                                         ],
+                        "views":  [
+                                      "front"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "walk",
+                                        "run",
+                                        "hurt",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "squash_stretch",
+                                          "hop",
+                                          "body_compression",
+                                          "hurt_flash",
+                                          "splash_death",
+                                          "settle"
+                                      ],
+                        "usefulFor":  [
+                                          "void_slime_idle",
+                                          "void_slime_locomotion",
+                                          "void_slime_hurt",
+                                          "void_slime_death"
+                                      ],
+                        "limitations":  [
+                                            "mixed_actions_per_sheet",
+                                            "hurt_flash_is_preview_only",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Small detached sparkles should be authored as optional presentation FX.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.creature-action-sheets-008-rock-fire-crystal-slime-attack-types-sheet",
+                        "relativePath":  "user-batch-015/creature-action-sheets/008-rock-fire-crystal-slime-attack-types-sheet.png",
+                        "sha256":  "91aa1489f842d1dfb10c2b53a8b7509d4e6ca79c5e06a3d4cdcc1dfa53be2442",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime",
+                                             "elemental_slime"
+                                         ],
+                        "views":  [
+                                      "front"
+                                  ],
+                        "actions":  [
+                                        "rock_explosion_attack",
+                                        "fire_attack",
+                                        "crystal_spike_attack"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "anticipation",
+                                          "explosion",
+                                          "debris_dissolve",
+                                          "flame_growth",
+                                          "ground_spike_emergence",
+                                          "contact",
+                                          "recovery"
+                                      ],
+                        "usefulFor":  [
+                                          "rock_slime_attack",
+                                          "fire_slime_attack",
+                                          "crystal_slime_attack",
+                                          "elemental_attack_timing"
+                                      ],
+                        "limitations":  [
+                                            "multiple_attack_families_per_sheet",
+                                            "body_and_effects_mixed",
+                                            "wide_detached_vfx",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Explosion, flame and spike sequences should be separate FX assets with their own contact anchor.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.humanoid-enemy-action-sheets-001-green-swordsman-locomotion-attack-sheet",
+                        "relativePath":  "user-batch-015/humanoid-enemy-action-sheets/001-green-swordsman-locomotion-attack-sheet.png",
+                        "sha256":  "afd6b2294fad15b34e4fd06b9ca5fc0a7db1459df399b38434cf0b103e5359e6",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid",
+                                             "swordsman",
+                                             "enemy"
+                                         ],
+                        "views":  [
+                                      "front",
+                                      "back",
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "run",
+                                        "run_attack",
+                                        "walk",
+                                        "walk_attack"
+                                    ],
+                        "props":  [
+                                      "curved_sword"
+                                  ],
+                        "mechanics":  [
+                                          "directional_locomotion",
+                                          "alternating_support",
+                                          "weapon_arc",
+                                          "moving_attack",
+                                          "recovery"
+                                      ],
+                        "usefulFor":  [
+                                          "directional_walk",
+                                          "directional_run",
+                                          "walk_attack",
+                                          "run_attack"
+                                      ],
+                        "limitations":  [
+                                            "slash_fx_baked_in_preview",
+                                            "multiple_actions_per_sheet",
+                                            "multiple_directions_per_sheet",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Separate sword body pose from wide slash FX in production.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-015.humanoid-enemy-action-sheets-002-green-swordsman-idle-attack-hurt-death-sheet",
+                        "relativePath":  "user-batch-015/humanoid-enemy-action-sheets/002-green-swordsman-idle-attack-hurt-death-sheet.png",
+                        "sha256":  "da370b96b02e84d1b67ae8259a583f5024a0bf66cf069b1fd7b63c6e61c147f8",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid",
+                                             "swordsman",
+                                             "enemy"
+                                         ],
+                        "views":  [
+                                      "front",
+                                      "back",
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "attack",
+                                        "hurt",
+                                        "death"
+                                    ],
+                        "props":  [
+                                      "curved_sword"
+                                  ],
+                        "mechanics":  [
+                                          "directional_silhouette",
+                                          "weapon_arc",
+                                          "hurt_flash",
+                                          "collapse",
+                                          "recovery"
+                                      ],
+                        "usefulFor":  [
+                                          "directional_idle",
+                                          "sword_attack",
+                                          "directional_hurt",
+                                          "directional_death"
+                                      ],
+                        "limitations":  [
+                                            "slash_fx_baked_in_preview",
+                                            "hurt_flash_is_preview_only",
+                                            "multiple_directions_per_sheet",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Death frames vary by direction; runtime timing and final hold require authoring.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    }
+                ]
+}

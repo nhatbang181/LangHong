@@ -1,0 +1,202 @@
+﻿{
+    "schemaVersion":  1,
+    "batchId":  "user-batch-014",
+    "generatedAt":  "2026-08-12T15:28:08.6752241Z",
+    "entries":  [
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-014.slime-action-sheets-001-blue-slime-full-action-sheet-a",
+                        "relativePath":  "user-batch-014/slime-action-sheets/001-blue-slime-full-action-sheet-a.png",
+                        "sha256":  "b201575eb86967dd6a7da1e997fffa687591e7bfd4d46ed53a1a5d1db5a970c9",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime"
+                                         ],
+                        "views":  [
+                                      "front",
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "walk",
+                                        "run",
+                                        "hurt",
+                                        "attack",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "squash_stretch",
+                                          "grounded",
+                                          "body_compression",
+                                          "body_expansion",
+                                          "hurt_flash",
+                                          "fragment_dissolve",
+                                          "death_breakup"
+                                      ],
+                        "usefulFor":  [
+                                          "slime_idle",
+                                          "slime_locomotion",
+                                          "slime_attack_buildup",
+                                          "slime_hurt",
+                                          "slime_death_variants"
+                                      ],
+                        "limitations":  [
+                                            "multiple_actions_per_sheet",
+                                            "mixed_slime_variants_in_death_rows",
+                                            "body_and_effects_mixed",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "The next file is byte-identical; both are retained as intake evidence. Separate detached attack/death particles in production.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-014.slime-action-sheets-002-blue-slime-full-action-sheet-b-duplicate",
+                        "relativePath":  "user-batch-014/slime-action-sheets/002-blue-slime-full-action-sheet-b-duplicate.png",
+                        "sha256":  "b201575eb86967dd6a7da1e997fffa687591e7bfd4d46ed53a1a5d1db5a970c9",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-014.slime-action-sheets-001-blue-slime-full-action-sheet-a",
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime"
+                                         ],
+                        "views":  [
+                                      "front",
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "walk",
+                                        "run",
+                                        "hurt",
+                                        "attack",
+                                        "death"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "squash_stretch",
+                                          "grounded",
+                                          "body_compression",
+                                          "body_expansion",
+                                          "hurt_flash",
+                                          "fragment_dissolve",
+                                          "death_breakup"
+                                      ],
+                        "usefulFor":  [
+                                          "slime_idle",
+                                          "slime_locomotion",
+                                          "slime_attack_buildup",
+                                          "slime_hurt",
+                                          "slime_death_variants"
+                                      ],
+                        "limitations":  [
+                                            "exact_duplicate_of_same_batch_entry",
+                                            "multiple_actions_per_sheet",
+                                            "mixed_slime_variants_in_death_rows",
+                                            "body_and_effects_mixed",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Exact duplicate of file 001; retained physically so no user-supplied file is lost.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-014.slime-action-sheets-003-elemental-slime-three-attack-types",
+                        "relativePath":  "user-batch-014/slime-action-sheets/003-elemental-slime-three-attack-types.png",
+                        "sha256":  "7f3592a1e21197143a2182a1ea90d8dff1cb33796c1834d1bdd8e94d70fec44d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "creature",
+                                             "slime",
+                                             "elemental_slime"
+                                         ],
+                        "views":  [
+                                      "front"
+                                  ],
+                        "actions":  [
+                                        "area_attack",
+                                        "spike_attack",
+                                        "tornado_attack"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "anticipation",
+                                          "radial_expansion",
+                                          "vertical_burst",
+                                          "ground_spike_emergence",
+                                          "tornado_growth",
+                                          "effect_dissolve",
+                                          "recovery"
+                                      ],
+                        "usefulFor":  [
+                                          "water_slime_area_attack",
+                                          "earth_slime_spike_attack",
+                                          "white_slime_tornado_attack",
+                                          "elemental_attack_timing"
+                                      ],
+                        "limitations":  [
+                                            "multiple_attack_families_per_sheet",
+                                            "body_and_effects_mixed",
+                                            "detached_vfx_should_be_separated",
+                                            "motion_only_not_style",
+                                            "preview_spacing_is_not_runtime_timing",
+                                            "source_license_unverified"
+                                        ],
+                        "notes":  "Useful for buildup/contact/dissolve analysis; create body and FX as separate production assets when the runtime uses fixed cells.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    }
+                ]
+}

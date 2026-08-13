@@ -1,0 +1,16 @@
+{
+  "name": "LangHong.Farming.Domain",
+  "rootNamespace": "LangHong.Farming.Domain",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

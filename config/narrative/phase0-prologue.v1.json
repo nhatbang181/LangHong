@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "packId": "narrative.phase0_prologue.v1",
+  "contentVersion": 1,
+  "localizationSource": "content-source/narrative/phase0_prologue/dialogue-script.vi.md",
+  "allowedOutcomeIds": [
+    "outcome.prologue.activate_first_signal_farm",
+    "outcome.prologue.activate_first_signal_fishing",
+    "outcome.prologue.activate_first_signal_combat",
+    "outcome.prologue.remember_lamp_safety",
+    "outcome.prologue.remember_lamp_schedule",
+    "outcome.prologue.remember_lamp_listen",
+    "outcome.prologue.commit_lamp_check",
+    "outcome.prologue.remember_headline_small",
+    "outcome.prologue.remember_headline_people",
+    "outcome.prologue.remember_headline_simple",
+    "outcome.prologue.complete_market_reopening"
+  ],
+  "graphs": [
+    {
+      "id": "dialogue.prologue.arrival.v1",
+      "version": 1,
+      "startNodeId": "arrival.start",
+      "nodes": [
+        {
+          "id": "arrival.start",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.001",
+          "choices": [
+            {
+              "id": "arrival.ask_listen",
+              "textKey": "narrative.prologue.arrival.choice.listen",
+              "terminal": false,
+              "nextNodeId": "arrival.explain_listen",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "arrival.ask_start",
+              "textKey": "narrative.prologue.arrival.choice.start",
+              "terminal": false,
+              "nextNodeId": "arrival.explain_start",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "arrival.explain_listen",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.002_listen",
+          "choices": [
+            {
+              "id": "arrival.listen_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "arrival.choose_path",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "arrival.explain_start",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.002_start",
+          "choices": [
+            {
+              "id": "arrival.start_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "arrival.choose_path",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "arrival.choose_path",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.003",
+          "choices": [
+            {
+              "id": "arrival.choose_farm",
+              "textKey": "narrative.prologue.arrival.choice.farm",
+              "terminal": false,
+              "nextNodeId": "arrival.confirm_farm",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "arrival.choose_fishing",
+              "textKey": "narrative.prologue.arrival.choice.fishing",
+              "terminal": false,
+              "nextNodeId": "arrival.confirm_fishing",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "arrival.choose_combat",
+              "textKey": "narrative.prologue.arrival.choice.combat",
+              "terminal": false,
+              "nextNodeId": "arrival.confirm_combat",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "arrival.confirm_farm",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.004_farm",
+          "choices": [
+            {
+              "id": "arrival.commit_farm",
+              "textKey": "narrative.common.accept",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.activate_first_signal_farm"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arrival.confirm_fishing",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.004_fishing",
+          "choices": [
+            {
+              "id": "arrival.commit_fishing",
+              "textKey": "narrative.common.accept",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.activate_first_signal_fishing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arrival.confirm_combat",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.arrival.may.004_combat",
+          "choices": [
+            {
+              "id": "arrival.commit_combat",
+              "textKey": "narrative.common.accept",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.activate_first_signal_combat"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue.prologue.farm_intro.v1",
+      "version": 1,
+      "startNodeId": "farm.start",
+      "nodes": [
+        {
+          "id": "farm.start",
+          "speakerId": "npc.di_bay_mam",
+          "lineKey": "narrative.prologue.farm.dia_bay.001",
+          "choices": [
+            {
+              "id": "farm.ask_perfect",
+              "textKey": "narrative.prologue.farm.choice.perfect",
+              "terminal": false,
+              "nextNodeId": "farm.answer_perfect",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "farm.ask_simple",
+              "textKey": "narrative.prologue.farm.choice.simple",
+              "terminal": false,
+              "nextNodeId": "farm.answer_simple",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "farm.answer_perfect",
+          "speakerId": "npc.di_bay_mam",
+          "lineKey": "narrative.prologue.farm.dia_bay.002_perfect",
+          "choices": [
+            {
+              "id": "farm.perfect_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "farm.instruction",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "farm.answer_simple",
+          "speakerId": "npc.di_bay_mam",
+          "lineKey": "narrative.prologue.farm.dia_bay.002_simple",
+          "choices": [
+            {
+              "id": "farm.simple_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "farm.instruction",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "farm.instruction",
+          "speakerId": "npc.di_bay_mam",
+          "lineKey": "narrative.prologue.farm.dia_bay.003",
+          "choices": [
+            {
+              "id": "farm.accept_task",
+              "textKey": "narrative.prologue.farm.choice.accept",
+              "terminal": false,
+              "nextNodeId": "farm.finish",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "farm.finish",
+          "speakerId": "npc.di_bay_mam",
+          "lineKey": "narrative.prologue.farm.dia_bay.004",
+          "choices": [
+            {
+              "id": "farm.close",
+              "textKey": "narrative.common.finish",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue.prologue.fishing_intro.v1",
+      "version": 1,
+      "startNodeId": "fishing.start",
+      "nodes": [
+        {
+          "id": "fishing.start",
+          "speakerId": "npc.chu_tu_nuoc",
+          "lineKey": "narrative.prologue.fishing.chu_tu.001",
+          "choices": [
+            {
+              "id": "fishing.ask_hard",
+              "textKey": "narrative.prologue.fishing.choice.hard",
+              "terminal": false,
+              "nextNodeId": "fishing.answer_hard",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "fishing.ask_quiet",
+              "textKey": "narrative.prologue.fishing.choice.quiet",
+              "terminal": false,
+              "nextNodeId": "fishing.answer_quiet",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "fishing.answer_hard",
+          "speakerId": "npc.chu_tu_nuoc",
+          "lineKey": "narrative.prologue.fishing.chu_tu.002_hard",
+          "choices": [
+            {
+              "id": "fishing.hard_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "fishing.profile",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "fishing.answer_quiet",
+          "speakerId": "npc.chu_tu_nuoc",
+          "lineKey": "narrative.prologue.fishing.chu_tu.002_quiet",
+          "choices": [
+            {
+              "id": "fishing.quiet_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "fishing.profile",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "fishing.profile",
+          "speakerId": "npc.chu_tu_nuoc",
+          "lineKey": "narrative.prologue.fishing.chu_tu.003",
+          "choices": [
+            {
+              "id": "fishing.accept_task",
+              "textKey": "narrative.prologue.fishing.choice.accept",
+              "terminal": false,
+              "nextNodeId": "fishing.finish",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "fishing.finish",
+          "speakerId": "npc.chu_tu_nuoc",
+          "lineKey": "narrative.prologue.fishing.chu_tu.004",
+          "choices": [
+            {
+              "id": "fishing.close",
+              "textKey": "narrative.common.finish",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue.prologue.lamp_check.v1",
+      "version": 1,
+      "startNodeId": "lamp.checklist",
+      "nodes": [
+        {
+          "id": "lamp.checklist",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.001",
+          "choices": [
+            {
+              "id": "lamp.checklist_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.vua_claim",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.vua_claim",
+          "speakerId": "character.vua_gio",
+          "lineKey": "narrative.prologue.lamp.vua_gio.001",
+          "choices": [
+            {
+              "id": "lamp.vua_claim_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.chi_counter",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.chi_counter",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.002",
+          "choices": [
+            {
+              "id": "lamp.chi_counter_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.vua_welcome",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.vua_welcome",
+          "speakerId": "character.vua_gio",
+          "lineKey": "narrative.prologue.lamp.vua_gio.002",
+          "choices": [
+            {
+              "id": "lamp.vua_welcome_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.choose_test",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.choose_test",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.003",
+          "choices": [
+            {
+              "id": "lamp.choose_safety",
+              "textKey": "narrative.prologue.lamp.choice.safety",
+              "terminal": false,
+              "nextNodeId": "lamp.safety_vua",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.remember_lamp_safety"
+              ]
+            },
+            {
+              "id": "lamp.choose_schedule",
+              "textKey": "narrative.prologue.lamp.choice.schedule",
+              "terminal": false,
+              "nextNodeId": "lamp.schedule_chi",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.remember_lamp_schedule"
+              ]
+            },
+            {
+              "id": "lamp.choose_listen",
+              "textKey": "narrative.prologue.lamp.choice.listen",
+              "terminal": false,
+              "nextNodeId": "lamp.listen_vua",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.remember_lamp_listen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lamp.safety_vua",
+          "speakerId": "character.vua_gio",
+          "lineKey": "narrative.prologue.lamp.vua_gio.003_safety",
+          "choices": [
+            {
+              "id": "lamp.safety_vua_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.safety_chi",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.safety_chi",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.004_safety",
+          "choices": [
+            {
+              "id": "lamp.safety_chi_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.radio",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.schedule_chi",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.003_schedule",
+          "choices": [
+            {
+              "id": "lamp.schedule_chi_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.schedule_vua",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.schedule_vua",
+          "speakerId": "character.vua_gio",
+          "lineKey": "narrative.prologue.lamp.vua_gio.004_schedule",
+          "choices": [
+            {
+              "id": "lamp.schedule_vua_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.radio",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.listen_vua",
+          "speakerId": "character.vua_gio",
+          "lineKey": "narrative.prologue.lamp.vua_gio.003_listen",
+          "choices": [
+            {
+              "id": "lamp.listen_vua_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.listen_chi",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.listen_chi",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.004_listen",
+          "choices": [
+            {
+              "id": "lamp.listen_chi_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.radio",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.radio",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.lamp.may_radio.001",
+          "choices": [
+            {
+              "id": "lamp.commit",
+              "textKey": "narrative.prologue.lamp.choice.commit",
+              "terminal": false,
+              "nextNodeId": "lamp.post_vua",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.post_vua",
+          "speakerId": "character.vua_gio",
+          "lineKey": "narrative.prologue.lamp.vua_gio.005",
+          "choices": [
+            {
+              "id": "lamp.post_vua_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "lamp.post_chi",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "lamp.post_chi",
+          "speakerId": "character.chi_chot_don",
+          "lineKey": "narrative.prologue.lamp.chi_chot.005",
+          "choices": [
+            {
+              "id": "lamp.finish",
+              "textKey": "narrative.common.finish",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.commit_lamp_check"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue.prologue.market_reopens.v1",
+      "version": 1,
+      "startNodeId": "final.start",
+      "nodes": [
+        {
+          "id": "final.start",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.001",
+          "choices": [
+            {
+              "id": "final.headline_small",
+              "textKey": "narrative.prologue.final.choice.small",
+              "terminal": false,
+              "nextNodeId": "final.response_small",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.remember_headline_small"
+              ]
+            },
+            {
+              "id": "final.headline_people",
+              "textKey": "narrative.prologue.final.choice.people",
+              "terminal": false,
+              "nextNodeId": "final.response_people",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.remember_headline_people"
+              ]
+            },
+            {
+              "id": "final.headline_simple",
+              "textKey": "narrative.prologue.final.choice.simple",
+              "terminal": false,
+              "nextNodeId": "final.response_simple",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.remember_headline_simple"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "final.response_small",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.002_small",
+          "choices": [
+            {
+              "id": "final.small_to_farm",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_farm",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_farm"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "final.small_to_fishing",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_fishing",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_fishing"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "final.small_to_combat",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_combat",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_combat"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.response_people",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.002_people",
+          "choices": [
+            {
+              "id": "final.people_to_farm",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_farm",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_farm"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "final.people_to_fishing",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_fishing",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_fishing"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "final.people_to_combat",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_combat",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_combat"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.response_simple",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.002_simple",
+          "choices": [
+            {
+              "id": "final.simple_to_farm",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_farm",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_farm"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "final.simple_to_fishing",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_fishing",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_fishing"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            },
+            {
+              "id": "final.simple_to_combat",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.source_combat",
+              "requiredAllFacts": [
+                "fact.prologue.first_signal.selected_combat"
+              ],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.source_farm",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.003_farm",
+          "choices": [
+            {
+              "id": "final.farm_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.promise",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.source_fishing",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.003_fishing",
+          "choices": [
+            {
+              "id": "final.fishing_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.promise",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.source_combat",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.003_combat",
+          "choices": [
+            {
+              "id": "final.combat_continue",
+              "textKey": "narrative.common.continue",
+              "terminal": false,
+              "nextNodeId": "final.promise",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.promise",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.004",
+          "choices": [
+            {
+              "id": "final.player_home",
+              "textKey": "narrative.prologue.final.choice.home",
+              "terminal": false,
+              "nextNodeId": "final.welcome",
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": []
+            }
+          ]
+        },
+        {
+          "id": "final.welcome",
+          "speakerId": "npc.co_may_ban_tin",
+          "lineKey": "narrative.prologue.final.may.005",
+          "choices": [
+            {
+              "id": "final.complete",
+              "textKey": "narrative.common.finish",
+              "terminal": true,
+              "requiredAllFacts": [],
+              "forbiddenAnyFacts": [],
+              "outcomeIds": [
+                "outcome.prologue.complete_market_reopening"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

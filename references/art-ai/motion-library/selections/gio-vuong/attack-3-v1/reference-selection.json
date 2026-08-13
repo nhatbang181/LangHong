@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.attack-3-v1.reference-selection",
+  "queryId": "gio-vuong.attack-3-v1",
+  "decision": "SELECTED_FOR_ROUGH",
+  "primary": { "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet", "path": "references/art-ai/motion-library/user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png", "role": "front_kick_chamber_extension_recoil", "reason": "Exact reviewed front-thrust family with visible chamber and support-leg brace; coherent JJJ finisher." },
+  "secondary": [
+    { "id": "motionref.user-batch-007.action-sheets-preview-026-schoolgirl-kick-action-sheet", "role": "recoil_order_only" }
+  ],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": "primary", "recovery": "secondary-and-storyboard", "propOrFx": null },
+  "learn": ["knee chamber before extension", "heel-first horizontal thrust", "return to chamber before landing"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "high-kick silhouette", "tail or skirt secondary motion"],
+  "rejectedCandidates": [],
+  "approvedBy": "user-data-priority-direction",
+  "approvedAt": "2026-08-10"
+}

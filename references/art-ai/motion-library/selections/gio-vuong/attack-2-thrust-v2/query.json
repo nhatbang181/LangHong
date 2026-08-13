@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.attack-2-thrust-v2",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["polearm_thrust"],
+    "props": ["spear"],
+    "mechanics": ["grounded", "linear_thrust", "rear_foot_drive", "recoil"]
+  },
+  "softPreferences": [
+    { "field": "usefulFor", "values": ["thrust_startup", "thrust_contact", "thrust_recovery"], "weight": 3 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

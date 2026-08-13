@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "vua-gio.walk-v1.reference-selection",
+  "queryId": "vua-gio.walk-v1",
+  "decision": "REVIEW_REQUIRED",
+  "primary": {
+    "id": "external-pack:auto-sprite-user-trial-004.walk-selected-reference",
+    "path": "references/art-ai/combat-motion-packs/auto-sprite-user-trial-004/walk-selected-reference.png",
+    "role": "walk_pose_dictionary_and_leg_phase",
+    "reason": "User explicitly retained this walk as the useful AutoSprite result."
+  },
+  "secondary": [
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-012-fox-kicker-locomotion",
+      "role": "contact_passing_and_arm_leg_opposition"
+    },
+    {
+      "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet",
+      "role": "humanoid_side_walk_weight_transfer"
+    }
+  ],
+  "learn": ["alternating support foot", "contact-down-passing-up order", "opposing arm swing"],
+  "doNotCopy": ["character identity", "costume", "tail motion", "source proportions", "row-major timing without review"],
+  "approvedBy": null,
+  "approvedAt": null
+}

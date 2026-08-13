@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "queryId": "vua-gio.front-thrust-kick-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["front_thrust_kick"],
+    "mechanics": ["grounded"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["support_leg_braced"], "weight": 3 },
+    { "field": "mechanics", "values": ["recoil"], "weight": 3 },
+    { "field": "usefulFor", "values": ["kick_pose_order"], "weight": 2 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

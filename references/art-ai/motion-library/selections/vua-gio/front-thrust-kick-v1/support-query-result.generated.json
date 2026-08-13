@@ -1,0 +1,104 @@
+﻿{
+    "schemaVersion":  1,
+    "queryId":  "vua-gio.front-thrust-kick-v1.support-mechanics",
+    "decision":  "REVIEW_REQUIRED",
+    "autoSelected":  false,
+    "fallbackStage":  "exact",
+    "fallbackReason":  "All hard constraints are required.",
+    "requiredFields":  [
+                           "reviewStatus",
+                           "subjectTypes",
+                           "views",
+                           "actions",
+                           "mechanics"
+                       ],
+    "candidates":  [
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-026-schoolgirl-kick-action-sheet",
+                           "relativePath":  "user-batch-007/action-sheets-preview/026-schoolgirl-kick-action-sheet.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  8,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "kick_height_and_torso_angle_differ",
+                                               "multi_action_preview_not_timing_source",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-011-fox-kicker-attacks-hurt-dead",
+                           "relativePath":  "user-batch-007/action-sheets-preview/011-fox-kicker-attacks-hurt-dead.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  6,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "high_kick_not_front_thrust",
+                                               "nonhuman_tail_changes_balance_read",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-014-orange-haired-martial-artist-part-2",
+                           "relativePath":  "user-batch-007/action-sheets-preview/014-orange-haired-martial-artist-part-2.png",
+                           "eligibleForSelection":  true,
+                           "matchedCriteria":  [
+                                                   "reviewStatus",
+                                                   "subjectTypes",
+                                                   "views",
+                                                   "actions",
+                                                   "mechanics"
+                                               ],
+                           "missingCriteria":  [
+
+                                               ],
+                           "matchedHardCount":  5,
+                           "requiredHardCount":  5,
+                           "softScore":  0,
+                           "allowedRoles":  [
+                                                "analysis_only"
+                                            ],
+                           "reviewStatus":  "reviewed",
+                           "limitations":  [
+                                               "kick_is_high_roundhouse_family",
+                                               "recovery_is_incomplete",
+                                               "different_character_proportions",
+                                               "motion_only_not_style"
+                                           ]
+                       }
+                   ],
+    "discoveryCandidates":  [
+
+                            ]
+}

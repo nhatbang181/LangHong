@@ -1,0 +1,579 @@
+﻿{
+    "schemaVersion":  1,
+    "batchId":  "user-batch-006",
+    "generatedAt":  "2026-08-12T15:28:06.8604980Z",
+    "entries":  [
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-001-dark-haired-warrior-jump-attacks-hurt-dead",
+                        "relativePath":  "user-batch-006/action-sheets-preview/001-dark-haired-warrior-jump-attacks-hurt-dead.png",
+                        "sha256":  "8db7ea9efca38c6b3bf8d84bc38b08c1427aeb25624bbc1687b9b492a74b60fb",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-002-purple-demon-action-sheet",
+                        "relativePath":  "user-batch-006/action-sheets-preview/002-purple-demon-action-sheet.png",
+                        "sha256":  "dbfdb4902131fc74c85ef7ad509cb86ccc1646a15ac6ad9bd9e601d516bc82bb",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-003-winged-demon-action-sheet",
+                        "relativePath":  "user-batch-006/action-sheets-preview/003-winged-demon-action-sheet.png",
+                        "sha256":  "a7d2e30ca8ff9f147108a6e1bb3c968690e82df8dad3ec3e9a625858dba8bd57",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-004-eyeball-orb-action-sheet",
+                        "relativePath":  "user-batch-006/action-sheets-preview/004-eyeball-orb-action-sheet.png",
+                        "sha256":  "dde142a58361272bd998ce7569e57107d0cd5a2faea214bd7365fd80eef437ca",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-005-vampire-man-action-sheet-part-1",
+                        "relativePath":  "user-batch-006/action-sheets-preview/005-vampire-man-action-sheet-part-1.png",
+                        "sha256":  "4d954d13305d752a469ab4d0f34494ac0440eb42b22b4862a579772dffe770d5",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-006-vampire-man-action-sheet-part-2",
+                        "relativePath":  "user-batch-006/action-sheets-preview/006-vampire-man-action-sheet-part-2.png",
+                        "sha256":  "1dc34bef7d066d2631bced5db0113cf324188d94329236b39480eeed85382117",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-007-duelist-action-sheet-part-1",
+                        "relativePath":  "user-batch-006/action-sheets-preview/007-duelist-action-sheet-part-1.png",
+                        "sha256":  "2ac0d52e95ee05f39ca038faefe9577afc79a863c61b8fc22a43d0e409bd2745",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-008-duelist-action-sheet-part-2",
+                        "relativePath":  "user-batch-006/action-sheets-preview/008-duelist-action-sheet-part-2.png",
+                        "sha256":  "68eba7522194d7d94bf71525d5e95f4b2c581106a342dbf639626c3c2f58c5dc",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-009-vampire-woman-action-sheet-part-1",
+                        "relativePath":  "user-batch-006/action-sheets-preview/009-vampire-woman-action-sheet-part-1.png",
+                        "sha256":  "a5d4bab139129baef4e16e1b971e92f7c8be9fcc19c15cbee0ffbcdee5af167d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-010-vampire-woman-action-sheet-part-2",
+                        "relativePath":  "user-batch-006/action-sheets-preview/010-vampire-woman-action-sheet-part-2.png",
+                        "sha256":  "88431943a55f0ff96994bab254f99964b89d02ec382d09c5263ad48eef999f7a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-011-youkai-man-action-sheet",
+                        "relativePath":  "user-batch-006/action-sheets-preview/011-youkai-man-action-sheet.png",
+                        "sha256":  "20cc185ffc544db2fe6070739bd4f747d3411c7e126940f97ae23371cfe3dc19",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-012-ghost-woman-white-action-sheet",
+                        "relativePath":  "user-batch-006/action-sheets-preview/012-ghost-woman-white-action-sheet.png",
+                        "sha256":  "ba0ff1b0371e64551e2a311cd627ca1690a696472f93a6786d04e480e9a218af",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-006.action-sheets-preview-013-floating-ghost-woman-action-sheet",
+                        "relativePath":  "user-batch-006/action-sheets-preview/013-floating-ghost-woman-action-sheet.png",
+                        "sha256":  "f9be12a6e0552256bd297ee090df1becb9deebd1c6362dd05e5f6a6c38125f66",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    }
+                ]
+}

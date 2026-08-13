@@ -1,0 +1,28 @@
+{
+  "name": "LangHong.Bootstrap.Server",
+  "rootNamespace": "LangHong.Bootstrap.Server",
+  "references": [
+    "LangHong.Foundation.ApplicationAbstractions",
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Combat.Application",
+    "LangHong.Combat.Contracts",
+    "LangHong.Combat.Domain",
+    "LangHong.World.Application",
+    "LangHong.World.Contracts",
+    "LangHong.World.Domain",
+    "LangHong.SocialPartyShard.Application",
+    "LangHong.SocialPartyShard.Contracts",
+    "LangHong.SocialPartyShard.Domain"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_SERVER"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

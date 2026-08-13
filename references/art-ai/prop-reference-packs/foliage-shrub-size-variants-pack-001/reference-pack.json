@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.foliage-shrub-size-variants-pack-001",
+  "title": "Foliage shrub size variants reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "foliage_shrub",
+  "purpose": "Internal analysis reference for foliage silhouette families, material variants and large-medium-small size progression.",
+  "source": {
+    "classification": "user_supplied_reference",
+    "title": "unknown",
+    "author": "unknown",
+    "tool": "unknown",
+    "sourceUrl": null,
+    "licenseStatus": "unverified"
+  },
+  "rights": {
+    "classification": "user_supplied_reference_unverified",
+    "allowedRoles": ["analysis_only"],
+    "visualConditioningAllowed": false,
+    "trainingAllowed": false,
+    "runtimeEligible": false,
+    "marketingEligible": false,
+    "identityAuthority": false,
+    "styleAuthority": false
+  },
+  "entries": [
+    {
+      "id": "propref.pack001.foliage-shrub-size-variants",
+      "path": "images/01-foliage-shrub-size-variants-sheet.png",
+      "sha256": "0439E2939FF74459DD3977CED0635C1A80912802A5BF489C802DD9C9791F53AA",
+      "dimensions": [720, 480],
+      "semanticTags": ["environment_prop", "foliage", "shrub", "bush", "flowering", "fruiting", "fern", "succulent", "snow", "autumn", "roots", "stump", "size_variants"],
+      "usefulFor": ["silhouette_family", "large_medium_small_progression", "material_variation", "prop_pack_grouping", "seasonal_variant_contrast"],
+      "limitations": ["mixed_foliage_families_per_sheet", "baked_rgb_background", "spacing_is_not_runtime_footprint_authority", "source_license_unverified"]
+    }
+  ]
+}

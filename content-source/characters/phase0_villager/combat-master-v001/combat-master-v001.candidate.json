@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "combat_master.phase0_villager.v001",
+  "status": "generated_action_frames_v005_prepared_unity_pending",
+  "canonStatus": "benchmark_candidate_only",
+  "owner": "art-character",
+  "recordedAtUtc": "2026-08-09T06:02:57.6876584Z",
+  "lastValidatedAtUtc": "2026-08-09T07:22:05.0106928Z",
+  "lastPreparedAtUtc": "2026-08-09T09:00:00Z",
+  "representation": "combat_master",
+  "identityDependency": {
+    "candidateId": "identity_master.phase0_villager.v001",
+    "recordPath": "../identity-master-v001/identity-master-v001.candidate.json",
+    "use": "identity_clothing_side_profile_and_compact_adult_proportion",
+    "rightsStatus": "user_confirmed_for_character_design"
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "attempts": [
+      {
+        "attemptId": "combat_master.raw.v001",
+        "status": "rejected",
+        "reason": "body stretched toward 4-5-head anatomy and the near arm remained fused against the torso",
+        "rawPath": "generations/combat-master-raw-v001-rejected.png",
+        "rawSha256": "sha256:0638d9fa0d8213df2704176b14930bd581b6cb8ee3749efbca988e78b6fdf96c"
+      },
+      {
+        "attemptId": "combat_master.raw.v002",
+        "status": "selected_candidate",
+        "rawPath": "generations/combat-master-raw-v002.png",
+        "rawSha256": "sha256:2bda365d10932bc91ee2a895552e581dbe69bb7e09429ae0fc38240f266610f6",
+        "promptPath": "generations/combat-master-v002.prompt.txt",
+        "promptSha256": "sha256:a7e1eb01ef9e78964af5b402f3528a8131b2c3e7cb869beca468b24eb3ea5295"
+      },
+      {
+        "attemptId": "combat_rig_parts.raw.v001",
+        "status": "superseded",
+        "reason": "assembled benchmark exposed long disconnected limbs and insufficient hidden-joint overlap",
+        "rawPath": "generations/rig-parts-raw-v001.png",
+        "rawSha256": "sha256:69cd02e7ed6e14e38cdd0dc2810801b5afb2c4209c9f7d9dbcbef2b88ca6aebb",
+        "promptPath": "generations/rig-parts-v001.prompt.txt",
+        "promptSha256": "sha256:ce94afc5db690e7143140d86ac9d7012478d074ed74d7725cf75759c4d34448a"
+      },
+      {
+        "attemptId": "combat_rig_parts.raw.v002",
+        "status": "rejected_by_strict_qc",
+        "reason": "far and near upper-leg subjects touched their source-cell edges",
+        "rawPath": "generations/rig-parts-raw-v002.png",
+        "rawSha256": "sha256:78fd3c40b8abb232794ecf6b31658d0f604e44e62e0c01a7418e5df7ff2d0a4e",
+        "promptPath": "generations/rig-parts-v002.prompt.txt",
+        "promptSha256": "sha256:7dd4085da6533c788430afbb338a96c17a9a0f90d43773c4fc2e34308ea3930d"
+      },
+      {
+        "attemptId": "combat_rig_parts.raw.v003",
+        "status": "superseded_by_user_art_review",
+        "reason": "user rejected the separated anatomical joints and stretched puppet-like result",
+        "rawPath": "generations/rig-parts-raw-v003.png",
+        "rawSha256": "sha256:befc802463527347417a284da53164a4980df3421df2fdba44808a346ff0c285",
+        "promptPath": "generations/rig-parts-v003.prompt.txt",
+        "promptSha256": "sha256:d5474b55dd73617a6779acb4d00ad04516982131207e0dff8271678ae327ea8d"
+      },
+      {
+        "attemptId": "combat_deform_master.source.v004",
+        "status": "selected_exact_original_candidate",
+        "reason": "explicit user direction: preserve the original side-view character exactly and remove visible anatomical cut seams",
+        "rawPath": "generations/combat-master-locked-original-v004.png",
+        "rawSha256": "sha256:912ae9334de1832d98cab8c8922add5cb558d9bd37c360222a238b0c6203b0c2",
+        "sourceLockPath": "deform-master-v004/source-lock.json",
+        "newGeneration": false
+      }
+    ]
+  },
+  "processing": {
+    "processor": "generate2dsprite",
+    "resampling": "nearest",
+    "paletteColors": 32,
+    "binaryAlpha": true,
+    "master": {
+      "cellSizePx": 512,
+      "outputSubjectHeightPx": 236,
+      "anchor": "feet",
+      "scaleStrategy": "preserve",
+        "technicalQc": {
+          "passed": true,
+        "frameCount": 1,
+        "edgeTouchCount": 0,
+        "pasteClampedCount": 0,
+        "bodyScaleCv": 0.0,
+        "anchorYStd": 0.0
+      }
+    },
+    "rigParts": {
+      "grid": "3x4",
+      "cellSizePx": 256,
+      "slotCount": 12,
+      "scaleStrategy": "preserve_shared_source_scale",
+      "technicalQc": {
+        "passed": true,
+        "validSlotCount": 12,
+        "emptySlotCount": 0,
+        "edgeTouchCount": 0,
+          "pasteClampedCount": 0,
+          "outputSubjectHeightMeanPx": 120.83333333333333,
+          "bodyScaleCv": 0.18407544938238937,
+        "heterogeneousPartScaleCvNotApplicable": true
+      }
+    },
+    "deformMaster": {
+      "sourcePolicy": "exact bottom-left screen-right side cell from the locked original turnaround; no creative redraw",
+      "cellSizePx": 256,
+      "spriteCountPerSkin": 1,
+      "deformationBoneCount": 0,
+      "meshVertexCount": 0,
+      "anatomicalCutSeams": 0,
+      "alphaSilhouetteSha256": "sha256:96513aa455be44e3c411176f7622634ff5d9613e93b1b17c3605cd769ad76c58",
+      "technicalQc": {
+        "processorPassed": true,
+        "edgeTouchCount": 0,
+        "pasteClampedCount": 0,
+        "skinAlphaMasksIdentical": true,
+        "schemaV3WeightedMesh": "rejected_by_user_visual_evidence_texture_triangles_tore_during_attack",
+        "unityImportCompileAndTests": "PENDING USER-RUN"
+      }
+    },
+    "actionSheetsV005": {
+      "tool": "builtin_imagegen_plus_generate2dsprite",
+      "representation": "combat_animation",
+      "sourceMaster": "deform-master-v004/processed-exact-side/combat_master-1.png",
+      "gridPolicy": "one coherent action per multi-row sheet with repeated character anchor",
+      "scaleProfile": "action-sheets-v005/run-v001/character-scale-profile-v002.json",
+      "actions": [
+        {
+          "id": "Idle",
+          "frames": 4,
+          "rawPath": "action-sheets-v005/idle-v001/raw/idle-raw-v001.png",
+          "rawSha256": "sha256:6b51ff1c90caeb0aee81b8162ef73307aaa3cd83ca55e2418304f70d52dabdb4",
+          "processedSheetPath": "action-sheets-v005/idle-v001/processed-scale-v002/sheet-transparent.png",
+          "processedSheetSha256": "sha256:6cf686b6e30b3432faa0eb99f7958bcb075f280e35a88eaeba4aa7284cd17edf",
+          "processorQc": {"validFrames":4,"edgeTouch":0,"pasteClamped":0,"bodyScaleCv":0.0007,"profileBodyScaleDrift":0.0668}
+        },
+        {
+          "id": "Run",
+          "frames": 6,
+          "rawPath": "action-sheets-v005/run-v001/raw/run-raw-v001.png",
+          "rawSha256": "sha256:61531219cb48beb7d5a665c5c6d15a3bf5da40c44d3aeefcd754d6f995ee1378",
+          "processedSheetPath": "action-sheets-v005/run-v001/processed-scale-v002/sheet-transparent.png",
+          "processedSheetSha256": "sha256:78b7f31ae47fd4d8a79b67de2e29dc1a7685d9e5ec3a3765133ea5b736cc6dad",
+          "processorQc": {"validFrames":6,"edgeTouch":0,"pasteClamped":0,"bodyScaleCv":0.0298,"profileBodyScaleDrift":0.0}
+        },
+        {
+          "id": "Attack",
+          "frames": 6,
+          "rawPath": "action-sheets-v005/attack-v001/raw/attack-raw-v003.png",
+          "rawSha256": "sha256:10787fdbc1b50c1d6a0cddc86b0e593811a5a485d1423f5bc9fa49848ce87a8d",
+          "processedSheetPath": "action-sheets-v005/attack-v001/processed-scale-v004/sheet-transparent.png",
+          "processedSheetSha256": "sha256:7c4d462648225db02a1bb4fc7b40a4e07a79bfc762d9c9fd6856f91d864c1571",
+          "processorQc": {"validFrames":6,"edgeTouch":0,"pasteClamped":0,"bodyScaleCv":0.0436,"profileBodyScaleDrift":0.0574},
+          "rejectedAttempts": [
+            {"raw":"attack-raw-v001.png","reason":"profile body-scale drift 0.1595 exceeded 0.0800"},
+            {"raw":"attack-raw-v002.png","reason":"profile body-scale drift 0.1180 exceeded 0.0800"}
+          ]
+        }
+      ],
+      "skinVariant": "SkinB frames use deterministic reference palette transfer and preserve each SkinA frame alpha",
+      "technicalStatus": "all 16 SkinA frames pass processor QC; all 16 SkinB frames generated deterministically; Unity schema v5 import/build/tests PENDING USER-RUN",
+      "artStatus": "benchmark_candidate_pending_user_motion_and_identity_review"
+    }
+  },
+  "output": {
+    "masterSheetPath": "processed-master-v002/sheet-transparent.png",
+    "masterSheetSha256": "sha256:1fefc390cfcba44189a7c3eb195bfe41d7099ba9332c8e3d932edfdfdb61113c",
+    "rigPartsSheetPath": "rig-parts-v003/sheet-transparent.png",
+    "rigPartsSheetSha256": "sha256:078673f86e9b1da7a3d62bf6691b6eac651c11197ee36a0a350c0934295e5e37",
+    "semanticSlotsPath": "rig-parts-v003/semantic-slots.json",
+    "semanticSlotsSha256": "sha256:6c1bacb33eede3eccd05e4cec6ee4a7815d39d5e717d52b534e7391f77f6241d",
+    "layeredSource": false,
+    "runtimeEligible": false,
+    "deformMasterPath": "deform-master-v004/processed-exact-side/combat_master-1.png",
+    "deformMasterSha256": "sha256:626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9",
+    "deformVariantPath": "deform-master-v004/variants/skin-b/body-complete.png",
+    "deformVariantSha256": "sha256:ee9c3d1c34e84cc4b7e57853e3078861f73383939c842ab724931231c02073ba",
+    "staticPreviewPath": "../../../../artifacts/art-benchmark/phase0-villager-combat-deform-master-v004-preview.png",
+    "unityBenchmark": {
+      "projectPath": "game/LangHong",
+      "profilePath": "config/art/rig-profiles/phase0-villager-combat-rig.v0.1.json",
+      "prefabPath": "game/LangHong/Assets/_Project/Art/Characters/Phase0Villager/Combat/Rig/Phase0VillagerCombatRig.prefab",
+      "scenePath": "game/LangHong/Assets/_Project/Scenes/ArtBenchmarks/Phase0VillagerRigReuse.unity",
+      "neutralEvidenceScreenshotPath": "artifacts/art-benchmark/phase0-villager-combat-intact-neutral.png",
+      "evidenceScreenshotPath": "artifacts/art-benchmark/phase0-villager-combat-intact-motion.png",
+      "evidenceJsonPath": "artifacts/art-benchmark/phase0-villager-combat-intact-frame-swap.json",
+      "editModeResultsPath": "artifacts/unity-validation/editmode-results.xml",
+      "previousEditModeEvidence": {"total": 6, "passed": 6, "failed": 0},
+      "previousPresentationEditModeEvidence": {"total": 4, "passed": 4, "failed": 0, "runner": "MCPForUnity 10.0.0", "appliesTo": "superseded rigid-cutout v003 only"},
+      "presentationContract": "schema v5 one SpriteRenderer plus complete-frame presenter; no SpriteSkin, bones or weighted mesh; 4 Idle + 6 Run + 6 Attack frames share typed timing across palette skins",
+      "technicalStatus": "schema v5 generated action frames/config/builder/tests prepared; Unity import, compile, rebuild, screenshots and EditMode are PENDING USER-RUN"
+    }
+  },
+  "reusePlan": {
+    "skeletonProfileId": "none.flattened_source_uses_complete_frame_swap",
+    "animationAuthoring": "shared Animator clips drive typed action/frame indices on a complete-frame presenter; Idle/Run/Attack are authored as separate coherent sheets and never deform internal pixels",
+    "skinSwap": "Sprite Library and Sprite Resolver replace one complete silhouette-compatible skin without duplicating shared clips; hair/accessory overlays may be added as non-anatomical slots later",
+    "sharedClipCandidates": ["idle", "walk", "run", "basic_attack", "jump", "guard", "hurt", "getup"],
+    "uniqueFrameOrPoseCandidates": ["skill", "ultimate", "signature_reaction"],
+    "drawOrderBackToFront": ["body/complete", "hair/front", "accessory/front", "weapon/front"],
+    "pivotPolicy": "schema v5 common feet pivot across complete frames; shared clips drive action/frame indices only; gameplay hit timing never comes from sprites or Animator events"
+  },
+  "artReview": {
+    "passed": false,
+    "status": "pending_user_review",
+    "observations": [
+      "Selected master preserves the bald identity, patterned light shirt, black trousers, dark shoes, and true screen-right side profile.",
+      "The compact body direction is substantially closer to the identity reference than rejected raw v001.",
+      "User rejected rig-parts v003 because separated joints and stretched limb rotations changed the original character into a puppet-like result.",
+      "Deform master v004 is pixel-derived directly from the requested original side view; neutral anatomy, silhouette, face and costume are not regenerated.",
+      "SkinB is a deterministic palette-only variant with the same alpha silhouette hash as SkinA.",
+      "The schema v3 weighted whole-sprite mesh tore the flattened bitmap into long triangles during Attack and was rejected from user visual evidence.",
+      "The schema v4 repair preserves the same exact source as one intact SpriteRenderer and removes SpriteSkin, bones and weighted mesh completely.",
+      "Action v005 adds coherent 4-frame Idle, 6-frame Run and 6-frame unarmed Attack generated from the exact master plus repeated anchors; processor QC passes but identity/motion still need user art review."
+    ],
+    "requiredBeforeRuntimeApproval": [
+      "human paint-over of anatomy and pixel clusters",
+      "user-run Unity import/compile and rebuild of the schema v5 benchmark",
+      "verify generated Idle/Run/Attack frame changes, skin parity and identity/motion at gameplay size",
+      "user review coherent complete-frame Idle/Run/Attack action families for identity drift, side profile, loop and combat read",
+      "create editable layered PSB/PSD only for non-anatomical hair/accessory/weapon overlays after motion direction is accepted"
+    ]
+  },
+  "approval": {
+    "identityRights": "confirmed_by_user",
+    "art": "pending",
+    "technical": "processor_qc_and_static_schema_v5_complete_frame_contract_prepared; unity_pending_user_run",
+    "humanPaintOver": "not_required_for_neutral_source_lock; generated action frames require motion/identity review and corrective cleanup before release",
+    "layeredSource": "pending",
+    "unityRig": "schema v5 complete-frame Idle/Run/Attack rebuild PENDING USER-RUN; schema v3 weighted mesh and prior rigid-cutout evidence are rejected/stale",
+    "ship": "blocked"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "vua-gio.fan-deploy-v1.reference-selection",
+  "queryId": "vua-gio.fan-deploy-v1",
+  "decision": "NO_MATCH",
+  "primary": null,
+  "secondary": [],
+  "learn": [],
+  "doNotCopy": ["staff swing", "mace swing", "generic spell cast", "fan-as-melee choreography"],
+  "gap": "No reviewed side-view humanoid reference shows taking out, placing and switching on a separate electronic fan.",
+  "requiredNextEvidence": "Record or provide a short side-view live-action/reference clip of reach, squat, place, press switch and withdraw; the prop may be a simple box during motion study.",
+  "approvedBy": null,
+  "approvedAt": null
+}

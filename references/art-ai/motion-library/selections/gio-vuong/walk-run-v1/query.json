@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.walk-run-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["walk", "run"],
+    "mechanics": ["grounded", "alternating_support"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["arm_leg_opposition"], "weight": 3 },
+    { "field": "usefulFor", "values": ["locomotion_phase"], "weight": 3 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

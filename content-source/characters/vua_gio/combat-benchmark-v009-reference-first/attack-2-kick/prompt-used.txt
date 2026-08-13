@@ -1,0 +1,5 @@
+Action: short side kick, six complete drawings in a 2x3 grid.
+Identity authority: exact master combat_master-1.png.
+Primary choreography reference: references/art-ai/motion-library/selections/vua-gio/review-pack-v1/kick/kick-schoolgirl-support/source-row-exact.png.
+Sequence: guard -> compression -> knee chamber -> fast extension -> contact/brief hold -> grounded replant and guard. The first generation was rejected because its final drawing held the knee in the air; raw-v002-selected corrects that endpoint. No prop, target, FX or extra limbs. Solid #FF00FF background.
+

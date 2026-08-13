@@ -1,0 +1,19 @@
+{
+  "name": "LangHong.World.Application",
+  "rootNamespace": "LangHong.World.Application",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Foundation.ApplicationAbstractions",
+    "LangHong.World.Domain",
+    "LangHong.World.Contracts"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

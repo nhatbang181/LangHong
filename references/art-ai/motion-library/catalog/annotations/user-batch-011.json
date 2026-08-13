@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "annotationSetId": "user-batch-011.intake-review.v1",
+  "entries": [
+    {
+      "id": "motionref.user-batch-011.action-sheets-preview-001-red-robed-swordswoman-combat-rest",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["area_attack", "sword_attack", "rest"],
+      "props": ["sword"],
+      "mechanics": ["grounded", "weapon_arc", "anticipation", "release", "follow_through", "recovery", "rest_transition"],
+      "usefulFor": ["sword_combo_pose_family", "area_attack_body_sequence", "attack_recovery", "rest_pose_sequence"],
+      "limitations": ["mixed_actions_per_sheet", "fx_baked_in_preview", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Side-view red-robed swordswoman combat and rest sheet; crop one row before focused analysis."
+    },
+    {
+      "id": "motionref.user-batch-011.action-sheets-preview-002-red-robed-swordswoman-traversal-utility",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["hang", "pull_up", "climb", "roll", "use_elixir"],
+      "props": ["sword", "elixir"],
+      "mechanics": ["suspended", "ledge_transition", "upper_body_pull", "climb_cycle", "forward_roll", "ground_recovery", "item_use"],
+      "usefulFor": ["hang_loop", "pull_up_sequence", "climb_pose_order", "roll_pose_order", "consumable_use"],
+      "limitations": ["mixed_actions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Traversal and utility companion sheet for the red-robed swordswoman."
+    },
+    {
+      "id": "motionref.user-batch-011.action-sheets-preview-003-blonde-red-robed-lightning-combat-rest",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["lightning_area_attack", "sword_attack", "rest"],
+      "props": ["sword"],
+      "mechanics": ["grounded", "charge", "release", "weapon_arc", "follow_through", "recovery", "rest_transition"],
+      "usefulFor": ["lightning_cast_buildup", "body_fx_separation", "sword_combo_pose_family", "rest_pose_sequence"],
+      "limitations": ["mixed_actions_per_sheet", "fx_baked_in_preview", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Lightning/caster variant; effect silhouette is analysis-only and must be separated from production body art."
+    },
+    {
+      "id": "motionref.user-batch-011.action-sheets-preview-004-blonde-red-robed-traversal-utility",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["hang", "pull_up", "climb", "roll", "use_elixir"],
+      "props": ["sword", "elixir"],
+      "mechanics": ["suspended", "ledge_transition", "upper_body_pull", "climb_cycle", "forward_roll", "ground_recovery", "item_use", "cloth_secondary_motion"],
+      "usefulFor": ["hang_loop", "pull_up_sequence", "climb_pose_order", "roll_pose_order", "consumable_use"],
+      "limitations": ["mixed_actions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Traversal and utility companion sheet for the blonde red-robed character."
+    },
+    {
+      "id": "motionref.user-batch-011.action-sheets-preview-005-hooded-dark-caster-combat-rest",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["ice_area_attack", "staff_attack", "cast_attack", "rest"],
+      "props": ["staff"],
+      "mechanics": ["grounded", "staff_grip", "charge", "release", "ground_contact", "follow_through", "recovery", "rest_transition"],
+      "usefulFor": ["caster_force_line", "ground_effect_origin", "body_fx_separation", "staff_attack_pose_family", "rest_pose_sequence"],
+      "limitations": ["mixed_actions_per_sheet", "fx_baked_in_preview", "robe_changes_silhouette", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Hooded staff/caster combat sheet; ice/ground effect is not a production FX source."
+    },
+    {
+      "id": "motionref.user-batch-011.action-sheets-preview-006-hooded-dark-caster-traversal-utility",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid"],
+      "views": ["side"],
+      "actions": ["hang", "pull_up", "climb", "roll", "use_elixir"],
+      "props": ["staff", "elixir"],
+      "mechanics": ["suspended", "ledge_transition", "upper_body_pull", "climb_cycle", "forward_roll", "ground_recovery", "item_use", "cloth_secondary_motion"],
+      "usefulFor": ["hang_loop", "pull_up_sequence", "climb_pose_order", "roll_pose_order", "consumable_use_with_staff"],
+      "limitations": ["mixed_actions_per_sheet", "robe_and_staff_change_silhouette", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Traversal and utility companion sheet for the hooded dark caster."
+    },
+    {
+      "id": "motionref.user-batch-011.animal-directional-sheets-preview-007-horse-foal-rabbit-rabbit-cub-directional-sheet-a",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "animal_adult", "animal_young"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "sit"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "alternating_support", "quadruped_gait", "age_variant", "grounded"],
+      "usefulFor": ["horse_direction_family", "foal_direction_family", "rabbit_direction_family", "young_animal_scale_contrast", "quadruped_gait_contrast"],
+      "limitations": ["multiple_species_per_sheet", "small_preview_scale", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Canonical retained copy for the horse/foal/rabbit/rabbit-cub intake pair."
+    },
+    {
+      "id": "motionref.user-batch-011.animal-directional-sheets-preview-008-horse-foal-rabbit-rabbit-cub-directional-sheet-b-duplicate",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "animal_adult", "animal_young"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "sit"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "alternating_support", "quadruped_gait", "age_variant", "grounded"],
+      "usefulFor": ["duplicate_intake_evidence"],
+      "limitations": ["exact_duplicate", "multiple_species_per_sheet", "small_preview_scale", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Exact duplicate retained because the user requested that every supplied file be saved."
+    },
+    {
+      "id": "motionref.user-batch-011.animal-directional-sheets-preview-009-goat-goatling-goose-gosling-directional-sheet-a",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "bird", "animal_adult", "animal_young"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "sit"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "alternating_support", "quadruped_gait", "bird_walk", "age_variant", "grounded"],
+      "usefulFor": ["goat_direction_family", "goatling_direction_family", "goose_direction_family", "gosling_direction_family", "quadruped_bird_gait_contrast"],
+      "limitations": ["multiple_species_per_sheet", "small_preview_scale", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Canonical retained copy for the goat/goatling/goose/gosling intake pair."
+    },
+    {
+      "id": "motionref.user-batch-011.animal-directional-sheets-preview-010-goat-goatling-goose-gosling-directional-sheet-b-duplicate",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "bird", "animal_adult", "animal_young"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "sit"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "alternating_support", "quadruped_gait", "bird_walk", "age_variant", "grounded"],
+      "usefulFor": ["duplicate_intake_evidence"],
+      "limitations": ["exact_duplicate", "multiple_species_per_sheet", "small_preview_scale", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Exact duplicate retained because the user requested that every supplied file be saved."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Tool: built-in ImageGen / openai.gpt-image-2
+Purpose: one motion-block bridge frame replacing a missing-prop frame; candidate only, not shippable independent-frame production art
+
+Create one standalone square frame between accepted motion endpoints 7 and 9. White-shirt attacker on the left retracts his completed low kick; remote remains secured at hip. Physical industrial fan is fully visible between fighters with cage, rotor, hub, telescopic base locked to ground and a short cable to attacker hip. Cyan-shirt target on the right stays low-buckled with knee bent and pelvis dropped. No new contact, gust or impact. Preserve exact side camera, adult anatomy, identities and scale. Solid `#FF00FF`, central safe area, no text/UI/grid/mannequin/jointed or separated parts.

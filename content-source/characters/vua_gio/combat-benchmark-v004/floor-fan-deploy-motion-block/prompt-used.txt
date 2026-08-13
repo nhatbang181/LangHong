@@ -1,0 +1,16 @@
+tool=builtin_imagegen
+model=openai.gpt-image-2
+skill=generate2dsprite
+style_profile=style.lang_hong.combat_pixel_inspired.v0_3_candidate
+representation=combat_animation_motion_block_composite
+action=vua_gio.floor_fan
+grid=2x4
+selected_attempt=raw-v001
+
+Create one project-native 2D combat animation MOTION-BLOCK REVIEW COMPOSITE for FLOOR FAN DEPLOY, not final runtime art, as an exact 2-row by 4-column grid with exactly 8 equal invisible cells. Use exact combat master v004 for identity/anatomy, the repeated 2x4 anchor for camera/root/scale, and the project-owned industrial fan reference for cage/rotor/hub/base.
+
+The fan must never appear from nowhere. At the start it exists as a compact folded portable industrial fan clipped behind the character's rear hip/lower back. It remains visibly the same prop while unfolding into the final floor fan. No portal, teleport or attack impact.
+
+Frames: (1) mark placement with folded prop visible, (2) crouch/reach, (3) retrieve connected compact prop, (4) place base on fixed ground baseline, (5) unfold support, (6) open cage/rotor and retrieve remote, (7) remote click/spin-up with small shirt backwash, (8) recover to guard while fan runs independently.
+
+Keep true side anatomy, standing-equivalent scale, believable hand-to-prop contact and mechanical continuity. No target, giant gust, tornado, floor tile, shadow, text, UI, border, separator or guide. Every subject fits with magenta margin on a perfectly flat #FF00FF background.

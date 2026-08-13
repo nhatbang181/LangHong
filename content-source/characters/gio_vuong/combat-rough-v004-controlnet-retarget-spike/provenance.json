@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "gio-vuong-walk-v004-reference-retarget",
+  "status": "pending_human_motion_art_review",
+  "runtimeEligible": false,
+  "createdAt": "2026-08-11",
+  "humanOwner": "pending_assignment",
+  "inputs": [
+    {
+      "role": "identity_authority",
+      "path": "../combat-master-v001/processed-exact-side/combat_master-1.png",
+      "sha256": "45fcd7fe736603b59ff98e2d5e4801c91952c60bb88370bdb53e143aafd8cda1",
+      "rightsBasis": "project_owned_user_confirmed"
+    },
+    {
+      "role": "motion_authority",
+      "path": "walk/guides and V003 walk/references/walk-motion-row.png",
+      "sha256": "a4f579ba8003ea2dd8c0ed677e826248637eee04eabce551edb52ed1df62c185",
+      "rightsBasis": "licensed_user_provided_reference"
+    }
+  ],
+  "selectedGeneration": {
+    "toolId": "openai.gpt-image-2",
+    "mode": "two_reference_conditioned_edit",
+    "rawPath": "walk/raw/walk-reference-conditioned-v001.png",
+    "rawSha256": "c1ef0280b07961e1fc89ebcf86fb389991842f2514aaf8aa3d610c08a45cf6fb",
+    "promptPath": "walk/processed/candidate-v001/prompt-used.txt"
+  },
+  "rejectedSpike": {
+    "framework": "comfyui.workflow-framework",
+    "checkpoint": "stability.sd-1-5-emaonly",
+    "controlModel": "lllyasviel.controlnet-v1-1-canny",
+    "reason": "Canny-only failed to preserve both exact identity and verified walking pose",
+    "evidence": [
+      "walk/raw/walk-06-a-identity-biased.png",
+      "walk/raw/walk-06-raw.png"
+    ]
+  },
+  "postprocess": {
+    "toolId": "agent-sprite-forge.generate2dsprite",
+    "sheetPath": "walk/processed/candidate-v001/sheet-transparent.png",
+    "sheetSha256": "8858b5741e6b1d9c7616e6c7317f8b96ee976a9e4507920d56ee898416b49a4a",
+    "gifPath": "walk/processed/candidate-v001/animation.gif",
+    "gifSha256": "dd154dd72fc3ea5e841f34c493260f86e4bc661ff29a2b3bd86b9eda7dfed346"
+  },
+  "approvals": {
+    "art": "pending",
+    "technical": "pending",
+    "rights": "pending",
+    "userMotion": "pending"
+  }
+}

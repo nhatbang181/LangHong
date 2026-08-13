@@ -1,0 +1,1819 @@
+﻿{
+    "schemaVersion":  1,
+    "batchId":  "user-batch-010",
+    "generatedAt":  "2026-08-12T15:28:08.2828273Z",
+    "entries":  [
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-001-skeleton-swordsman-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/001-skeleton-swordsman-action-sheet.png",
+                        "sha256":  "93664efec4e1310962166b31543dbbf60bae616f9131f6141d0c81498021dde0",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-002-skeleton-swordsman-death",
+                        "relativePath":  "user-batch-010/action-sheets-preview/002-skeleton-swordsman-death.png",
+                        "sha256":  "e3a5d7ee64d4d79fc762443cc6ef8e5b27fec5a18aadc0b331e1defc6fbbf0a6",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-003-burrowing-worm-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/003-burrowing-worm-action-sheet.png",
+                        "sha256":  "e6bdc700a3fc9396ab33d83a51a34ec8e27aadc4e25a5c9fe9ae1828b8604859",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-004-burrowing-worm-death",
+                        "relativePath":  "user-batch-010/action-sheets-preview/004-burrowing-worm-death.png",
+                        "sha256":  "82af537d0dde3eb0100429dc30b8313a3f406afe0973748766eebde60ce2cf37",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-005-fire-imp-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/005-fire-imp-action-sheet.png",
+                        "sha256":  "64f08c9624cc5bc2f26064f31687d8f7dd467f183166d294016c0eba106f38a7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-006-fire-imp-hurt-death",
+                        "relativePath":  "user-batch-010/action-sheets-preview/006-fire-imp-hurt-death.png",
+                        "sha256":  "f4186f6953e2ff095ba7e34faec6cde6cd702b66861d2f4ae120436705605206",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-007-small-fox-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/007-small-fox-action-sheet.png",
+                        "sha256":  "457020716c9b39560882bfe0ce3e8abbdd54951c765a002168f2bad876b355f8",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-008-small-fox-hurt-death",
+                        "relativePath":  "user-batch-010/action-sheets-preview/008-small-fox-hurt-death.png",
+                        "sha256":  "ed848c2e047331f4e2f3656c5e100877e19066b7645bfa14e9b94032e0969961",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-009-water-lizard-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/009-water-lizard-action-sheet.png",
+                        "sha256":  "052fd38d21ab7b5e38877dd48cb7d374edbba6fa65514c376531c5a65d0de9fd",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-010-water-lizard-hurt-death",
+                        "relativePath":  "user-batch-010/action-sheets-preview/010-water-lizard-hurt-death.png",
+                        "sha256":  "dbb01f2da7a41ceab292396e9dd7622f66471c971bc8c3b0326e3bde39178bb4",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-011-cat-musketeer-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/011-cat-musketeer-action-sheet.png",
+                        "sha256":  "b16e91c400e809e40cfb9dc25e40bf5d0da4d5fb9c250bc336c348b4ec8e610c",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-012-cat-musketeer-protect",
+                        "relativePath":  "user-batch-010/action-sheets-preview/012-cat-musketeer-protect.png",
+                        "sha256":  "30e0714d5d1cd5b618290a80eb85c463abb9d554e9971e96000ea832cac24fd6",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-013-elf-king-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/013-elf-king-action-sheet.png",
+                        "sha256":  "67e011287ab19816aa44f69d99b3cfba733ac0297a9c091ec3d97d5371fd0e56",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-014-elf-king-protect",
+                        "relativePath":  "user-batch-010/action-sheets-preview/014-elf-king-protect.png",
+                        "sha256":  "783eb02585cd8da2731eef67b282878c65094204d8a11ee09605ee2f0a429c44",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-015-robed-healer-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/015-robed-healer-action-sheet.png",
+                        "sha256":  "ce043417db6b8ddbc491422b1b6210ba54d1c4de796e8a29a990863f1af5fb6f",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-016-cleric-mace-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/016-cleric-mace-action-sheet.png",
+                        "sha256":  "0801850dd8c0d7bd4b5037651f8998c569afd6960741961635671baf3e157bd8",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-017-dark-robed-caster-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/017-dark-robed-caster-action-sheet.png",
+                        "sha256":  "0d971321b7ec3d97bb9a36ae4b119de853ec23f7dfe644f8cf3bf8ef9551f532",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-018-red-dragon-flight-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/018-red-dragon-flight-sheet.png",
+                        "sha256":  "c37f15ac6d536b86f84a0f85cfcc0659824dbb3a1224dcd247860e4a1640a1ca",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-019-red-dragon-combat-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/019-red-dragon-combat-sheet.png",
+                        "sha256":  "c6f8e51b70c62bb630eb24570480ed2a3679b1befd2788d32254d45839c78da7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-020-demon-archer-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/020-demon-archer-action-sheet.png",
+                        "sha256":  "b5bce0510b7889734107d5eb78929ab342658f031f3362bb3afe19a89d307ea2",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-021-female-magic-projectile-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/021-female-magic-projectile-sheet.png",
+                        "sha256":  "2d7e204ce9214d30092d75100ede86e6a79ddebd588eb618b7cd8ba02e81e9b8",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-022-female-wind-projectile-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/022-female-wind-projectile-sheet.png",
+                        "sha256":  "d538155395a8352c9c0cba5773c28eb0b171a1e5f48e04ec7c1ff8c95eaab697",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "walk",
+                                        "wind_projectile_cast"
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "hand_cast",
+                                          "release"
+                                      ],
+                        "usefulFor":  [
+                                          "wind_release_direction",
+                                          "body_fx_separation"
+                                      ],
+                        "limitations":  [
+                                            "weak_anticipation",
+                                            "weak_follow_through",
+                                            "fx_baked_in_preview",
+                                            "different_character_proportions",
+                                            "motion_only_not_style"
+                                        ],
+                        "notes":  "Vua Gió: wind direction/FX separation only.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-023-ogre-brawler-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/023-ogre-brawler-action-sheet.png",
+                        "sha256":  "a75107ebec49a7bf3696132d24aadee09a4a4943611d3756473db6ce7c58cbfc",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-024-beast-claw-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/024-beast-claw-action-sheet.png",
+                        "sha256":  "97dc0c123f7665410b458a30040f1773537e1de5d872803f64cfab1cfce509f0",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-025-minotaur-swordsman-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/025-minotaur-swordsman-action-sheet.png",
+                        "sha256":  "78b0d03544e7e0e9b2557192466facc71d4fdc89aa6059b9e8cae271fda27ece",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-026-anubis-staff-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/026-anubis-staff-action-sheet.png",
+                        "sha256":  "1b7dad50968eb60bf699d5b1ea90df7a05ec85aa5357037eb2819802371bdc6d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-027-minotaur-axe-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/027-minotaur-axe-action-sheet.png",
+                        "sha256":  "9acb34c2f7f71fbacbdc1b8f94e4b94ffb74ed05f95575951cf03898e659d3cb",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-028-dark-elf-caster-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/028-dark-elf-caster-action-sheet.png",
+                        "sha256":  "286826587a6d5514b9101279b75160af957d78d35f9fd36d323adf1e00d4c043",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-028-white-haired-mage-action-sheet",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-029-dark-elf-swordsman-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/029-dark-elf-swordsman-action-sheet.png",
+                        "sha256":  "071eedb56ce0ede99a5964906cd18eccf3e5dc135c9bd075db44dc2a1a0d38ad",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-029-elf-warrior-combat-action-sheet",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-030-dark-elf-rogue-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/030-dark-elf-rogue-action-sheet.png",
+                        "sha256":  "e7b5e5407b5106e00547b882a2472c687077620546deaa60af49804c368c19ea",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-030-dark-elf-warrior-combat-action-sheet",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-031-knight-blue-part-1",
+                        "relativePath":  "user-batch-010/action-sheets-preview/031-knight-blue-part-1.png",
+                        "sha256":  "cd89771c48a4e80a9e95ed0c788e4f7572a98aec51a3067c583f93a8c58c954d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-031-blue-knight-part-1",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-032-knight-blue-part-2",
+                        "relativePath":  "user-batch-010/action-sheets-preview/032-knight-blue-part-2.png",
+                        "sha256":  "b332cb5b32d047cc03c2f7faffc0c16a9ca7315966be1ecc0bc8639f149491f4",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-032-blue-knight-part-2",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-033-knight-red-part-1",
+                        "relativePath":  "user-batch-010/action-sheets-preview/033-knight-red-part-1.png",
+                        "sha256":  "d0baa3f80d51108786e475c15e5eea47b0fe0375efd7df266e7ea036eac14fa9",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-033-red-knight-part-1",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-034-knight-red-part-2",
+                        "relativePath":  "user-batch-010/action-sheets-preview/034-knight-red-part-2.png",
+                        "sha256":  "fd1a897861c4b90a8fd953a688ed03210078802c80b02bfabe63214e91e2dafa",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-034-red-knight-part-2",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-035-warrior-gray-part-1",
+                        "relativePath":  "user-batch-010/action-sheets-preview/035-warrior-gray-part-1.png",
+                        "sha256":  "614877e1dd76de17653de71c1994c748722dfee6e518f7f3ae12ddbeae3695c5",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-005.action-sheets-014-dark-haired-warrior-action-sheet",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-036-warrior-gray-part-2",
+                        "relativePath":  "user-batch-010/action-sheets-preview/036-warrior-gray-part-2.png",
+                        "sha256":  "8db7ea9efca38c6b3bf8d84bc38b08c1427aeb25624bbc1687b9b492a74b60fb",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-006.action-sheets-preview-001-dark-haired-warrior-jump-attacks-hurt-dead",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-037-rifle-ninja-part-1",
+                        "relativePath":  "user-batch-010/action-sheets-preview/037-rifle-ninja-part-1.png",
+                        "sha256":  "27e21021f1019caa090b98dd31cdba09b23dc9f2dd38603eea47d4db94e1e9bf",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-038-rifle-ninja-part-2",
+                        "relativePath":  "user-batch-010/action-sheets-preview/038-rifle-ninja-part-2.png",
+                        "sha256":  "c5b2c358b99d961b558c3462a65160a382f7e0a7c6f4e740737b3227070b409e",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-039-heavy-rifle-soldier-part-1",
+                        "relativePath":  "user-batch-010/action-sheets-preview/039-heavy-rifle-soldier-part-1.png",
+                        "sha256":  "63f05c54b072d143683c30a8b1eb5f3196a0d48a0c0e4a3d6d3394c85cdb93b7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-040-heavy-rifle-soldier-part-2",
+                        "relativePath":  "user-batch-010/action-sheets-preview/040-heavy-rifle-soldier-part-2.png",
+                        "sha256":  "ce378bdcbbbe65cdc7952cb0e56d4fe5762faf94278b35131f9101048aaa6892",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-005.action-sheets-001-shot-recharge-hurt-dead",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-010.action-sheets-preview-041-pistol-ninja-action-sheet",
+                        "relativePath":  "user-batch-010/action-sheets-preview/041-pistol-ninja-action-sheet.png",
+                        "sha256":  "90c56d966840e6ce9efbeb6a62ff34228c5196f333b4366eefc4b06238c6b859",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    }
+                ]
+}

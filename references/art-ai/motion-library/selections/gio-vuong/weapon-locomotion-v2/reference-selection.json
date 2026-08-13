@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.weapon-locomotion-v2.reference-selection",
+  "queryId": "gio-vuong.weapon-locomotion-v2",
+  "decision": "PENDING_HUMAN_REVIEW",
+  "primary": {
+    "id": "motionref.user-batch-005.action-sheets-012-spear-user-action-sheet",
+    "path": "references/art-ai/motion-library/user-batch-005/action-sheets/012-spear-user-action-sheet.png",
+    "role": "polearm_stance_walk_run",
+    "reason": "Exact side-view spear carrier with a coherent stance, walk and run family."
+  },
+  "secondary": [
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-045-spear-monk-part-1",
+      "role": "dynamic_run_and_counterbalance"
+    }
+  ],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": null, "recovery": "primary", "propOrFx": "project-owned weapon design" },
+  "learn": ["two-hand carry", "weapon counterbalance", "consistent weapon side across locomotion"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "source spear design"],
+  "rejectedCandidates": [],
+  "approvedBy": null,
+  "approvedAt": null
+}

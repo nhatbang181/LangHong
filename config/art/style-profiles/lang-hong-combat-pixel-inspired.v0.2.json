@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "profileId": "style.lang_hong.combat_pixel_inspired.v0_2_candidate",
+  "version": "0.2.0",
+  "status": "candidate",
+  "canonicalDocument": "docs/product/visual-style-bible.md",
+  "supersedes": "style.lang_hong.combat_pixel_inspired.v0_1_candidate",
+  "scope": ["combat_character_master", "combat_body_animation", "combat_prop", "combat_vfx"],
+  "projection": {
+    "family": "orthographic_side_view",
+    "actorFacing": "screen_right",
+    "bodyYawDegrees": 90,
+    "yawToleranceDegrees": 5,
+    "feetPivotAuthority": true
+  },
+  "skeleton": {
+    "profileId": "mannequin.lang_hong.overworld.standard_adult.v0_3",
+    "identityMasterId": "identity_master.phase0_villager.v001",
+    "sharedAcrossBodyActions": true,
+    "standingHeadUnits": {"min": 2.8, "target": 3.0, "max": 3.2},
+    "targetStandingHeightPx": 48,
+    "targetCellPx": 64,
+    "authoringCanvasMayScale": true,
+    "authoringCanvasMayChangeAnatomy": false,
+    "landmarksAtTargetHeightPx": {
+      "headTop": 0,
+      "chin": 15,
+      "shoulder": 17,
+      "elbow": 27,
+      "wrist": 33,
+      "hip": 29,
+      "knee": 40,
+      "ankle": 46,
+      "feetBaseline": 48
+    }
+  },
+  "pixelGrammar": {
+    "branch": "medium_resolution_pixel_inspired",
+    "outerContourPx": 1,
+    "paletteColors": 24,
+    "binaryAlpha": true,
+    "integerNearestNeighborOnly": true,
+    "uniformDitherAllowed": false,
+    "microNoiseAllowed": false
+  },
+  "character": {
+    "baldCraniumPolicy": "adult skeletal cranium; never enlarged into hair volume",
+    "sideEyePolicy": "exactly one near-eye cluster",
+    "outfit": "light sparse-pattern short-sleeve shirt, black trousers, dark shoes",
+    "signatureController": "small light fan remote"
+  },
+  "fanCombat": {
+    "visibleFanRequiredInAttackComposite": true,
+    "bodyFanGustImpactSeparateLayers": true,
+    "fanShape": "readable industrial cage, rotor blades, motor hub and grounded or handheld support",
+    "remoteAloneIsInsufficient": true
+  },
+  "lighting": {
+    "primaryDirection": "screen_upper_left",
+    "shadowDirection": "screen_lower_right"
+  },
+  "rejectIf": [
+    "combat body uses a taller or different skeleton than standard-adult v0.3",
+    "standing-equivalent head/body ratio leaves the 2.8 to 3.2 range",
+    "side pose rotates into a 45-degree or three-quarter body",
+    "body scale or feet/root drifts between grounded frames",
+    "attack composite shows only remote and generic wind with no readable fan or rotor silhouette",
+    "wide prop or VFX forces body scale to shrink",
+    "output contains text, UI, borders or non-magenta background"
+  ],
+  "approval": {
+    "art": "pending_benchmark_v003_motion_review",
+    "technical": "v003_composite_containment_passed_only",
+    "rights": "identity_reference_confirmed",
+    "ship": "blocked_until_human_cleanup_layered_source_and_target_size_qa"
+  }
+}

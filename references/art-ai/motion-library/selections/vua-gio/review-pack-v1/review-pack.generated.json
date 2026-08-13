@@ -1,0 +1,83 @@
+﻿{
+    "schemaVersion":  1,
+    "packId":  "vua-gio.motion-review-pack.v1",
+    "generatedAt":  "2026-08-09T17:53:39.2426523Z",
+    "sourcePolicy":  "exact-pixel crops from user-supplied reference sheets; no redraw or generative edit",
+    "timingPolicy":  "2 fps review playback only; not authored runtime timing",
+    "studies":  [
+                    {
+                        "action":  "walk",
+                        "slug":  "walk-fox-secondary",
+                        "label":  "WALK secondary - fox locomotion / leg phase only",
+                        "source":  "user-batch-007/action-sheets-preview/012-fox-kicker-locomotion.png",
+                        "sourceRow":  1,
+                        "frameCount":  8
+                    },
+                    {
+                        "action":  "walk",
+                        "slug":  "walk-martial-secondary",
+                        "label":  "WALK secondary - humanoid martial artist / weight transfer",
+                        "source":  "user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png",
+                        "sourceRow":  1,
+                        "frameCount":  8
+                    },
+                    {
+                        "action":  "kick",
+                        "slug":  "kick-schoolgirl-support",
+                        "label":  "KICK support - chamber/contact/recoil order; not exact front thrust",
+                        "source":  "user-batch-007/action-sheets-preview/026-schoolgirl-kick-action-sheet.png",
+                        "sourceRow":  3,
+                        "frameCount":  8
+                    },
+                    {
+                        "action":  "kick",
+                        "slug":  "kick-fox-support",
+                        "label":  "KICK support - support-leg brace/contact; high kick must not be copied",
+                        "source":  "user-batch-007/action-sheets-preview/011-fox-kicker-attacks-hurt-dead.png",
+                        "sourceRow":  1,
+                        "frameCount":  5
+                    },
+                    {
+                        "action":  "kick",
+                        "slug":  "kick-martial-reject",
+                        "label":  "KICK contrast/reject - high roundhouse family",
+                        "source":  "user-batch-007/action-sheets-preview/014-orange-haired-martial-artist-part-2.png",
+                        "sourceRow":  1,
+                        "frameCount":  4
+                    },
+                    {
+                        "action":  "palm",
+                        "slug":  "palm-martial-primary",
+                        "label":  "PALM primary - grounded startup/weight shift/release",
+                        "source":  "user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png",
+                        "sourceRow":  4,
+                        "frameCount":  4
+                    },
+                    {
+                        "action":  "palm",
+                        "slug":  "palm-martial-secondary",
+                        "label":  "PALM secondary - alternate release",
+                        "source":  "user-batch-007/action-sheets-preview/014-orange-haired-martial-artist-part-2.png",
+                        "sourceRow":  0,
+                        "frameCount":  3
+                    },
+                    {
+                        "action":  "palm",
+                        "slug":  "wind-release-support",
+                        "label":  "WIND support - direction/body-FX separation only",
+                        "source":  "user-batch-010/action-sheets-preview/022-female-wind-projectile-sheet.png",
+                        "sourceRow":  2,
+                        "frameCount":  8
+                    }
+                ],
+    "noMatch":  [
+                    {
+                        "action":  "front_thrust_kick_exact",
+                        "reason":  "Only general/high-kick support rows exist."
+                    },
+                    {
+                        "action":  "fan_deploy",
+                        "reason":  "No reach/squat/place/switch/withdraw electronic-fan reference exists."
+                    }
+                ]
+}

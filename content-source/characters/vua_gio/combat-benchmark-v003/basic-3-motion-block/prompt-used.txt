@@ -1,0 +1,21 @@
+Tool: built-in image_gen (GPT Image 2)
+Use: project-native Basic-3 v003 motion-block composite candidate
+Style profile: style.lang_hong.combat_pixel_inspired.v0_2_candidate v0.2.0
+Representation: combat_animation_motion_block_composite
+
+Primary prompt summary:
+- Exactly one coherent 8-drawing, 2x4 side-view fan attack sequence.
+- Preserve the bald adult identity master, approximately 3.0-head mature skeleton, sparse-pattern light shirt, black trousers and dark shoes.
+- True 90-degree side view facing right.
+- Physical industrial fan remains gripped and defines the force line.
+- Pearl-gray target proxy progresses neutral -> brace -> contact -> recoil/launch -> aftermath.
+- Ready -> deep anticipation -> release start -> fast release -> contact -> overshoot -> recoil/launch -> settle.
+- Flat #FF00FF background, no borders/text/UI, no detached gust, no chibi/anatomy drift.
+
+Containment correction:
+- Preserve the generated motion and identity.
+- Uniformly reduce each attacker/fan/target composition by approximately 15%.
+- Recenter each panel with at least 12% magenta padding.
+- No body, fan, streak, target limb or contact spark may touch/cross a cell edge.
+
+The full normalized prompt is represented by this candidate manifest and the current canonical requirements in docs/features/combat/vua-gio-character-kit.md. Raw v001 failed containment; raw v002 is the selected candidate.

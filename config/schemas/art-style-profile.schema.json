@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/schemas/art-style-profile.schema.json",
+  "title": "Làng Hóng Art Style Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "profileId",
+    "version",
+    "status",
+    "canonicalDocument",
+    "scope",
+    "referencePolicy",
+    "projection",
+    "pixelGrammar",
+    "character",
+    "color",
+    "lighting",
+    "representationSequence",
+    "rejectIf",
+    "approval"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "profileId": { "$ref": "#/$defs/stableId" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "status": { "enum": ["candidate", "accepted", "retired"] },
+    "canonicalDocument": { "type": "string", "minLength": 5 },
+    "scope": { "$ref": "#/$defs/nonEmptyStrings" },
+    "culturalIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["country", "launchAnchor", "memoryPeriod", "identitySignalsMinimum", "folkUsePolicy", "nostalgiaPolicy", "regionalExpansionPolicy", "prohibitedShorthands"],
+      "properties": {
+        "country": { "const": "vietnam" },
+        "launchAnchor": { "const": "fictional_southern_vietnam_riverside_market_village" },
+        "memoryPeriod": { "const": "1998_2010_childhood_memory" },
+        "identitySignalsMinimum": { "type": "integer", "minimum": 3 },
+        "folkUsePolicy": { "const": "selective_shape_color_pattern_and_ui_accent_with_research" },
+        "nostalgiaPolicy": { "const": "material_object_sound_and_social_behavior_not_global_filter" },
+        "regionalExpansionPolicy": { "const": "separate_researched_kits_not_mixed_launch_symbols" },
+        "prohibitedShorthands": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "uiFeel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metaphors", "interactionStates", "acknowledgeInputMs", "commitMs", "normalPayoffMs", "rarePayoffMs", "fontPolicy", "globalCrtFilterAllowed", "reducedMotionRequired"],
+      "properties": {
+        "metaphors": { "$ref": "#/$defs/nonEmptyStrings" },
+        "interactionStates": {
+          "type": "array",
+          "const": ["idle", "focus_or_selected", "pressed_or_held", "commit_or_result"]
+        },
+        "acknowledgeInputMs": { "$ref": "#/$defs/range" },
+        "commitMs": { "$ref": "#/$defs/range" },
+        "normalPayoffMs": { "$ref": "#/$defs/range" },
+        "rarePayoffMs": { "$ref": "#/$defs/range" },
+        "fontPolicy": { "const": "full_vietnamese_diacritics_at_target_size" },
+        "globalCrtFilterAllowed": { "const": false },
+        "reducedMotionRequired": { "const": true }
+      }
+    },
+    "environmentConversion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "analysisOnlyMayCondition", "largeCollisionPropsOnePerRawImage", "treesDeriveFromAcceptedMaster", "semanticStateLayersRequired", "bakedTextAllowed", "bakedFloorAllowed"],
+      "properties": {
+        "method": { "const": "semantic_redesign_from_analysis_not_style_transfer" },
+        "analysisOnlyMayCondition": { "const": false },
+        "largeCollisionPropsOnePerRawImage": { "const": true },
+        "treesDeriveFromAcceptedMaster": { "const": true },
+        "semanticStateLayersRequired": { "const": true },
+        "bakedTextAllowed": { "const": false },
+        "bakedFloorAllowed": { "const": false }
+      }
+    },
+    "referencePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["analysisOnlyReferencePacks", "conditioningRequiresRightsApproval", "allowArtistNamePrompts"],
+      "properties": {
+        "analysisOnlyReferencePacks": { "$ref": "#/$defs/nonEmptyStrings" },
+        "conditioningRequiresRightsApproval": { "const": true },
+        "allowArtistNamePrompts": { "const": false }
+      }
+    },
+    "projection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "directions", "feetPivotAuthority", "cardinalYawDegrees", "elevatedCameraCue"],
+      "properties": {
+        "family": { "const": "orthographic_3q_topdown" },
+        "directions": {
+          "type": "array",
+          "const": ["south", "west", "east", "north"]
+        },
+        "feetPivotAuthority": { "const": true },
+        "cardinalYawDegrees": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["south", "west", "east", "north", "horizontalTolerance"],
+          "properties": {
+            "south": { "const": 0 },
+            "west": { "const": -90 },
+            "east": { "const": 90 },
+            "north": { "const": 180 },
+            "horizontalTolerance": { "type": "number", "minimum": 0, "maximum": 15 }
+          }
+        },
+        "elevatedCameraCue": { "const": "show_top_plane_without_rotating_cardinal_body_yaw" }
+      }
+    },
+    "pixelGrammar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["branch", "logicalReferenceResolution", "baseTilePx", "outerContourPx", "minimumIdentityClusterPx", "integerNearestNeighborOnly", "uniformDitherAllowed"],
+      "properties": {
+        "branch": { "const": "medium_resolution_pixel_inspired" },
+        "logicalReferenceResolution": { "$ref": "#/$defs/size2d" },
+        "baseTilePx": { "type": "integer", "minimum": 8 },
+        "outerContourPx": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "minimumIdentityClusterPx": { "$ref": "#/$defs/size2d" },
+        "integerNearestNeighborOnly": { "const": true },
+        "uniformDitherAllowed": { "const": false }
+      }
+    },
+    "character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["archetypeId", "logicalHeightPx", "headMeasurement", "standingHeadUnits", "landmarksAtTargetHeightPx", "widthRatiosToHead", "baldCraniumPolicy", "directions", "sideView"],
+      "properties": {
+        "archetypeId": { "$ref": "#/$defs/stableId" },
+        "logicalHeightPx": { "$ref": "#/$defs/rangeWithTarget" },
+        "headMeasurement": { "const": "skeletal_cranium_excluding_hair_hat_ears_and_accessories" },
+        "standingHeadUnits": { "$ref": "#/$defs/rangeWithTarget" },
+        "landmarksAtTargetHeightPx": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["headTop", "chin", "shoulder", "elbow", "wrist", "hip", "knee", "ankle", "feetBaseline"],
+          "properties": {
+            "headTop": { "type": "integer", "minimum": 0 },
+            "chin": { "type": "integer", "minimum": 1 },
+            "shoulder": { "type": "integer", "minimum": 1 },
+            "elbow": { "type": "integer", "minimum": 1 },
+            "wrist": { "type": "integer", "minimum": 1 },
+            "hip": { "type": "integer", "minimum": 1 },
+            "knee": { "type": "integer", "minimum": 1 },
+            "ankle": { "type": "integer", "minimum": 1 },
+            "feetBaseline": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "widthRatiosToHead": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["shoulders", "hips"],
+          "properties": {
+            "shoulders": { "$ref": "#/$defs/range" },
+            "hips": { "$ref": "#/$defs/range" }
+          }
+        },
+        "baldCraniumPolicy": { "const": "never_expand_to_hair_or_hat_silhouette_volume" },
+        "directions": {
+          "type": "array",
+          "const": ["south", "west", "east", "north"]
+        },
+        "sideView": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["torsoWidthRatioToSouth", "farLimbVisibilityRatio", "farFootVerticalOffsetPx", "headSilhouette", "shoulderHipDepth", "eyePolicy", "frontEyePolicy", "backFacePolicy", "mirrorPolicy"],
+          "properties": {
+            "torsoWidthRatioToSouth": { "$ref": "#/$defs/rangeWithTarget" },
+            "farLimbVisibilityRatio": { "$ref": "#/$defs/rangeWithTarget" },
+            "farFootVerticalOffsetPx": { "$ref": "#/$defs/rangeWithTarget" },
+            "headSilhouette": { "const": "asymmetric_forehead_nose_chin_profile" },
+            "shoulderHipDepth": { "const": "stacked_not_equal_exposure" },
+            "eyePolicy": { "const": "one_dominant_near_eye" },
+            "frontEyePolicy": { "const": "two_symmetric_minimum_2x2_clusters" },
+            "backFacePolicy": { "const": "no_facial_markers" },
+            "mirrorPolicy": { "const": "mirror_after_acceptance_unless_identity_asymmetry_requires_redraw" }
+          }
+        }
+      }
+    },
+    "color": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["materialRampSteps", "shadowHueShift", "highlightHueShift", "outlinePolicy", "microTexturePolicy"],
+      "properties": {
+        "materialRampSteps": { "$ref": "#/$defs/range" },
+        "shadowHueShift": { "const": "slightly_cool_or_violet_blue" },
+        "highlightHueShift": { "const": "slightly_warm" },
+        "outlinePolicy": { "const": "selective_material_hued_dark_outline" },
+        "microTexturePolicy": { "const": "material_descriptive_clusters_only" }
+      }
+    },
+    "lighting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primaryDirection", "shadowDirection", "characterReadabilityIndependentOfRuntimeLight"],
+      "properties": {
+        "primaryDirection": { "const": "screen_upper_left" },
+        "shadowDirection": { "const": "screen_lower_right" },
+        "characterReadabilityIndependentOfRuntimeLight": { "const": true }
+      }
+    },
+    "representationSequence": {
+      "type": "array",
+      "const": ["mannequin", "identity_master", "overworld_master", "overworld_animation", "combat_master", "portrait"]
+    },
+    "rejectIf": { "$ref": "#/$defs/nonEmptyStrings" },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mannequin", "overworldMaster", "art", "technical", "rights"],
+      "properties": {
+        "mannequin": { "$ref": "#/$defs/approvalState" },
+        "overworldMaster": { "$ref": "#/$defs/approvalState" },
+        "art": { "$ref": "#/$defs/approvalState" },
+        "technical": { "$ref": "#/$defs/approvalState" },
+        "rights": { "$ref": "#/$defs/approvalState" }
+      }
+    }
+  },
+  "$defs": {
+    "stableId": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)+$" },
+    "approvalState": { "enum": ["pending", "approved", "rejected"] },
+    "size2d": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "range": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "number" },
+        "max": { "type": "number" }
+      }
+    },
+    "rangeWithTarget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "target", "max"],
+      "properties": {
+        "min": { "type": "number" },
+        "target": { "type": "number" },
+        "max": { "type": "number" }
+      }
+    },
+    "nonEmptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2 }
+    }
+  }
+}

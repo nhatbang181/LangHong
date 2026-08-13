@@ -1,0 +1,4 @@
+Action family: summoned vintage electric floor fan, four complete prop drawings in a 2x2 grid.
+Design authority: combat-benchmark-v002/basic-3-fan/generations/basic-3-fan-raw-v002.png.
+Sequence: materialization silhouette -> planted rotor stopped -> spin-up -> active burst. Preserve one constant dark blue-gray motor, round cage, three blades, brass hub/switch, short post and grounded base. Prop only: no body or target. Solid #FF00FF background.
+

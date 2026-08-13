@@ -1,0 +1,23 @@
+{
+  "name": "LangHong.World.Presentation",
+  "rootNamespace": "LangHong.World.Presentation",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.World.Application",
+    "LangHong.World.Contracts",
+    "LangHong.World.Domain",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "!UNITY_SERVER"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

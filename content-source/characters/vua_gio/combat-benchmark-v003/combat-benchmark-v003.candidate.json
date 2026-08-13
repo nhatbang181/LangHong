@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "combat_benchmark.vua_gio.basic_3.motion_block.v003",
+  "status": "pending_user_motion_review",
+  "canonStatus": "motion_block_candidate_only",
+  "owner": "art-character-vfx",
+  "recordedAtUtc": "2026-08-09T00:00:00Z",
+  "styleProfile": {
+    "profileId": "style.lang_hong.combat_pixel_inspired.v0_2_candidate",
+    "version": "0.2.0",
+    "path": "../../../../config/art/style-profiles/lang-hong-combat-pixel-inspired.v0.2.json"
+  },
+  "skeletonLock": {
+    "profileId": "mannequin.lang_hong.overworld.standard_adult.v0_3",
+    "identityMasterId": "identity_master.phase0_villager.v001",
+    "standingHeadUnitsTarget": 3.0,
+    "view": "orthographic_side_90_degrees_facing_right",
+    "combatAnatomyMayDiffer": false
+  },
+  "researchEvidence": {
+    "pack": "../../../../references/art-ai/combat-motion-packs/bleach-vs-naruto-itachi-EQLVj9Uf74Y-pack-001/README.md",
+    "use": "abstract motion relationship and cadence only; not visual-style copying or runtime content"
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "representation": "combat_animation_motion_block_composite",
+    "grid": {"rows": 2, "columns": 4, "frames": 8},
+    "references": [
+      "../../phase0_villager/identity-master-v001/processed-v001/idle-3.png",
+      "references/basic-3-body-anchor-2x4.png",
+      "../../../style/mannequins/lang-hong-overworld-standard-adult-v0.3/processed-v007/sheet-transparent.png"
+    ],
+    "attempts": [
+      {
+        "attemptId": "basic_3.motion_block.raw.v001",
+        "status": "rejected_technical_containment",
+        "reason": "source-cell spill, processed edge contact and paste clamping"
+      },
+      {
+        "attemptId": "basic_3.motion_block.raw.v002",
+        "status": "selected_candidate",
+        "rawPath": "basic-3-motion-block/raw-v002.png",
+        "sha256": "sha256:08c0c2ceefa3b8a3b2c318b8acdb1e2d63c5afa197adcfa0bdc3a7032daf496d"
+      }
+    ]
+  },
+  "motionBlock": {
+    "beatOrder": [
+      "ready",
+      "deep_anticipation",
+      "release_start",
+      "release_target_brace",
+      "contact",
+      "overshoot",
+      "recoil_target_launch",
+      "settle_cancel_ready"
+    ],
+    "fanVisibleInCriticalFrames": true,
+    "fanGripForceLineRequired": true,
+    "targetReactionProxyIncluded": true,
+    "contactProxyIncluded": true,
+    "bodyFanTargetFxAreRuntimeSeparated": false,
+    "note": "This review composite intentionally keeps actor, fan, target proxy and compact contact proxy together. Production layers remain ungenerated."
+  },
+  "processed": {
+    "path": "basic-3-motion-block/processed-v002/sheet-transparent.png",
+    "sha256": "sha256:844476d8ed86c69c3697eaba27e57fac4f45b7aabd34dc0961c6cbbcdb7f7364",
+    "processor": "generate2dsprite",
+    "validFrameCount": 8,
+    "emptyFrameCount": 0,
+    "edgeTouchCount": 0,
+    "pasteClampedCount": 0,
+    "technicalQcScope": "composite containment/alpha/grid only",
+    "bodyScaleAndGroundedAnchorMetricsApplicable": false
+  },
+  "preview": {
+    "gifPath": "preview/basic-3-v003-motion-block.gif",
+    "gifSha256": "sha256:0b8751ecf091ecf74dc9dd1d374fc06db7d46bd86118aa064c786ce1d3294d72",
+    "contactSheetPath": "preview/basic-3-v003-motion-block-contact-sheet.png",
+    "contactSheetSha256": "sha256:8c5ecc15a8c601a61385dafa6353ef26a221120bde7688907a630cc38890e34f",
+    "cadenceMilliseconds": [180, 150, 80, 50, 90, 110, 150, 220],
+    "presentationOnly": true,
+    "gameplayTimingAuthority": false
+  },
+  "artReview": {
+    "status": "pending_user_motion_review",
+    "passed": false,
+    "reviewQuestions": [
+      "Does the deep anticipation and fast release now read as a combat attack rather than a pose sheet?",
+      "Does the physical fan remain readable and causally connected from grip to contact?",
+      "Does the target brace/contact/recoil/launch make the hit understandable?",
+      "Does the same compact three-head identity still read consistently at gameplay size?"
+    ]
+  },
+  "approval": {
+    "artMotion": "pending",
+    "technicalCompositeContainment": "passed",
+    "humanPaintOver": "pending",
+    "layeredBodyFanFxTargetSeparation": "pending",
+    "runtimeImport": "not_authorized",
+    "ship": "blocked"
+  }
+}

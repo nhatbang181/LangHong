@@ -1,0 +1,16 @@
+{
+  "name": "LangHong.Combat.Domain",
+  "rootNamespace": "LangHong.Combat.Domain",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

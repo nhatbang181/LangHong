@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.storage-shelf-market-props-pack-001",
+  "title": "Storage shelf and market props reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "storage_market_interior",
+  "purpose": "Internal analysis reference for shelf fill states and compact storage cluster composition.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [{
+    "id": "propref.storage001.shelves-crates-barrels-sacks",
+    "path": "images/01-storage-shelves-crates-barrels-sacks-sheet.png",
+    "sha256": "642F667CA1346DEFAA3C720FDDC2D992D22D6803A6F4DCCCBABA9DB9B3F8086D",
+    "dimensions": [720, 480],
+    "semanticTags": ["storage", "market", "interior", "shelf", "crate", "barrel", "sack", "pottery", "produce", "stocked_state", "empty_state"],
+    "usefulFor": ["shelf_fill_states", "storage_cluster_composition", "market_set_dressing", "semantic_slot_planning"],
+    "limitations": ["mixed_composite_clusters", "preview_spacing_is_not_runtime_footprint_authority", "baked_rgb_background", "source_license_unverified"]
+  }]
+}

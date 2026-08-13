@@ -1,0 +1,44 @@
+Tool: built-in ImageGen / openai.gpt-image-2
+Style profile: style.lang_hong.combat_pixel_inspired.v0_3_candidate / 0.3.0
+Representation: combat_animation_motion_block_composite
+Sheet: exact 4x4 / 16 chronological beats
+
+Create one project-native side-view combat motion-storyboard sprite sheet: EXACTLY a 4 columns x 4 rows grid, 16 chronological frames read left-to-right then top-to-bottom. This is one continuous Basic 1 -> Basic 2 -> Basic 3 combo, not unrelated actions.
+
+Reference roles:
+Image 1 is the exact attacker identity and art master. Preserve his adult bald profile, approximately 3.7-head proportion, white short-sleeve collared shirt with sparse pale-blue floral marks, dark straight trousers, dark shoes, limb thickness, pixel cluster language, selective dark outlines, and exact orthographic side-view scale. Attacker stays on the LEFT and faces screen-right in every frame.
+Image 2 is the intact target identity proxy. Preserve the same adult anatomy but cyan shirt with orange flowers and navy trousers. Mirror him so he stays on the RIGHT and faces screen-left. This must be a complete intact person, never a mannequin, doll, skeleton, jointed puppet, or separated body parts.
+Image 3 is the physical industrial fan reference: readable cage, rotor, motor hub, telescopic base and short retractable power cable. Preserve this prop family.
+Image 4 is layout-only. Use only its 4x4 slot count, equal invisible cells, spacing, centering and safe padding. DO NOT reproduce guide boxes, lines, marks, labels, borders, or white background.
+
+Every cell contains the same two characters at the same camera distance and standing-equivalent scale. Attacker root stays planted except real weight shifts. Target motion is one continuous physical trajectory, never resetting to neutral between hits. The compact fan begins visibly folded at the attacker's hip, opens in Basic 1, its telescopic base is planted by Basic 2, is remotely activated in Basic 3, then reels/folds back. The prop may never appear or disappear suddenly. Keep the short cable visibly connected whenever the fan leaves the hip. The remote remains at the hip until frame 9; do not turn it into a punch or weapon.
+
+Frames:
+1. Establish: attacker in compact combat guard with folded fan visibly secured at hip; target in real guard at gameplay distance.
+2. Basic 1 anticipation: attacker off-hand reaches folded fan, shoulders and pelvis compress slightly; target remains guard and does not anticipate.
+3. Fan cage snaps open close to attacker, short pressure jab begins; target still has no recoil.
+4. Basic 1 contact: open handheld fan reaches ribs; target torso compresses at the contact point, head and arms lag one beat, feet stay grounded; compact contact accent only.
+5. Attacker retracts hand but keeps fan half-open near knee; target chest rebounds and far heel slides only a tiny amount, not neutral.
+6. Basic 2 startup from frame 5: attacker lowers center and prepares front-foot kick to telescopic base; target tries to replant from prior recoil.
+7. Attacker kicks the telescopic stand low toward the target, cable pays out; target lowers guard naturally but does not buckle before contact.
+8. Basic 2 low contact: base meets target shin and locks exactly on ground baseline; target near knee buckles, pelvis drops, shoulders counter-tilt; no teleport.
+9. Exact chain bridge: attacker retracts kicking foot and draws remote from hip; fan remains planted between fighters; target is still low-buckled and begins bracing rear leg, not neutral.
+10. Basic 3 startup: remote held close to attacker's chest, other open hand aims down lane, no punch; target raises guard while legs remain unstable.
+11. Rotor spin-up: attacker stays planted; only shirt hem and cable react lightly. Target shirt hem and near arm are pulled by first air pressure, but target feet have not moved yet.
+12. Confirmed gust contact: pressure clearly originates at fan motor hub and reaches one torso contact point. Target chest and guard compress; this is the hit-stop key pose. No wind originates from attacker hand.
+13. Grounded push begins: target front foot visibly skids, rear heel lifts; torso and pelvis translate while head and arms lag from inertia. Attacker has a small recoil; fan stays planted.
+14. Strong push continues: target rear foot loses ground into a short low lift, logically continuing frame 13; no sudden pose or position jump. Attacker begins withdrawing remote.
+15. Landing/recovery: target far foot lands first and continues a short slide, torso still leaning. Fan spins down; cable reel pulls base toward attacker and cage begins folding.
+16. Causal settle: compact folded fan returns to attacker's hip and attacker returns guard. Target ends in a strong stagger/hitstun pose, not neutral.
+
+Art and sheet constraints:
+- clean modern medium-resolution pixel-inspired game sprite style matching the references exactly; no generic chibi redesign
+- solid flat #FF00FF magenta background only, no gradient
+- no text, numbers, labels, UI, borders, panels, separators, arrows, ground plate, shadows, or guide marks
+- exactly 16 equal cells in 4x4
+- full bodies, fan, cable and compact pressure effects stay fully inside each cell with generous magenta margin
+- no body part or effect crosses a cell edge
+- consistent head/body ratio, shirt pattern, limb thickness, camera and scale in all frames
+- no separated joints, puppet mesh, mannequin, bones, skeletal rig, warped clothing, stretched limbs, extra people or duplicate body parts
+- pressure/gust is compact and readable only in frames 3-5 and 11-15; it always originates from the physical fan
+- this is motion-block composite art for choreography review, not a runtime atlas

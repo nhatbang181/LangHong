@@ -1,0 +1,32 @@
+Create one coherent side-view WALK animation sheet for the exact same character shown in Image 1.
+
+PROJECT CONTRACT
+- style profile: style.lang_hong.combat_pixel_inspired.v0_4_candidate, version 0.4.0
+- representation: combat_animation
+- exact grid: 2 rows x 4 columns, exactly 8 equal invisible cells, read left-to-right then next row
+- background: 100% solid flat #FF00FF magenta, no gradient
+
+REFERENCE ROLES
+- Image 1 is the exclusive identity, anatomy, costume, palette and pixel-cluster authority. Preserve the exact adult bald cranium, one near eye, nose/chin side profile, white short-sleeve collared shirt with sparse pale-blue floral marks, arm thickness, straight dark trousers and dark shoes. Keep the standing-equivalent proportion about 3.7 skeletal heads. Do not redesign or beautify him.
+- Image 2 is a scale-and-root template. Preserve its cell locations, fixed camera distance, standing-equivalent scale, body-root position, grounded foot-contact line and padding. Change only the walk pose. Never zoom a pose to fill a cell and never reproduce the template or any guides.
+- Image 3 is motion reference only. Use its readable weight transfer and opposing arm/leg rhythm, but do not copy its character rendering, 25-cell order or duplicate poses.
+
+POSE ORDER
+1. Near-leg heel contact in front, far toe behind; far arm forward and near arm back.
+2. Near-leg compression/down pose; weight receives onto near leg, pelvis slightly lower, far heel lifting.
+3. Far leg passing beneath pelvis; torso upright, arms passing near neutral.
+4. Far-leg up pose; far knee/foot moving forward, near heel lifting, pelvis only slightly higher.
+5. Far-leg heel contact in front, near toe behind; arm opposition fully reversed.
+6. Far-leg compression/down pose; weight receives onto far leg, pelvis slightly lower, near heel lifting.
+7. Near leg passing beneath pelvis; torso upright, arms passing near neutral.
+8. Near-leg up pose; near knee/foot moving forward, far heel lifting, connecting cleanly back to frame 1.
+
+STRICT VISUAL RULES
+- true orthographic side view facing screen-right in every cell; never rotate chest toward camera
+- same identity, head size, torso width, limb thickness, shoe size, shirt pattern, camera distance and standing-equivalent scale in all 8 frames
+- natural modest walking stride, not running, marching, crouching or combat guard
+- small believable pelvis rise/fall; keep head bob restrained
+- full body centered inside the central safe area of each cell; stable ground baseline
+- no fan, weapon, prop, wind, dust, shadow, FX, target, text, label, border, separator or UI
+- nothing crosses a cell edge; leave clean magenta margin on all four sides of every cell
+- deliberate connected pixel-inspired color clusters, selective dark outline, 32-color feel, no smooth painterly rendering, no dithering, no micro-noise, no blur, no soft alpha

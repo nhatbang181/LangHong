@@ -1,0 +1,19 @@
+tool=builtin_imagegen
+model=openai.gpt-image-2
+skill=generate2dsprite
+style_profile=style.lang_hong.combat_pixel_inspired.v0_3_candidate
+representation=combat_animation_motion_block_composite
+action=vua_gio.basic_3
+grid=2x4
+selected_attempt=raw-v002
+parent_attempt=raw-v001 rejected because the gust read as emitted by the hand/remote instead of the fan cage
+
+Correct the first reference draft into a coherent Basic-3 planted-fan MOTION-BLOCK REVIEW COMPOSITE. Preserve the exact 2-row by 4-column grid, eight-frame order, character identity, target proxy, physical fan identity, overall spacing and uniform flat solid #FF00FF background. Redraw as needed; do not merely add effects over the old art.
+
+The current draft is REJECTED for one critical reason: frames 4-6 read as if wind or attack force comes from the character's extended fist/remote. Correct the causal force line so the physical floor fan is unmistakably the only gust source.
+
+Locks: use exact combat master v004, the repeated 2x4 anchor and the project-owned industrial fan reference. Character root and both feet remain at one location except natural in-place crouch compression. Fan floor base remains at one fixed location and baseline in all eight cells. Target begins fixed and only moves after contact. True screen-right side profile, approximately 3.7-head exact anatomy, original shirt pattern/limb thickness/trousers/shoes, no pose zoom.
+
+Frames: (1) ready with remote close to chest, (2) in-place anticipation, (3) open-palm aim while remote remains near chest, (4) remote click and pressure origin at fan hub, (5) low-mid cage-to-target-waist contact with no punch/lunge, (6) backwash follow-through and target recoil, (7) recovery/launch with residual pressure traced to fan, (8) settle with fan independently planted.
+
+Target is a featureless gray proxy. No punch pose, finger laser, hand-emitted magic, carrying/pushing/ramming the fan, fan translation, giant wind wall, floor tile, shadow, text, UI, border, separator or guide. Every subject fits with magenta margin on a perfectly flat #FF00FF background.

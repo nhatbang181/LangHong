@@ -1,0 +1,1 @@
+Create a separate four-frame 2x2 confirmed-hit impact for the fan-pressure family. Sequence: compressed contact; directional burst; peak compact burst with a broken rotor-ring cue; collapse. FX only, no travelling gust, body, fan prop, floor or UI. Solid #FF00FF; no text/guides/borders.

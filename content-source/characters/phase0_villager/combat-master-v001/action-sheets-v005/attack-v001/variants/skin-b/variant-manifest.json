@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "variantId": "phase0_villager.skin_b.attack.v005",
+  "operation": "deterministic_reference_palette_transfer",
+  "referenceSource": "content-source\\characters\\phase0_villager\\combat-master-v001\\deform-master-v004\\processed-exact-side\\combat_master-1.png",
+  "referenceSourceSha256": "sha256:626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9",
+  "referenceVariant": "content-source\\characters\\phase0_villager\\combat-master-v001\\deform-master-v004\\variants\\skin-b\\body-complete.png",
+  "referenceVariantSha256": "sha256:ee9c3d1c34e84cc4b7e57853e3078861f73383939c842ab724931231c02073ba",
+  "silhouetteChanged": false,
+  "paletteEntryCount": 4782,
+  "files": [
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\processed-scale-v004\\attack-1.png",
+      "sourceSha256": "sha256:979ac1d5e03b68bbf3b44c7e84dc79555358adc087e4b06af35f0bc4c12a5cea",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\variants\\skin-b\\attack-1.png",
+      "outputSha256": "sha256:86dfaaaebca8433a4186153da7c4cc369719f3b475dab99d58d8ec79893944f4",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\processed-scale-v004\\attack-2.png",
+      "sourceSha256": "sha256:e086f206ce3333c34ed150f099ac4d019c9b6bc4cf8719abd96d12b4ed974495",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\variants\\skin-b\\attack-2.png",
+      "outputSha256": "sha256:cda1270441a35764b2bd2f04c5803d09a7d40c511149c8f7f094a264f4e8a67d",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\processed-scale-v004\\attack-3.png",
+      "sourceSha256": "sha256:6ff403644e18d27b3bf7391ff8c0f8f6b44150d35da0302315a2aad0bda94db3",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\variants\\skin-b\\attack-3.png",
+      "outputSha256": "sha256:e5c624e1e80d614244e3125d1e0105268e4108d18f4186daf8c9a5de40ce4d0f",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\processed-scale-v004\\attack-4.png",
+      "sourceSha256": "sha256:8249c9dc9fe73689e1ca8a39eb71a99d1804f7e260dd37cc3d7ac9ac9016b7ad",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\variants\\skin-b\\attack-4.png",
+      "outputSha256": "sha256:25df6e1471caeb068bff252eed2d814afeeb41521d083cdb586e4e97619f900d",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\processed-scale-v004\\attack-5.png",
+      "sourceSha256": "sha256:71288ce34ce4c579215d086ca28d610c069e88f2a4b4acce3dcff5d1e4c38157",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\variants\\skin-b\\attack-5.png",
+      "outputSha256": "sha256:44597e2c328add67a03268be20f1d24e120d81053bf66c40a05763aa8f904b16",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\processed-scale-v004\\attack-6.png",
+      "sourceSha256": "sha256:c40678a42323942ae826950cc20012f3d67e47fbf88fd11259305681ffd384a7",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\attack-v001\\variants\\skin-b\\attack-6.png",
+      "outputSha256": "sha256:e40f0646615b2a3c824ecb71e99ec3be27f7e042dd4cccd6a7a9e5de86fbb3dc",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    }
+  ],
+  "runtimeEligible": false
+}

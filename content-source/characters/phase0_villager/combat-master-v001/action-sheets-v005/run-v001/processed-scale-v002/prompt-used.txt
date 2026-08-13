@@ -1,0 +1,10 @@
+tool=builtin_imagegen
+skill=generate2dsprite
+style_profile=style.lang_hong.overworld_pixel_inspired.v0_3_candidate
+representation=combat_animation
+action=run
+grid=2x3
+reference_1=deform-master-v004/processed-exact-side/combat_master-1.png (exact identity/art master)
+reference_2=action-sheets-v005/run-v001/references/run-anchor-2x3.png (scale/root/feet template)
+
+Create exactly six coherent full-body running drawings of the exact same character, facing and running toward screen-right, arranged as an invisible 2-row by 3-column grid. Read frames left-to-right across the top row, then the bottom row: right-foot contact, down/compression, passing, opposite-foot contact, opposite down/compression, opposite passing. Preserve the bald adult head/profile, compact approximately 3.7-head anatomy, white patterned short-sleeve shirt, dark trousers, dark shoes, palette, pixel clusters, camera distance, body-root and feet line. Change only the pose. Keep every complete body inside the central 65% of its cell. Use a perfectly flat solid #FF00FF background; no boxes, guides, text, shadow, detached FX, edge crossing, redesign, pose-dependent zoom, mesh stretching or rubber limbs.

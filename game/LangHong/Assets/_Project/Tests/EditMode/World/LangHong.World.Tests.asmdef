@@ -1,0 +1,24 @@
+{
+  "name": "LangHong.World.Tests",
+  "rootNamespace": "LangHong.World.Tests",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.World.Domain",
+    "LangHong.World.Contracts",
+    "LangHong.World.Application"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

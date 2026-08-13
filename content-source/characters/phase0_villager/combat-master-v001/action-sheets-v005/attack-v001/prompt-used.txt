@@ -1,0 +1,10 @@
+tool=builtin_imagegen
+skill=generate2dsprite
+style_profile=style.lang_hong.overworld_pixel_inspired.v0_3_candidate
+representation=combat_animation
+action=basic_attack_unarmed
+grid=2x3
+reference_1=deform-master-v004/processed-exact-side/combat_master-1.png (exact identity/art master)
+reference_2=action-sheets-v005/attack-v001/references/attack-anchor-2x3.png (scale/root/feet template)
+
+Create exactly six coherent full-body drawings of one right-facing unarmed punch in a 2x3 grid: ready, deep anticipation, forward drive, decisive full-extension contact pose, overshoot/recoil, controlled recovery. Keep believable grounded weight transfer and no baked root travel. Body-only with no target, impact, slash, trail, dust or detached FX. Preserve the bald adult head/profile, compact approximately 3.7-head anatomy, patterned white shirt, dark trousers, dark shoes, palette, camera, root and feet line. Use a perfectly flat solid #FF00FF background; no guides, text, shadow, redesign, zoom, mesh stretching or rubber limbs.

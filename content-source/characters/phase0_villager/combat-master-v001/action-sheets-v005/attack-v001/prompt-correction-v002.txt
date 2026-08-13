@@ -1,0 +1,5 @@
+tool=builtin_imagegen
+skill=generate2dsprite
+parent_raw=raw/attack-raw-v001.png
+correction=redraw all six poses approximately 14 percent smaller at the same root and feet line; keep motion, identity, grid and palette unchanged
+reason=initial raw profile body-scale drift 0.1595 exceeded the locked Run profile limit 0.0800

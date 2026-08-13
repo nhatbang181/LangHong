@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "environment": "dev",
+  "production": false,
+  "featureFlags": {
+    "combatNetworkSpike": false,
+    "artPipelineSpike": true
+  },
+  "publicEndpoints": {}
+}

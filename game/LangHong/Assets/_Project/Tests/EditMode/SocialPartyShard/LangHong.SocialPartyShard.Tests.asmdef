@@ -1,0 +1,26 @@
+{
+  "name": "LangHong.SocialPartyShard.Tests",
+  "rootNamespace": "LangHong.SocialPartyShard.Tests",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Foundation.ApplicationAbstractions",
+    "LangHong.SocialPartyShard.Domain",
+    "LangHong.SocialPartyShard.Contracts",
+    "LangHong.SocialPartyShard.Application",
+    "LangHong.SocialPartyShard.Infrastructure"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

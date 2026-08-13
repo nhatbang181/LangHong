@@ -1,0 +1,21 @@
+{
+  "name": "LangHong.Fishing.Tests",
+  "rootNamespace": "LangHong.Fishing.Tests",
+  "references": [
+    "LangHong.Fishing.Domain"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "variantId": "phase0_villager.skin_b.run.v005",
+  "operation": "deterministic_reference_palette_transfer",
+  "referenceSource": "content-source\\characters\\phase0_villager\\combat-master-v001\\deform-master-v004\\processed-exact-side\\combat_master-1.png",
+  "referenceSourceSha256": "sha256:626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9",
+  "referenceVariant": "content-source\\characters\\phase0_villager\\combat-master-v001\\deform-master-v004\\variants\\skin-b\\body-complete.png",
+  "referenceVariantSha256": "sha256:ee9c3d1c34e84cc4b7e57853e3078861f73383939c842ab724931231c02073ba",
+  "silhouetteChanged": false,
+  "paletteEntryCount": 4782,
+  "files": [
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\processed-scale-v002\\run-1.png",
+      "sourceSha256": "sha256:53910c0c97f377eaf719b5410d817796912f4a1f1d1f549b2efb5f7ef6b5d7af",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\variants\\skin-b\\run-1.png",
+      "outputSha256": "sha256:ac8e2a670759370ef039149fba0afd6e9bbdf3d42706ebcc3b154b94d7c923a2",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\processed-scale-v002\\run-2.png",
+      "sourceSha256": "sha256:f19dce9701516284aaa7f530a163df8d94a612d619f739ee1748e166d672e515",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\variants\\skin-b\\run-2.png",
+      "outputSha256": "sha256:0b159069c88fc0928dda0cefe5c0650931277719fbf93c468e7c0af6d3c70f8a",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\processed-scale-v002\\run-3.png",
+      "sourceSha256": "sha256:67e7d293bc58384ea7eb945cf066192bad2e7a8ec85671c6bb16a28216ad109b",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\variants\\skin-b\\run-3.png",
+      "outputSha256": "sha256:25d6b5013cd0d8788a39a1f84239f2f6debeb563c01c28279ee544f7139da1dd",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\processed-scale-v002\\run-4.png",
+      "sourceSha256": "sha256:eea34d078e49e73fc8e76c54aca1cc68e2785a0ece4c790a07eb0dc7f355c99b",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\variants\\skin-b\\run-4.png",
+      "outputSha256": "sha256:69be320cebb848bd68e87c4135605bd3ff12b5c365ad793b2b63ec7a0fa3451c",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\processed-scale-v002\\run-5.png",
+      "sourceSha256": "sha256:5d30fb13fc5b8d63cb26cf3c0842400b39c7532815cc6ef9832b859ba56f7903",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\variants\\skin-b\\run-5.png",
+      "outputSha256": "sha256:12200beb30aec251d34bc843dfddde57270f71ffd270957bf795cc8c82b3d0cb",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "source": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\processed-scale-v002\\run-6.png",
+      "sourceSha256": "sha256:a0452794b06afb066f10a60ca9a5982186a1385c7b096919b6cb41cfcfa7ea34",
+      "output": "content-source\\characters\\phase0_villager\\combat-master-v001\\action-sheets-v005\\run-v001\\variants\\skin-b\\run-6.png",
+      "outputSha256": "sha256:bef58736f0510fa7809b91434ceca3559f8104b0a2d92ceaa633942fa4eca8e1",
+      "size": [
+        256,
+        256
+      ],
+      "alphaPreserved": true
+    }
+  ],
+  "runtimeEligible": false
+}

@@ -1,0 +1,9 @@
+Create one body-only 2D combat animation family in an exact 2x2 grid, read left-to-right then top-to-bottom.
+
+Identity authority: exact combat master v004. Preserve the adult bald cranium, true side-profile face with one near eye, white short-sleeve Chinese-button shirt with sparse pale-blue floral motifs, black straight trousers, dark shoes, approximately 3.7 heads, and the same torso/limb/shoe thickness in every cell.
+
+Geometry authority: the repeated 2x2 exact-master anchor. Keep its cell locations, camera distance, standing-equivalent anatomy, root, feet line and padding. Change only pose.
+
+Motion authority: palm-martial-primary source row, used only for choreography. Frames: compact side guard; rear-leg load and shoulder/pelvis coil; decisive open-palm release with force line from rear foot through hip and shoulder; recoil and partial return toward guard.
+
+Body only. No fan, prop, wind FX, slash, projectile, impact, target, shadow or floor. Exactly one intact man per cell, exactly two arms and two legs, no reversed clothing or backward limbs. Solid #FF00FF background, no text, labels, UI, borders or guides.

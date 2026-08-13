@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.winter-objects-pack-001",
+  "title": "Winter objects reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "winter_ice_biome",
+  "purpose": "Internal analysis reference for winter biome material families, landmarks and size variants.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.winter001.showcase", "path": "images/01-winter-objects-showcase-sheet.png", "sha256": "DF571E9EC1A61B64D4DEE0C2820DB20FFA6D6273C1E18672ACC0230F4D001629", "dimensions": [720, 480], "semanticTags": ["winter", "snow", "ice", "cabin", "ruin", "obelisk", "igloo", "crystal", "totem", "ice_castle"], "usefulFor": ["winter_prop_taxonomy", "material_contrast", "landmark_silhouette"], "limitations": ["mixed_prop_scales", "collision_bearing_objects", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.winter001.mountain-crystal-buildings", "path": "images/02-winter-mountain-crystal-building-size-variants.png", "sha256": "116D79D9C818E16BC006B4D1B15497C072798D99206C02B10C3499B4B557BF7C", "dimensions": [720, 480], "semanticTags": ["winter", "snow_mountain", "blue_crystal", "ice_castle", "cabin", "igloo", "ice_plant", "size_variants"], "usefulFor": ["mountain_size_progression", "crystal_cluster_progression", "winter_building_family"], "limitations": ["contains_building_scale_objects", "requires_one_by_one_production_authoring", "not_runtime_footprint_authority", "source_license_unverified"] },
+    { "id": "propref.winter001.ice-prison-ruin-totem", "path": "images/03-winter-ice-prison-ruin-totem-variants.png", "sha256": "8259627AF4817D7EAF48F3B2AF703E9506365F66E4A10D6EA5810A21E1C90038", "dimensions": [720, 480], "semanticTags": ["winter", "ice_shards", "frozen_creature", "ice_prison", "snow_ruin", "horned_totem", "size_variants"], "usefulFor": ["ice_breakup_family", "frozen_monument", "snow_ruin_family", "totem_variant"], "limitations": ["large_irregular_objects", "requires_one_by_one_production_authoring", "baked_rgb_background", "source_license_unverified"] }
+  ]
+}

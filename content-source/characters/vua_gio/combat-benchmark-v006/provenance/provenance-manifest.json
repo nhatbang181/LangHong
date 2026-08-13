@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "assetId": "combat_benchmark.vua_gio.v006.attacker_rough",
+  "createdAt": "2026-08-09",
+  "classification": "ai_assisted_motion_review_candidate",
+  "tool": "OpenAI built-in ImageGen via generate2dsprite workflow",
+  "references": [
+    {
+      "path": "../../../phase0_villager/combat-master-v001/deform-master-v004/processed-exact-side/combat_master-1.png",
+      "role": "exact project character master",
+      "rights": "project-owned/restricted identity source already recorded by canonical character provenance"
+    },
+    {
+      "path": "../references/attacker-anchor-3x5.png",
+      "role": "deterministic character anchor sheet",
+      "rights": "derived from exact project master"
+    },
+    {
+      "path": "../../combat-benchmark-v002/basic-3-fan/processed-v002/sheet-transparent.png",
+      "role": "project candidate fan shape reference",
+      "rights": "project candidate; not independently ship-approved"
+    },
+    {
+      "path": "../../../../../references/art-ai/combat-motion-packs/bleach-vs-naruto-kenshin-local-pack-002/reference-pack.json",
+      "role": "analysis-only motion timing reference",
+      "rights": "external user-supplied local reference; conditioning forbidden"
+    }
+  ],
+  "rawOutputs": [
+    {
+      "path": "../full-chain-attacker-rough/raw/raw-v001.png",
+      "status": "rejected_visual_motion"
+    },
+    {
+      "path": "../full-chain-attacker-rough/raw/raw-v002.png",
+      "status": "selected_rough_source"
+    }
+  ],
+  "selectedOutputs": [
+    "../full-chain-attacker-rough/processed-v005-selected/sheet-transparent.png",
+    "../full-chain-attacker-rough/processed-v005-selected/contact-sheet-labeled.png",
+    "../full-chain-attacker-rough/processed-v005-selected/preview-nonuniform.gif"
+  ],
+  "humanOwner": "PENDING",
+  "approvals": {
+    "motion": "pending_user_review",
+    "identity": "pending_human_review",
+    "artCleanup": "pending",
+    "technicalContainment": "pass_with_reviewed_source_edge_override",
+    "productionScale": "failed_body_scale_cv_gate",
+    "rights": "pending_release_approval",
+    "runtime": "not_eligible"
+  }
+}

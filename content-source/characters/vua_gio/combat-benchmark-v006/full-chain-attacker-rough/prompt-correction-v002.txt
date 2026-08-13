@@ -1,0 +1,39 @@
+Regenerate the rough attacker-plus-fan 3x5 motion-block sheet as a corrected choreography candidate.
+
+Reference roles:
+- Image 1 is the exact character master. Preserve the identical adult bald cranium and side face, one near eye, white short-sleeve collared shirt with the same sparse pale-blue floral clusters, approximately 3.7-head adult proportions, exact arm/leg thickness, straight dark trousers, and dark shoes. No redesign or anatomy drift.
+- Image 2 is the exact 3x5 scale, root, feet-line and padding template. Change only complete-frame poses. Never reproduce guides or borders.
+- Image 3 defines the industrial floor fan: cage, rotor, hub and stable base.
+- Image 4 is a rejected rough attempt used only to understand layout and failure. Do not copy its Basic 1 choreography. Its frames 3-4 wrongly use the open floor fan like a battering ram. Correct that completely.
+
+Exactly 15 invisible cells in a 3-row by 5-column grid, read left-to-right. Uniform solid flat #FF00FF magenta background. No target, opponent, reaction, hit spark, wind gust, slash arc, projectile, dust, text, UI, labels, numbers, borders or cell lines. Every cell contains one intact complete-frame character; no mannequin, no cut joints, no rig parts. Same camera and anatomical scale in all cells, stable feet baseline, full containment and generous magenta margins.
+
+Critical prop rule:
+- Frames 1-5: the industrial fan remains visibly folded and compact at the rear hip. It never leaves the hip and is never used as a weapon. Basic 1 is an empty-hand palm/forearm strike.
+- Frames 6-8: the attacker retrieves and places the folded fan on the ground. This is deployment, not a low strike and not contact with a target.
+- Frame 9 onward: the fan is fully open and planted on its base. It never moves with the attacker, never rams, never gets retrieved, reeled or folded.
+- The small remote becomes readable only after the fan is planted.
+
+Frames:
+1 exact side guard, folded compact fan secured at rear hip, balanced.
+2 Basic 1 anticipation: pelvis slightly low, shoulders counter-rotate, rear foot loads; both striking hands clear, folded fan stays at hip.
+3 Basic 1 fast passing pose: lead forearm/open palm drives screen-right at chest height; exact anatomy; folded fan stays strapped at hip.
+4 Basic 1 contact silhouette: short open-palm/forearm extension toward screen-right, rear heel-pelvis-shoulder-palm force line; no fan in the striking hand, no target, no impact.
+5 Basic 1 follow / Basic 2 bridge: palm retracts, shoulders overshoot, head and shirt hem lag; rear hand reaches toward the folded hip fan without returning to neutral.
+6 Basic 2 compression/retrieve: deep hip-and-knee crouch, front foot bears weight, attacker takes the folded fan from hip close to the body.
+7 Basic 2 placement passing pose: attacker lowers the folded fan directly toward the ground in front; no sweeping attack motion, no target contact.
+8 Basic 2 plant: fan base meets the shared ground baseline, attacker hand steadies it, cage begins opening; torso counterbalances.
+9 Basic 2 follow / Basic 3 chain-in: fan is fully open and planted immediately in front, attacker releases it and brings out the small remote; no neutral reset.
+10 Basic 3 deep anticipation: planted fan stationary, attacker rear-loaded, remote near chest, free hand aims horizontally screen-right.
+11 command startup: fingertip presses remote; torso begins opening; rotor begins turning; no wind effect.
+12 fast command release: pelvis leads, shoulders/free arm extend diagonally up-right, head lags; planted fan stays fixed.
+13 peak command/contact silhouette: clear diagonal-up pointing extension while attacker remains grounded; planted fan hub is the force origin; no target/FX.
+14 follow-through: small torso recoil, far arm and shirt hem trail one visual beat, remote hand lowers; fan stays planted and spinning.
+15 recovery/cancel-ready: attacker returns toward side guard without popping; remote retained; fan persists planted, not retrieved.
+
+Project-native medium-resolution pixel-inspired sprite style matching Image 1: crisp selective dark outlines, deliberate connected clusters, controlled small palette, binary-looking edges, upper-left light, no soft blur, microtexture or noisy dithering. This is a rough motion review candidate, not final art.
+
+Profile: style.lang_hong.combat_pixel_inspired.v0_3_candidate 0.3.0
+Representation: combat_animation motion-review composite
+Master: combat_deform_master.phase0_villager.v004
+Status: benchmark candidate; pending human motion and identity review

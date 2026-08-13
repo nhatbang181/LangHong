@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "combat_benchmark.vua_gio.basic_3.v002",
+  "status": "rejected_visual_motion_gate",
+  "canonStatus": "benchmark_candidate_only",
+  "owner": "art-character-vfx",
+  "recordedAtUtc": "2026-08-09T00:00:00Z",
+  "styleProfile": {
+    "profileId": "style.lang_hong.combat_pixel_inspired.v0_2_candidate",
+    "version": "0.2.0",
+    "path": "../../../../config/art/style-profiles/lang-hong-combat-pixel-inspired.v0.2.json"
+  },
+  "skeletonLock": {
+    "profileId": "mannequin.lang_hong.overworld.standard_adult.v0_3",
+    "identityMasterId": "identity_master.phase0_villager.v001",
+    "sourceSideFrame": "../phase0_villager/identity-master-v001/processed-v001/idle-3.png",
+    "standingHeadUnitsTarget": 3.0,
+    "targetStandingHeightPx": 48,
+    "targetCellPx": 64,
+    "combatAnatomyMayDiffer": false
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "bodyAttempts": [
+      {"attemptId": "basic_3.body.v002", "status": "rejected_qc_scale_and_anchor_drift"},
+      {"attemptId": "basic_3.body.v003", "status": "rejected_qc_profile_scale_drift"},
+      {"attemptId": "basic_3.body.v004", "status": "selected_candidate"}
+    ],
+    "fanAttempt": {"attemptId": "basic_3.fan.v002", "status": "selected_candidate"},
+    "gustSource": {
+      "attemptId": "basic_3.gust.v001",
+      "status": "reused_detached_vfx_study",
+      "note": "The v001 body branch was rejected; its independent fan-pressure VFX remained eligible for detached shape review."
+    }
+  },
+  "components": {
+    "body": {
+      "sheetPath": "basic-3-body/processed-v004/sheet-transparent.png",
+      "sha256": "sha256:92be47ab9d4df8905d877987a4e0a12bd138d83ccb0449bc4b4484cbeedd7d06",
+      "frames": 6,
+      "technicalQcPassed": true,
+      "bodyScaleCv": 0.04125148405736792,
+      "anchorYStd": 0.014759202119326324,
+      "profileBodyScaleDrift": 0.08736445571068696,
+      "edgeTouchCount": 0,
+      "pasteClampedCount": 0
+    },
+    "fan": {
+      "sheetPath": "basic-3-fan/processed-v002/sheet-transparent.png",
+      "sha256": "sha256:d3a8fcc0892f4a7faba748f4fad379d023a40f9254339c4bfc3c7f8b78f48351",
+      "frames": 6,
+      "technicalQcPassed": true,
+      "edgeTouchCount": 0,
+      "pasteClampedCount": 0,
+      "role": "mandatory readable physical fan silhouette in attack composite"
+    },
+    "gust": {
+      "sheetPath": "basic-3-gust/processed-v002/sheet-transparent.png",
+      "sha256": "sha256:f14c04bfa2e67c89b8f23875cf788d3da162dacc2c982a958d12775bef37f4bf",
+      "frames": 4,
+      "technicalQcPassed": true,
+      "sourceEdgeTouchOverride": true,
+      "sourceEdgeTouchFrames": [3, 4],
+      "outputEdgeTouchCount": 0,
+      "pasteClampedCount": 0,
+      "visualReview": "full contour retained after processing"
+    }
+  },
+  "preview": {
+    "gifPath": "preview/basic-3-composite-preview.gif",
+    "gifSha256": "sha256:a4752264666094b4790f0c1f84d61b93377327a314d8d8a387a29d1db87070bf",
+    "transparentSheetPath": "preview/basic-3-composite-sheet.png",
+    "peakFramePath": "preview/basic-3-peak-preview.png",
+    "presentationOnly": true,
+    "gameplayTimingAuthority": false
+  },
+  "artReview": {
+    "status": "rejected_by_user_motion_review",
+    "passed": false,
+    "observations": [
+      "Body v004 retains the locked compact approximately 3-head skeleton at target size and passes scale/root QC.",
+      "Processor QC did not prove combat feel; the six body poses read as an evenly spaced pose sequence rather than anticipation, release, contact, overshoot and recovery.",
+      "The physical fan is visible but does not maintain a convincing hand/grip/force relationship with the body, and the gust reads as detached from the fan-to-contact line.",
+      "The preview lacks an opponent reaction proxy, contact event and non-uniform frame durations, so body, fan and gust never form one causal attack.",
+      "Frame-step evidence and the v003 motion-block requirements are recorded in references/art-ai/combat-motion-packs/bleach-vs-naruto-itachi-EQLVj9Uf74Y-pack-001/README.md."
+    ]
+  },
+  "approval": {
+    "art": "rejected_motion",
+    "technical": "passed_candidate_qc_only",
+    "humanPaintOver": "pending",
+    "layeredSource": "pending",
+    "runtimeImport": "pending_user_run",
+    "ship": "blocked"
+  }
+}

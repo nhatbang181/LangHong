@@ -1,0 +1,9 @@
+Create one coherent side-view empty-hand LOW TURNING KICK body animation for the exact character master.
+
+Style profile `style.lang_hong.combat_pixel_inspired.v0_4_candidate` version `0.4.0`; representation `combat_animation`. Exactly `2x4/8`, row-major, solid `#FF00FF`.
+
+Image 1 locks exact identity/anatomy/costume. Image 2 locks 2x4 cell positions, camera distance, standing-equivalent scale, body root, supporting-foot line and padding. Change only the pose and never reproduce the guide.
+
+Frames: 1 empty-hand compact side guard; 2 pelvis lowers and support knee flexes; 3 kicking leg chambers close to body while arms counterbalance; 4 hip opens before lower leg release; 5 one fast passing pose at shin lane; 6 low ankle/shin contact extension with support foot and pelvis visibly taking reaction force; 7 leg follows through and replants; 8 return to guard.
+
+Keep the kick low and physically grounded, never a high kick, flying kick or spin jump. Root stays in place; one supporting shoe remains on the shared ground line. Body-only: no fan, wind ribbon, slash arc, projectile, impact, target, dust or shadow. Preserve exact bald side profile, one near eye, 3.7-head adult proportions, floral shirt, limb thickness, trousers and shoes. Same scale and central safe area. No text/borders/guides. Crisp connected pixel-inspired clusters, no painterly blur, dither or micro-noise.

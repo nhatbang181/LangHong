@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/contracts/realtime/state-frame-v1.schema.json",
+  "title": "StateFrameV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "tick", "checksum", "entities"],
+  "properties": {
+    "version": { "const": 1 },
+    "tick": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "checksum": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "entities": {
+      "type": "array",
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["entityId", "positionXQ", "positionYQ", "velocityXQ", "velocityYQ"],
+        "properties": {
+          "entityId": { "type": "integer", "minimum": 1, "maximum": 65535 },
+          "positionXQ": { "type": "integer", "minimum": -2147483648, "maximum": 2147483647 },
+          "positionYQ": { "type": "integer", "minimum": -2147483648, "maximum": 2147483647 },
+          "velocityXQ": { "type": "integer", "minimum": -2147483648, "maximum": 2147483647 },
+          "velocityYQ": { "type": "integer", "minimum": -2147483648, "maximum": 2147483647 }
+        }
+      }
+    }
+  }
+}

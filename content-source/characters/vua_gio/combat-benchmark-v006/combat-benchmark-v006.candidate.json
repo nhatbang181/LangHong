@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "combat_benchmark.vua_gio.v006.attacker_rough",
+  "createdAt": "2026-08-09",
+  "status": "revision_required_motion_semantics",
+  "runtimeEligible": false,
+  "canonicalSpec": "docs/features/combat/vua-gio-character-kit.md",
+  "styleProfile": {
+    "path": "config/art/style-profiles/lang-hong-combat-pixel-inspired.v0.3.json",
+    "profileId": "style.lang_hong.combat_pixel_inspired.v0_3_candidate",
+    "version": "0.3.0"
+  },
+  "references": {
+    "exactMaster": {
+      "path": "../../phase0_villager/combat-master-v001/deform-master-v004/processed-exact-side/combat_master-1.png",
+      "sha256": "626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9",
+      "role": "exclusive character identity and anatomy reference"
+    },
+    "anchor": {
+      "path": "references/attacker-anchor-3x5.png",
+      "role": "3x5 scale, root, feet-line and padding template"
+    },
+    "fan": {
+      "path": "../combat-benchmark-v002/basic-3-fan/processed-v002/sheet-transparent.png",
+      "role": "industrial cage, rotor, hub and base shape only"
+    },
+    "motionStudy": {
+      "path": "../../../../references/art-ai/combat-motion-packs/bleach-vs-naruto-kenshin-local-pack-002/reference-pack.json",
+      "role": "native-FPS anticipation, chain bridge, contact hold and low-to-high force analysis"
+    }
+  },
+  "chosenChoreography": {
+    "name": "Gat Rong -> Dat Quat -> Bat Luong",
+    "basic1": "empty-hand palm/forearm strike while the compact fan stays secured at the rear hip",
+    "basic2": "retrieve and place the fan on the ground; deployment is not a target strike",
+    "basic3": "remote command while the opened fan remains planted and becomes the force origin",
+    "recovery": "fan persists as a separate planted entity; no reel, retrieve or fold beat",
+    "root": "grounded sprite root remains stable; any forward displacement belongs to the simulation movement profile",
+    "targetPolicy": "no target, reaction or impact is baked into this attacker-plus-fan rough"
+  },
+  "grid": {
+    "rows": 3,
+    "columns": 5,
+    "uniqueDrawings": 15,
+    "order": "left_to_right_then_next_row",
+    "completeFrameSwap": true
+  },
+  "generationAttempts": [
+    {
+      "attemptId": "attacker_rough.raw.v001",
+      "path": "full-chain-attacker-rough/raw/raw-v001.png",
+      "sha256": "8CD84012725C039AC5A5960DFBBB86C5F8047E7EBCE6A373D253CACCDFF185F7",
+      "status": "rejected_visual_motion",
+      "reason": "D3-D4 use the opened floor fan as a forward battering ram, repeating a rejected choreography failure."
+    },
+    {
+      "attemptId": "attacker_rough.raw.v002",
+      "path": "full-chain-attacker-rough/raw/raw-v002.png",
+      "sha256": "DB5BD1BAB333B6108960DB472D349AF1274EC4590C374E5E38C2C621EB42FADF",
+      "status": "selected_rough_source",
+      "reason": "Basic 1 is empty-hand, Basic 2 deploys without target contact, and Basic 3 commands a persistent planted fan."
+    }
+  ],
+  "selectedOutput": {
+    "processorAttempt": "processed-v005-selected",
+    "sheet": "full-chain-attacker-rough/processed-v005-selected/sheet-transparent.png",
+    "sheetSha256": "E33AA2F5A24921CF07D33E5AB7040ADBFFBC35828C7D38E940C460236B6F8876",
+    "contactSheet": "full-chain-attacker-rough/processed-v005-selected/contact-sheet-labeled.png",
+    "contactSheetSha256": "5E21C28F37676433B47B52B205A421F53A383FC12C43F04C4219DB96F1EA3A3D",
+    "previewGif": "full-chain-attacker-rough/processed-v005-selected/preview-nonuniform.gif",
+    "previewGifSha256": "EB5A0996519807C01AF093D68E3C62AB3DCF98B66945FD67DEBD8EBA089E6C9D",
+    "prompt": "full-chain-attacker-rough/prompt-correction-v002.txt",
+    "pipelineMeta": "full-chain-attacker-rough/processed-v005-selected/pipeline-meta.json"
+  },
+  "qc": {
+    "frameCount": 15,
+    "emptyFrames": [],
+    "sourceEdgeTouchFrames": [[1, 4]],
+    "sourceEdgeOverrideReason": "D10 pointing hand is visually complete but reaches the raw virtual cell boundary.",
+    "outputEdgeTouchFrames": [],
+    "pasteClampedFrames": [],
+    "bodyScaleCv": 0.09883990691386192,
+    "anchorYStd": 0.04861555787169547,
+    "technicalContainment": "pass_with_reviewed_source_edge_override",
+    "productionScaleGate": "fail_body_scale_cv_above_0.08"
+  },
+  "previewCadenceMilliseconds": [160, 120, 50, 100, 110, 120, 50, 100, 120, 140, 80, 50, 120, 120, 180],
+  "review": {
+    "strengths": [
+      "No target, target reaction, impact or gust is present.",
+      "Basic 1 no longer treats the fan as a battering ram.",
+      "Basic 2 visibly retrieves, lowers and plants the fan.",
+      "Basic 3 keeps the fan planted and uses a readable remote/pointing command sequence.",
+      "The final recovery leaves the fan persistent instead of compressing a reel/fold beat."
+    ],
+    "pending": [
+      "User motion review of D1-D15 and non-uniform cadence.",
+      "Human identity review against the exact master at target size.",
+      "Correct body scale drift before any production frame family; current bodyScaleCv exceeds 0.08.",
+      "Separate body and fan layers after rough approval.",
+      "Generate fan/rotor states, gust/impact and target reaction only in later approved gates.",
+      "Human paint-over, layered source, rights approval and Unity validation."
+    ],
+    "userFeedback2026_08_09": {
+      "artAndProportion": "acceptable_for_rough",
+      "motionSemantics": "revision_required",
+      "issues": [
+        "Basic 1 should start with empty hands, then visibly retrieve/hold the fan during anticipation and strike the target with the fan.",
+        "The current row 2 mixes Basic 2 deployment with the first Basic 3 pose, so row meaning is unclear.",
+        "The current row 3 is only the remainder of Basic 3 instead of a self-contained action row."
+      ],
+      "replacementContract": "one row equals one complete attack: row 1 Basic 1, row 2 Basic 2, row 3 Basic 3"
+    }
+  },
+  "execution": {
+    "imageSource": "built_in_imagegen",
+    "processor": "generate2dsprite deterministic processor",
+    "unityOpened": false,
+    "unityImportCompileTest": "PENDING USER-RUN"
+  }
+}

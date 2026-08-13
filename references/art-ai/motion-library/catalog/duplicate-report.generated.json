@@ -1,0 +1,127 @@
+﻿{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-08-12T15:28:09.2040451Z",
+    "duplicateCount":  24,
+    "duplicates":  [
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-013-orange-haired-martial-artist-part-1",
+                           "relativePath":  "user-batch-007/action-sheets-preview/013-orange-haired-martial-artist-part-1.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-007.action-sheets-preview-025-blonde-book-character-action-sheet",
+                           "relativePath":  "user-batch-007/action-sheets-preview/025-blonde-book-character-action-sheet.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-011-blonde-book-character-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-008.action-sheets-preview-037-quadruped-beast-dark-part-1",
+                           "relativePath":  "user-batch-008/action-sheets-preview/037-quadruped-beast-dark-part-1.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-013-quadruped-beast-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-009.action-sheets-preview-033-blacksmith-seated-action-sheet",
+                           "relativePath":  "user-batch-009/action-sheets-preview/033-blacksmith-seated-action-sheet.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-004-seated-smith-idle-dialogue"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-028-dark-elf-caster-action-sheet",
+                           "relativePath":  "user-batch-010/action-sheets-preview/028-dark-elf-caster-action-sheet.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-028-white-haired-mage-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-029-dark-elf-swordsman-action-sheet",
+                           "relativePath":  "user-batch-010/action-sheets-preview/029-dark-elf-swordsman-action-sheet.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-029-elf-warrior-combat-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-030-dark-elf-rogue-action-sheet",
+                           "relativePath":  "user-batch-010/action-sheets-preview/030-dark-elf-rogue-action-sheet.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-030-dark-elf-warrior-combat-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-031-knight-blue-part-1",
+                           "relativePath":  "user-batch-010/action-sheets-preview/031-knight-blue-part-1.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-031-blue-knight-part-1"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-032-knight-blue-part-2",
+                           "relativePath":  "user-batch-010/action-sheets-preview/032-knight-blue-part-2.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-032-blue-knight-part-2"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-033-knight-red-part-1",
+                           "relativePath":  "user-batch-010/action-sheets-preview/033-knight-red-part-1.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-033-red-knight-part-1"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-034-knight-red-part-2",
+                           "relativePath":  "user-batch-010/action-sheets-preview/034-knight-red-part-2.png",
+                           "duplicateOf":  "motionref.user-batch-007.action-sheets-preview-034-red-knight-part-2"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-035-warrior-gray-part-1",
+                           "relativePath":  "user-batch-010/action-sheets-preview/035-warrior-gray-part-1.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-014-dark-haired-warrior-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-036-warrior-gray-part-2",
+                           "relativePath":  "user-batch-010/action-sheets-preview/036-warrior-gray-part-2.png",
+                           "duplicateOf":  "motionref.user-batch-006.action-sheets-preview-001-dark-haired-warrior-jump-attacks-hurt-dead"
+                       },
+                       {
+                           "id":  "motionref.user-batch-010.action-sheets-preview-040-heavy-rifle-soldier-part-2",
+                           "relativePath":  "user-batch-010/action-sheets-preview/040-heavy-rifle-soldier-part-2.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-001-shot-recharge-hurt-dead"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.action-sheets-preview-001-red-robed-swordswoman-combat-rest",
+                           "relativePath":  "user-batch-011/action-sheets-preview/001-red-robed-swordswoman-combat-rest.png",
+                           "duplicateOf":  "motionref.user-batch-008.action-sheets-preview-025-fire-mage-combat-rest"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.action-sheets-preview-002-red-robed-swordswoman-traversal-utility",
+                           "relativePath":  "user-batch-011/action-sheets-preview/002-red-robed-swordswoman-traversal-utility.png",
+                           "duplicateOf":  "motionref.user-batch-008.action-sheets-preview-026-fire-mage-mobility"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.action-sheets-preview-003-blonde-red-robed-lightning-combat-rest",
+                           "relativePath":  "user-batch-011/action-sheets-preview/003-blonde-red-robed-lightning-combat-rest.png",
+                           "duplicateOf":  "motionref.user-batch-008.action-sheets-preview-027-light-mage-combat-rest"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.action-sheets-preview-004-blonde-red-robed-traversal-utility",
+                           "relativePath":  "user-batch-011/action-sheets-preview/004-blonde-red-robed-traversal-utility.png",
+                           "duplicateOf":  "motionref.user-batch-008.action-sheets-preview-028-light-mage-mobility"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.action-sheets-preview-005-hooded-dark-caster-combat-rest",
+                           "relativePath":  "user-batch-011/action-sheets-preview/005-hooded-dark-caster-combat-rest.png",
+                           "duplicateOf":  "motionref.user-batch-008.action-sheets-preview-029-dark-mage-combat-rest"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.action-sheets-preview-006-hooded-dark-caster-traversal-utility",
+                           "relativePath":  "user-batch-011/action-sheets-preview/006-hooded-dark-caster-traversal-utility.png",
+                           "duplicateOf":  "motionref.user-batch-008.action-sheets-preview-030-dark-mage-mobility"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.animal-directional-sheets-preview-008-horse-foal-rabbit-rabbit-cub-directional-sheet-b-duplicate",
+                           "relativePath":  "user-batch-011/animal-directional-sheets-preview/008-horse-foal-rabbit-rabbit-cub-directional-sheet-b-duplicate.png",
+                           "duplicateOf":  "motionref.user-batch-011.animal-directional-sheets-preview-007-horse-foal-rabbit-rabbit-cub-directional-sheet-a"
+                       },
+                       {
+                           "id":  "motionref.user-batch-011.animal-directional-sheets-preview-010-goat-goatling-goose-gosling-directional-sheet-b-duplicate",
+                           "relativePath":  "user-batch-011/animal-directional-sheets-preview/010-goat-goatling-goose-gosling-directional-sheet-b-duplicate.png",
+                           "duplicateOf":  "motionref.user-batch-011.animal-directional-sheets-preview-009-goat-goatling-goose-gosling-directional-sheet-a"
+                       },
+                       {
+                           "id":  "motionref.user-batch-013.humanoid-combat-action-sheets-001-armored-shield-saber-fighter-action-sheet",
+                           "relativePath":  "user-batch-013/humanoid-combat-action-sheets/001-armored-shield-saber-fighter-action-sheet.png",
+                           "duplicateOf":  "motionref.user-batch-005.action-sheets-006-elf-warrior-action-sheet"
+                       },
+                       {
+                           "id":  "motionref.user-batch-014.slime-action-sheets-002-blue-slime-full-action-sheet-b-duplicate",
+                           "relativePath":  "user-batch-014/slime-action-sheets/002-blue-slime-full-action-sheet-b-duplicate.png",
+                           "duplicateOf":  "motionref.user-batch-014.slime-action-sheets-001-blue-slime-full-action-sheet-a"
+                       }
+                   ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "vua-gio.front-thrust-kick-v1.reference-selection",
+  "queryId": "vua-gio.front-thrust-kick-v1",
+  "decision": "NO_EXACT_MATCH_SUPPORT_REFS_ONLY",
+  "primary": null,
+  "secondary": [
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-026-schoolgirl-kick-action-sheet",
+      "role": "chamber_contact_recoil_order_only"
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-011-fox-kicker-attacks-hurt-dead",
+      "role": "support_leg_brace_and_contact_read_only"
+    },
+    {
+      "id": "motionref.user-batch-007.action-sheets-preview-014-orange-haired-martial-artist-part-2",
+      "role": "hip_rotation_contrast_and_reject_example"
+    }
+  ],
+  "learn": ["short chamber", "support leg brace", "clear extension", "immediate recoil"],
+  "doNotCopy": ["high-kick height", "roundhouse arc", "tail counterbalance", "source anatomy", "incomplete recovery"],
+  "gap": "No reviewed exact front-thrust-kick reference exists in the current 230-image library.",
+  "approvedBy": null,
+  "approvedAt": null
+}

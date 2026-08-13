@@ -1,0 +1,3 @@
+Create one in-place side-view walk family in an exact 2x4 grid. Identity authority is exact combat master v004; primary motion dictionary is the user-approved AutoSprite walk sheet; catalog refs contribute contact/down/passing/up mechanics only.
+
+Eight frames: near contact, near down, near passing, near up, far contact, far down, far passing, far up. Preserve near/far leg identity, arm/leg opposition, exact master anatomy, root, scale and feet line. Body only; no fan, FX, target, shadow or floor. Solid #FF00FF; no text, borders, guides or UI.

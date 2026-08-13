@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "bleach-vs-naruto-kenshin-local-pack-002",
+  "createdAt": "2026-08-09",
+  "purpose": "Native-FPS motion analysis for an attacker-only Vua Gio storyboard review; not an art or runtime source.",
+  "source": {
+    "kind": "user_supplied_local_gameplay_video",
+    "path": "D:\\2D_Game_new\\Combo king khủng của Kenshin và kĩ năng hồi máu[GAME Bleach VS Naruto].mp4",
+    "sha256": "236F739557DFBC39E1AE203D83ABEF08B567E00A5DED127601877AEFCB1EAB59",
+    "sizeBytes": 57138798,
+    "videoCodec": "h264",
+    "widthPixels": 728,
+    "heightPixels": 480,
+    "framesPerSecond": 30,
+    "frameRateMode": "constant",
+    "videoDurationSeconds": 479.266667,
+    "containerDurationSeconds": 479.399184,
+    "decodedFrameCount": 14378,
+    "timeBase": "1/15360",
+    "frameIndexConvention": "Zero-based decoded video frame. Timestamp in seconds equals frameIndex / 30."
+  },
+  "rightsAndUse": {
+    "classification": "external_user_supplied_reference",
+    "allowedUse": "local motion analysis and review only",
+    "conditioningAllowed": false,
+    "runtimeEligible": false,
+    "redistributionApproved": false
+  },
+  "characterInvariant": {
+    "exactMaster": "content-source/characters/phase0_villager/combat-master-v001/deform-master-v004/processed-exact-side/combat_master-1.png",
+    "completeFrameSwapOnly": true,
+    "mannequinAsArtReference": false,
+    "jointCutting": false,
+    "weightedMeshOrSpriteSkin": false
+  },
+  "supersededCandidate": {
+    "path": "content-source/characters/vua_gio/combat-benchmark-v005",
+    "status": "historical_rejected_motion_direction",
+    "use": "Failure-history only; not an accepted choreography or art-direction baseline."
+  },
+  "reviewOutputs": {
+    "playbackSpeed": "0.5x",
+    "gifFramesPerSecond": 15,
+    "gifFrameCoverage": "Every native 30 FPS source frame is represented once after 2x PTS expansion.",
+    "frameBreakdown": "frame-breakdown.csv"
+  },
+  "actions": [
+    {
+      "id": "r00-idle-guard",
+      "startFrame": 2164,
+      "endFrameInclusive": 2186,
+      "startTimestampSeconds": 72.133333,
+      "endTimestampSeconds": 72.866667,
+      "contactSheet": "actions/r00-idle-guard/contact-sheet-keyposes.png",
+      "slowGif": "actions/r00-idle-guard/slow-0.5x.gif"
+    },
+    {
+      "id": "r01-ground-chain",
+      "startFrame": 2394,
+      "endFrameInclusive": 2453,
+      "startTimestampSeconds": 79.8,
+      "endTimestampSeconds": 81.766667,
+      "contactSheet": "actions/r01-ground-chain/contact-sheet-keyposes.png",
+      "slowGif": "actions/r01-ground-chain/slow-0.5x.gif"
+    },
+    {
+      "id": "r02-rising-launcher",
+      "startFrame": 3007,
+      "endFrameInclusive": 3100,
+      "startTimestampSeconds": 100.233333,
+      "endTimestampSeconds": 103.333333,
+      "contactSheet": "actions/r02-rising-launcher/contact-sheet-keyposes.png",
+      "slowGif": "actions/r02-rising-launcher/slow-0.5x.gif"
+    },
+    {
+      "id": "r03-blocked-opener",
+      "startFrame": 3604,
+      "endFrameInclusive": 3617,
+      "startTimestampSeconds": 120.133333,
+      "endTimestampSeconds": 120.566667,
+      "contactSheet": "actions/r03-blocked-opener/contact-sheet-keyposes.png",
+      "slowGif": "actions/r03-blocked-opener/slow-0.5x.gif"
+    },
+    {
+      "id": "r04-confirmed-rush-launch",
+      "startFrame": 3618,
+      "endFrameInclusive": 3675,
+      "startTimestampSeconds": 120.6,
+      "endTimestampSeconds": 122.5,
+      "contactSheet": "actions/r04-confirmed-rush-launch/contact-sheet-keyposes.png",
+      "slowGif": "actions/r04-confirmed-rush-launch/slow-0.5x.gif"
+    }
+  ],
+  "analysisLimits": [
+    "The capture is 30 FPS; the source game's simulation and authored drawing rate are not inferred from the container FPS.",
+    "No clean, unambiguous Kenshin whiff was selected. Whiff behavior remains a gameplay/presentation branch contract, not fabricated video evidence.",
+    "Target motion is observation-only and must never be baked into attacker production sheets."
+  ]
+}

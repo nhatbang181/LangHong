@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "identity_master.phase0_villager.v001",
+  "status": "pending_human_art_review",
+  "canonStatus": "benchmark_candidate_only",
+  "owner": "art-character",
+  "recordedAtUtc": "2026-08-08T16:38:11.7711605Z",
+  "styleProfile": {
+    "profileId": "style.lang_hong.overworld_pixel_inspired.v0_3_candidate",
+    "version": "0.3.0",
+    "path": "../../../../config/art/style-profiles/lang-hong-overworld-pixel-inspired.v0.3.json"
+  },
+  "representation": "identity_master",
+  "identity": {
+    "intakeId": "identity-intake.phase0_villager.001",
+    "recordPath": "../quarantine/identity-intake-001/identity-intake-001.pending.json",
+    "rightsStatus": "user_confirmed_for_character_design",
+    "consentConfirmedInTask": true,
+    "traitsApplied": [
+      "adult Vietnamese male face cues",
+      "bald skeletal cranium",
+      "light patterned short-sleeve button-up shirt",
+      "black trousers",
+      "dark simple shoes"
+    ],
+    "rawPhotosAreRuntimeAssets": false
+  },
+  "mannequinDependency": {
+    "candidateId": "mannequin.lang_hong.overworld.standard_adult.v0_3",
+    "attemptId": "mannequin.v007",
+    "recordPath": "../../../style/mannequins/lang-hong-overworld-standard-adult-v0.3/mannequin-v0.3.candidate.json",
+    "use": "geometry_camera_scale_direction_and_feet_anchor"
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "attemptId": "identity_master.v001",
+    "rawPath": "generations/identity-master-raw-v001.png",
+    "rawSha256": "sha256:912ae9334de1832d98cab8c8922add5cb558d9bd37c360222a238b0c6203b0c2",
+    "promptPath": "generations/identity-master-v001.prompt.txt",
+    "promptSha256": "sha256:5caba67af94a0a2bff17525d87a7e561073809118b5fe21cd83dbce3bd61ab02"
+  },
+  "processing": {
+    "processor": "generate2dsprite",
+    "resampling": "nearest",
+    "paletteColors": 24,
+    "binaryAlpha": true,
+    "componentMode": "all",
+    "cellSizePx": 64,
+    "targetBodyHeightPx": 48,
+    "technicalQc": {
+      "passed": true,
+      "frameCount": 4,
+      "outputSubjectHeightMeanPx": 47.75,
+      "bodyScaleCv": 0.11020533155686926,
+      "bodyScaleCvLimit": 0.15,
+      "bodyScaleCvRationale": "Cardinal side views intentionally project a narrower body area than south/north; height and feet-anchor gates remain strict.",
+      "anchorYStd": 0.02063729610830569,
+      "anchorYStdLimit": 0.05,
+      "edgeTouchCount": 0,
+      "pasteClampedCount": 0,
+      "visibleRgbaColorCount": 24,
+      "alphaValues": [0, 255]
+    }
+  },
+  "output": {
+    "sheetPath": "processed-v001/sheet-transparent.png",
+    "sheetSha256": "sha256:d6e0aec881300ce0226b8f86634bc1fd8ad945d2ff3ce732e305334fa9156474",
+    "previewPath": "processed-v001/identity-master-preview-6x.png",
+    "previewSha256": "sha256:18242bc4a11e8f6acdd62a9ad567425ccd93ef6ff5d1735237d6fb0612c6f687",
+    "targetBackgroundPreviewPath": "processed-v001/identity-master-target-backgrounds.png",
+    "targetBackgroundPreviewSha256": "sha256:bcd057f67cf78b90c891963580b45f87eed454a28df6e84c1d8602b719888be2",
+    "selected": false,
+    "humanPaintOver": false,
+    "layeredSource": false,
+    "runtimeEligible": false
+  },
+  "artReview": {
+    "passed": false,
+    "status": "pending_user_review",
+    "directionGate": "passed_candidate_review",
+    "faceMarkerGate": "passed_candidate_review",
+    "identityGate": "pending_user_review",
+    "observations": [
+      "South keeps two readable eyes; west/east keep one near eye; north has no face markers at target size.",
+      "The bald cranium remains adult-sized rather than expanding into a chibi or hair-volume silhouette.",
+      "The light patterned shirt is simplified into sparse clusters that survive the 48 px target.",
+      "West/east remain near-90-degree side profiles; the one-pixel east/west width difference should be normalized during human paint-over or by mirroring the accepted side master."
+    ],
+    "reviewQuestions": [
+      "Approve the face likeness and bald silhouette as the identity direction?",
+      "Approve the light patterned shirt, black trousers and dark shoes as the base outfit?",
+      "Approve the current 48 px detail density before human paint-over and layered-source production?"
+    ]
+  },
+  "approval": {
+    "mannequinDirection": "approved_for_identity_spike",
+    "identityRights": "confirmed_by_user",
+    "art": "pending",
+    "technical": "passed_candidate_qc_only",
+    "humanPaintOver": "pending",
+    "layeredSource": "pending",
+    "ship": "blocked"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.attack-2-v1.reference-selection",
+  "queryId": "gio-vuong.attack-2-v1",
+  "decision": "SELECTED_FOR_ROUGH",
+  "primary": { "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet", "path": "references/art-ai/motion-library/user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png", "role": "two_hand_shove_startup_contact", "reason": "Only exact reviewed two-hand grounded extension; preserves the same stance language as J1 and J3." },
+  "secondary": [],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": "primary", "recovery": "storyboard-authored", "propOrFx": null },
+  "learn": ["hands gather before release", "back-leg drive", "front-leg brace"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "preview spacing"],
+  "rejectedCandidates": [],
+  "approvedBy": "user-data-priority-direction",
+  "approvedAt": "2026-08-10"
+}

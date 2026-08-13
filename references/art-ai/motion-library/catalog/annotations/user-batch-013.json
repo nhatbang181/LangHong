@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "annotationSetId": "user-batch-013.intake-review.v1",
+  "entries": [
+    {
+      "id": "motionref.user-batch-013.humanoid-combat-action-sheets-001-armored-shield-saber-fighter-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid", "armored_fighter"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "sword_attack", "hurt", "death"],
+      "props": ["shield", "saber"],
+      "mechanics": ["grounded", "weapon_arc", "shield_counterbalance", "alternating_support", "recoil", "collapse"],
+      "usefulFor": ["shield_sword_idle", "shield_walk", "saber_attack_sequence", "armored_hurt", "armored_death"],
+      "limitations": ["exact_duplicate_of_prior_entry", "mixed_actions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Exact duplicate of user-batch-005 elf warrior sheet; retained to preserve this intake."
+    },
+    {
+      "id": "motionref.user-batch-013.humanoid-combat-action-sheets-002-red-haired-archer-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid", "archer"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "bow_attack", "hurt", "death"],
+      "props": ["bow", "arrow"],
+      "mechanics": ["grounded", "draw_bow", "aim", "release", "projectile_separation", "alternating_support", "recoil", "collapse"],
+      "usefulFor": ["bow_idle", "archer_walk", "bow_draw_release", "archer_hurt", "archer_death"],
+      "limitations": ["projectile_baked_in_preview", "mixed_actions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Body, bow/arrow and projectile should be separated according to production needs."
+    },
+    {
+      "id": "motionref.user-batch-013.humanoid-combat-action-sheets-003-blonde-archer-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["humanoid", "archer"],
+      "views": ["side"],
+      "actions": ["idle", "walk", "bow_attack", "hurt", "death"],
+      "props": ["bow", "arrow"],
+      "mechanics": ["grounded", "draw_bow", "aim", "release", "projectile_separation", "alternating_support", "recoil", "collapse"],
+      "usefulFor": ["bow_idle", "archer_walk", "bow_draw_release", "arrow_trajectory", "archer_hurt", "archer_death"],
+      "limitations": ["projectile_baked_in_preview", "mixed_actions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Longer bow-release row with visible arrow separation."
+    },
+    {
+      "id": "motionref.user-batch-013.animal-directional-action-sheets-004-fox-directional-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "fox"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "hurt", "death"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "quadruped_gait", "alternating_support", "grounded", "hurt_flash", "collapse"],
+      "usefulFor": ["fox_direction_family", "quadruped_walk", "quadruped_run", "directional_hurt", "directional_death"],
+      "limitations": ["hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Useful for comparing front/back/side gait without treating the art as style authority."
+    },
+    {
+      "id": "motionref.user-batch-013.animal-directional-action-sheets-005-black-grouse-directional-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["bird", "grouse"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "flight", "hurt", "death"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "bird_walk", "wing_flap", "airborne", "grounded", "hurt_flash", "collapse"],
+      "usefulFor": ["bird_direction_family", "bird_walk", "flight_cycle", "directional_hurt", "directional_death"],
+      "limitations": ["mixed_airborne_and_grounded_states", "hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Airborne frames require a center/body anchor, not a grounded feet gate."
+    },
+    {
+      "id": "motionref.user-batch-013.animal-directional-action-sheets-006-deer-directional-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "deer"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "hurt", "death"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "quadruped_gait", "alternating_support", "grounded", "hurt_flash", "collapse"],
+      "usefulFor": ["deer_direction_family", "quadruped_walk", "quadruped_run", "directional_hurt", "directional_death"],
+      "limitations": ["hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Directional deer locomotion and reaction coverage."
+    },
+    {
+      "id": "motionref.user-batch-013.animal-directional-action-sheets-007-hare-directional-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "hare"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "run", "jumping_run", "hurt", "death"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "quadruped_gait", "body_compression", "airborne_arc", "landing", "hurt_flash", "collapse"],
+      "usefulFor": ["hare_direction_family", "hop_run", "jumping_run", "directional_hurt", "directional_death"],
+      "limitations": ["airborne_frames_need_action_specific_anchor", "hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Jumping-run should not be processed with grounded anchor thresholds."
+    },
+    {
+      "id": "motionref.user-batch-013.animal-directional-action-sheets-008-boar-directional-action-sheet",
+      "reviewStatus": "reviewed",
+      "subjectTypes": ["quadruped", "boar"],
+      "views": ["front", "back", "side"],
+      "actions": ["idle", "walk", "run", "charge_attack", "hurt", "death"],
+      "props": [],
+      "mechanics": ["directional_silhouette", "quadruped_gait", "head_drive", "forward_lunge", "grounded", "hurt_flash", "collapse"],
+      "usefulFor": ["boar_direction_family", "heavy_quadruped_walk", "boar_run", "boar_charge", "directional_hurt", "directional_death"],
+      "limitations": ["hurt_flash_is_preview_only", "multiple_directions_per_sheet", "motion_only_not_style", "preview_spacing_is_not_runtime_timing", "source_license_unverified"],
+      "notes": "Strong directional charge/weight reference; timing still requires authored review."
+    }
+  ]
+}

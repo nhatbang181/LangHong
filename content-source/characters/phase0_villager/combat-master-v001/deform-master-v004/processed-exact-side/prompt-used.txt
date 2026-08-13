@@ -1,0 +1,6 @@
+No new image generation was requested for this revision.
+
+Source role: user-approved visual master previously created by built-in OpenAI image generation.
+Invariant: preserve the bottom-left, screen-right side-view character exactly; do not redesign anatomy, silhouette, face, shirt, trousers or shoes.
+Processing only: extract the exact source cell, remove solid #FF00FF, resize with nearest-neighbor to a 256 px canvas, align feet, and preserve binary alpha.
+Runtime direction: one intact whole-body deformation mesh; no cut sprites at neck, elbow or knee.

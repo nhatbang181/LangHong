@@ -1,0 +1,12 @@
+Create a compact four-drawing empty-hand palm strike for the exact character master. Use only four genuinely unique mechanical poses; timing holds happen later and are not duplicate art.
+
+Style profile `style.lang_hong.combat_pixel_inspired.v0_4_candidate` version `0.4.0`; representation `combat_animation`. Exactly `2x2/4`, row-major, solid `#FF00FF`.
+
+Image 1 locks exact identity/anatomy/costume. Image 2 locks 2x2 cell positions, camera distance, standing-equivalent scale, body root, feet line and padding.
+
+1. GUARD: compact empty-hand side guard, balanced.
+2. WIND-UP: rear foot loaded, torso/shoulders visibly rotated away from target, striking open palm pulled tightly beside rear ribs with elbow behind torso; no forward palm yet.
+3. CONTACT: one decisive full palm thrust at chest lane; rear foot drives, pelvis leads, front leg braces.
+4. RECOVERY: elbow bent and palm halfway retracted, torso unwinding toward guard; clearly after contact and clearly different from pose 1.
+
+True side view facing screen-right. Preserve exact adult bald profile, one near eye, 3.7-head proportions, floral shirt, limb thickness, trousers and shoes. Same scale and feet line. Body-only: no fan, wind, aura, projectile, impact, target, dust, shadow, text, border or guide. Crisp connected project-native pixel-inspired clusters, hard binary edges, no blur/dither/noise.

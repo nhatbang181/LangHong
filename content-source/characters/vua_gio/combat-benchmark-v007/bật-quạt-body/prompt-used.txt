@@ -1,0 +1,9 @@
+Create one coherent side-view ELECTRONIC FAN DEPLOY MIME body animation for the exact character master. This sheet is attacker body only; the fan prop will be authored separately and composited later.
+
+Style profile `style.lang_hong.combat_pixel_inspired.v0_4_candidate` version `0.4.0`; representation `combat_animation`. Exactly `2x4/8`, row-major, solid `#FF00FF`.
+
+Image 1 locks exact identity/anatomy/costume. Image 2 locks 2x4 cell positions, camera distance, standing-equivalent scale, body root, feet line and padding. Change only the pose and never reproduce the guide.
+
+Frames: 1 empty-hand side guard; 2 rear hand reaches to the fixed rear-hip attachment point; 3 both hands come close to torso as if securely retrieving one compact device while pelvis begins to lower; 4 crouch and lower both hands toward one fixed point on the ground just ahead of the front foot; 5 low planted pose with hands stabilizing the same ground point; 6 one hand remains low as if opening a cage and pressing a visible housing switch while the free hand stays clear; 7 attacker withdraws both hands and shifts weight slightly rearward as if first airflow begins; 8 attacker returns to empty-hand guard while the deployed entity would remain at the fixed ground point.
+
+The invisible prop interaction must use one consistent hand path and one constant ground point. Do not make random pointing, summoning, casting or upward gestures. Root stays fixed and feet stay grounded. BODY ONLY: show no fan, handheld disc, paper fan, remote, wind, glow, projectile, impact, target, dust or shadow. Preserve exact bald side profile, one near eye, 3.7-head adult proportions, floral shirt, limb thickness, trousers and shoes. Same scale and safe area. No text/borders/guides. Crisp connected pixel-inspired clusters, no painterly blur, dither or micro-noise.

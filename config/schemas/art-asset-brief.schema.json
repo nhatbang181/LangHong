@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://langhong.game/schemas/art-asset-brief.schema.json",
+  "title": "Làng Hóng Non-character Art Asset Brief",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "briefId",
+    "assetId",
+    "assetVersion",
+    "catalogId",
+    "setId",
+    "status",
+    "canonStatus",
+    "owner",
+    "workingNameVi",
+    "assetClass",
+    "purpose",
+    "culturalContext",
+    "visual",
+    "geometry",
+    "states",
+    "referencePolicy",
+    "generation",
+    "technical",
+    "acceptance",
+    "outputs",
+    "createdAtUtc",
+    "updatedAtUtc"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "briefId": { "$ref": "#/$defs/stableId" },
+    "assetId": { "$ref": "#/$defs/stableId" },
+    "assetVersion": { "$ref": "#/$defs/semver" },
+    "catalogId": { "$ref": "#/$defs/stableId" },
+    "setId": { "$ref": "#/$defs/stableId" },
+    "status": { "enum": ["draft", "locked", "in_production", "approved", "retired"] },
+    "canonStatus": { "enum": ["benchmark_only", "candidate", "canon"] },
+    "owner": { "type": "string", "minLength": 3 },
+    "workingNameVi": { "type": "string", "minLength": 2 },
+    "assetClass": { "enum": ["environment", "prop", "character_costume", "crop", "fish", "vehicle", "ui"] },
+    "purpose": { "type": "string", "minLength": 8 },
+    "culturalContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["regionKitId", "ecologyId", "eraBandId", "spaceId", "function", "materialHistory", "evidenceGrade", "sensitivity"],
+      "properties": {
+        "regionKitId": { "$ref": "#/$defs/stableId" },
+        "ecologyId": { "$ref": "#/$defs/stableId" },
+        "eraBandId": { "$ref": "#/$defs/stableId" },
+        "spaceId": { "$ref": "#/$defs/stableId" },
+        "function": { "type": "string", "minLength": 4 },
+        "materialHistory": { "type": "string", "minLength": 8 },
+        "evidenceGrade": { "enum": ["primary", "museum_or_institution", "secondary", "memory_board", "pending"] },
+        "sensitivity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["level", "reviewOwner", "status"],
+          "properties": {
+            "level": { "enum": ["none", "community", "religion", "heritage", "conservation"] },
+            "reviewOwner": { "type": "string", "minLength": 2 },
+            "status": { "enum": ["not_required", "pending", "approved", "rejected"] }
+          }
+        }
+      }
+    },
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["styleProfileId", "projection", "silhouette", "construction", "paletteFamily", "lightDirection", "prohibitedElements"],
+      "properties": {
+        "styleProfileId": { "$ref": "#/$defs/stableId" },
+        "projection": { "const": "orthographic_3q_topdown" },
+        "silhouette": { "type": "string", "minLength": 5 },
+        "construction": { "type": "string", "minLength": 8 },
+        "paletteFamily": { "$ref": "#/$defs/stableId" },
+        "lightDirection": { "const": "screen_upper_left" },
+        "prohibitedElements": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["baseTilePx", "widthTiles", "heightTiles", "pivotPolicy", "collisionClass", "occlusionPolicy", "shadowPolicy"],
+      "properties": {
+        "baseTilePx": { "type": "integer", "minimum": 8 },
+        "widthTiles": { "type": "number", "exclusiveMinimum": 0 },
+        "heightTiles": { "type": "number", "exclusiveMinimum": 0 },
+        "pivotPolicy": { "enum": ["ground_contact_center", "cell_origin", "door_sill_center", "waterline_center", "ui_center"] },
+        "collisionClass": { "$ref": "#/$defs/stableId" },
+        "occlusionPolicy": { "type": "string", "minLength": 3 },
+        "shadowPolicy": { "type": "string", "minLength": 3 }
+      }
+    },
+    "states": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/semanticSlot" }
+    },
+    "referencePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["referenceRecordIds", "analysisOnlyMayCondition", "conditioningInputIds", "rightsReviewStatus", "allowArtistNamePrompts"],
+      "properties": {
+        "referenceRecordIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/stableId" }
+        },
+        "analysisOnlyMayCondition": { "const": false },
+        "conditioningInputIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/stableId" }
+        },
+        "rightsReviewStatus": { "enum": ["pending", "approved", "rejected"] },
+        "allowArtistNamePrompts": { "const": false }
+      }
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "allowedToolIds", "rawBackground", "oneRepresentationPerRawImage", "requireHumanPaintOver", "shipRawGeneration"],
+      "properties": {
+        "mode": { "enum": ["authored_tile_topology", "one_object_per_raw_image", "compact_family_pack", "accepted_master_derivation", "modular_kit", "character_matrix"] },
+        "allowedToolIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/stableId" }
+        },
+        "rawBackground": { "const": "#FF00FF" },
+        "oneRepresentationPerRawImage": { "const": true },
+        "requireHumanPaintOver": { "const": true },
+        "shipRawGeneration": { "const": false }
+      }
+    },
+    "technical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceFormat", "fileStem", "pixelsPerUnit", "filterMode", "compression", "mipMaps", "address", "addressablesGroup", "atlasId"],
+      "properties": {
+        "sourceFormat": { "enum": ["aseprite", "kra", "psb", "psd"] },
+        "fileStem": { "type": "string", "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)+_v[0-9]{3}$" },
+        "pixelsPerUnit": { "type": "integer", "minimum": 1 },
+        "filterMode": { "const": "point" },
+        "compression": { "enum": ["none", "platform_review_required"] },
+        "mipMaps": { "const": false },
+        "address": { "type": "string", "pattern": "^art/[a-z0-9_/-]+/v[0-9]{3}$" },
+        "addressablesGroup": { "$ref": "#/$defs/stableId" },
+        "atlasId": { "$ref": "#/$defs/stableId" }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requiredCaptures", "hardGates"],
+      "properties": {
+        "requiredCaptures": { "$ref": "#/$defs/nonEmptyStrings" },
+        "hardGates": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slot", "deliverable"],
+        "properties": {
+          "slot": { "$ref": "#/$defs/semanticSlot" },
+          "deliverable": { "type": "string", "minLength": 3 }
+        }
+      }
+    },
+    "createdAtUtc": { "type": "string", "format": "date-time" },
+    "updatedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["locked", "in_production", "approved"] } }, "required": ["status"] },
+      "then": {
+        "properties": {
+          "referencePolicy": {
+            "properties": { "rightsReviewStatus": { "const": "approved" } }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "stableId": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)+$" },
+    "semver": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "semanticSlot": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)*$" },
+    "nonEmptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2 }
+    }
+  }
+}

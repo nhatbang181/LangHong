@@ -1,0 +1,19 @@
+{
+  "name": "LangHong.SocialPartyShard.Application",
+  "rootNamespace": "LangHong.SocialPartyShard.Application",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.Foundation.ApplicationAbstractions",
+    "LangHong.SocialPartyShard.Domain",
+    "LangHong.SocialPartyShard.Contracts"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

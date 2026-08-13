@@ -1,0 +1,5 @@
+Edit the rig-parts-v002 atlas while preserving the same twelve parts, character identity, proportions, pixel-inspired rendering, colors, orientation, and exact cell order. Fix only layout safety and joint completeness.
+
+In row 3, move and if needed slightly uniformly scale down the far thigh in column 1 and near thigh in column 3 so every colored pixel is fully contained inside the central 60% of its own cell with generous solid #FF00FF padding above, below, left, and right. Ensure all other parts have at least 12% cell padding on every side.
+
+Do not shorten or thin the limbs. Do not remove the hidden hip/knee overlap tabs. Do not redesign any part. Do not add grid lines, labels, shadows, transparency, checkerboard, guides, or extra parts. Keep a completely flat solid #FF00FF magenta background and an exact evenly spaced 3x4 atlas.

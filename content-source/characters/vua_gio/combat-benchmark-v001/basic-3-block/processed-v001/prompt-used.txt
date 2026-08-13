@@ -1,0 +1,1 @@
+Create a separate four-frame 2x2 blocked impact for the fan-pressure family. Sequence: compressed guard contact; flattened oval ring; peak deflection with air splitting up/down and peeling left; collapse. FX only, no literal shield, body, fan prop, floor or UI. Solid #FF00FF; no text/guides/borders.

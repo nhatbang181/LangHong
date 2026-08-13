@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "queryId": "gio-vuong.attack-2-v1",
+  "hardConstraints": {
+    "reviewStatus": ["reviewed"],
+    "subjectTypes": ["humanoid"],
+    "views": ["side"],
+    "actions": ["two_hand_push"],
+    "mechanics": ["grounded", "two_hand_extension"]
+  },
+  "softPreferences": [
+    { "field": "mechanics", "values": ["weight_shift"], "weight": 3 },
+    { "field": "usefulFor", "values": ["push_startup", "push_contact"], "weight": 3 }
+  ],
+  "fallbackSteps": [],
+  "maxCandidates": 5
+}

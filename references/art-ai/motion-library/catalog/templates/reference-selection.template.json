@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "character.action.reference-selection",
+  "queryId": "",
+  "decision": "PENDING_HUMAN_REVIEW",
+  "primary": null,
+  "secondary": [],
+  "roles": {
+    "bodyMechanics": null,
+    "timing": null,
+    "contact": null,
+    "recovery": null,
+    "propOrFx": null
+  },
+  "learn": [],
+  "doNotCopy": [],
+  "rejectedCandidates": [],
+  "approvedBy": null,
+  "approvedAt": null
+}

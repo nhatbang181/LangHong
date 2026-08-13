@@ -1,0 +1,15 @@
+Use case: stylized-concept
+Asset type: project-native overworld mannequin, benchmark candidate
+Style profile: style.lang_hong.overworld_pixel_inspired.v0_2_candidate / 0.2.0
+Representation: mannequin
+Input image: the project-owned geometry-only guide controls the exact invisible 2x2 cell layout, body height, three-head anatomy, shoulder and hip widths, joint positions, feet baselines, centering, safe padding and view order. Do not reproduce guide marks.
+
+Create exactly four clean neutral adult mannequin sprites. View order: top-left south/front 3/4, top-right west 3/4, bottom-left east 3/4, bottom-right north/back 3/4.
+
+Use the same gender-neutral adult mannequin in all cells. No identity, facial features, hair, hat, costume or accessories. Use a compact angular adult cranium, short neck, shoulders approximately 1.35 cranium widths, hips approximately 1.0 cranium width, tapered torso, arms reaching hips, visibly separated legs with knees at the guide landmarks and small grounded feet. Preserve the guide's three-skeletal-head standing height. Do not enlarge the cranium beyond the guide ellipse.
+
+Use clean medium-resolution pixel-inspired 2D overworld art, orthographic 3/4 top-down, four cool-gray value steps, deliberate connected pixel clusters, selective one-logical-pixel dark blue-violet outline, subtle upper-left light and lower-right cool shadow. Use simple block construction with no muscle rendering.
+
+Use a perfectly flat solid #FF00FF background. Exactly four figures, full bodies, identical anatomical scale, same camera distance, grounded feet line and generous magenta padding. One representation only. No text, labels, UI, visible grid, borders, measurement marks, guide colors, floor plane, cast shadows or watermark.
+
+Avoid tall realistic 6-to-8-head anatomy, baby or child, cute chibi, toy-like body, oversized round head, inflated bald cranium, compressed or stubby legs, realistic muscles, photographic rendering, painterly brushwork, chunky retro pixels, pure-black uniform internal outlines, stippling, sprayed micro-noise, uniform dithering, gradients, antialias blur and resize-filter blur.

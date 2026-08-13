@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "propref.glade-objects-pack-001",
+  "title": "Glade objects reference pack 001",
+  "receivedAt": "2026-08-12",
+  "assetFamily": "environment_prop",
+  "subfamily": "glade_forest_biome",
+  "purpose": "Internal analysis reference for glade biome motifs, size progressions and prop hierarchy.",
+  "source": { "classification": "user_supplied_reference", "title": "unknown", "author": "unknown", "tool": "unknown", "sourceUrl": null, "licenseStatus": "unverified" },
+  "rights": { "classification": "user_supplied_reference_unverified", "allowedRoles": ["analysis_only"], "visualConditioningAllowed": false, "trainingAllowed": false, "runtimeEligible": false, "marketingEligible": false, "identityAuthority": false, "styleAuthority": false },
+  "entries": [
+    { "id": "propref.glade001.showcase", "path": "images/01-glade-objects-showcase-sheet.png", "sha256": "FDE26F7078227718927EA414D9F5FCF99032B0FAA9A786DF5AC67356372F69D0", "dimensions": [720, 480], "semanticTags": ["glade", "flower", "scarecrow", "wood_totem", "guardian_statue", "mushroom_house"], "usefulFor": ["glade_prop_taxonomy", "silhouette_hierarchy", "biome_motif"], "limitations": ["mixed_prop_scales", "contains_building_scale_objects", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.glade001.flowers-houses-scarecrows", "path": "images/02-glade-flowers-houses-scarecrows-size-variants.png", "sha256": "89587D80AE173D9F397B7C3693253BF1AC535967CCB173B37A13EE398CB3B6D2", "dimensions": [720, 480], "semanticTags": ["glade", "flower", "wheat", "sunflower", "turf_house", "scarecrow", "size_variants"], "usefulFor": ["flower_size_progression", "glade_set_dressing", "house_family"], "limitations": ["contains_building_scale_objects", "large_props_require_one_by_one_authoring", "not_runtime_footprint_authority", "source_license_unverified"] },
+    { "id": "propref.glade001.mushroom-totem-trees", "path": "images/03-glade-mushroom-totem-tree-size-variants.png", "sha256": "04CF5FE668D510E8986A055DF585D123B17EB38FCB869ED8B6B436199B09E355", "dimensions": [720, 480], "semanticTags": ["glade", "mushroom_house", "flower", "guardian_statue", "wood_totem", "fruit_tree", "size_variants"], "usefulFor": ["landmark_to_small_variant", "totem_family", "tree_size_progression"], "limitations": ["collision_bearing_objects", "requires_one_by_one_production_authoring", "baked_rgb_background", "source_license_unverified"] },
+    { "id": "propref.glade001.mushroom-totem-trees-resubmitted-duplicate", "path": "images/04-mushroom-totem-tree-size-variants-resubmitted-duplicate.png", "sha256": "04CF5FE668D510E8986A055DF585D123B17EB38FCB869ED8B6B436199B09E355", "dimensions": [720, 480], "semanticTags": ["glade", "mushroom_house", "guardian_statue", "wood_totem", "fruit_tree", "size_variants", "exact_duplicate"], "usefulFor": ["intake_preservation"], "limitations": ["exact_duplicate_of_propref.glade001.mushroom-totem-trees", "source_license_unverified"] }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "characterId": "gio_vuong",
+  "selection": "candidate-b-patterned-shirt",
+  "selectedBy": "user",
+  "selectedAt": "2026-08-10",
+  "canonicalPath": "content-source/characters/gio_vuong/combat-master-v001/processed-exact-side/combat_master-1.png",
+  "sha256": "45FCD7FE736603B59FF98E2D5E4801C91952C60BB88370BDB53E143AAFD8CDA1",
+  "authority": ["identity", "outfit", "proportion", "camera", "rendering"],
+  "productionReady": false,
+  "notes": "Accepted as the exact identity master for rough complete-frame animation generation. Human pixel cleanup and release approvals remain required."
+}

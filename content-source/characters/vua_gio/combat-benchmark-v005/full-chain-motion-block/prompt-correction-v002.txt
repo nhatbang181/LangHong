@@ -1,0 +1,5 @@
+Containment correction for raw v001.
+
+Preserve the exact 16-cell order, character identities, poses, fan/cable states, target trajectory and colors. Uniformly reduce/reposition the complete paired composition in every cell to the central 72% width/height, leaving at least 12–14% uninterrupted `#FF00FF` padding on all four sides. Apply one camera-distance reduction to all cells; do not rescale frames independently. Keep attacker ground baseline and target airborne trajectory. Use the 4×4 guide only for invisible slot geometry; reproduce no boxes, lines, labels, borders or white background.
+
+Output remains exactly 4×4/16 chronological cells, solid flat `#FF00FF`, no text/UI/mannequin/jointed parts, and nothing may touch or cross a cell boundary.

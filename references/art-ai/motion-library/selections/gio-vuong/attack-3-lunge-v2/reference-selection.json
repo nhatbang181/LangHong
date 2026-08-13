@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.attack-3-lunge-v2.reference-selection",
+  "queryId": "gio-vuong.attack-3-lunge-v2",
+  "decision": "PENDING_HUMAN_REVIEW",
+  "primary": {
+    "id": "motionref.user-batch-007.action-sheets-preview-045-spear-monk-part-1",
+    "path": "references/art-ai/motion-library/user-batch-007/action-sheets-preview/045-spear-monk-part-1.png",
+    "role": "advancing_lunge_finisher",
+    "reason": "Sole exact side-view match with readable compression, drive and long advancing contact."
+  },
+  "secondary": [
+    {
+      "id": "motionref.user-batch-010.action-sheets-preview-022-female-wind-projectile-sheet",
+      "role": "wind_direction_and_body_fx_separation_only"
+    }
+  ],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": "primary", "recovery": "storyboard-authored", "propOrFx": "secondary mechanics only" },
+  "learn": ["deep compression", "advancing root drive", "long tip-first contact", "wind helix direction"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "source spear design", "female caster body pose", "baked source FX"],
+  "rejectedCandidates": [],
+  "approvedBy": null,
+  "approvedAt": null
+}

@@ -1,0 +1,31 @@
+name: validate-foundation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  fast-gates:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Validate documentation
+        shell: pwsh
+        run: ./tools/validation/validate-docs.ps1
+
+      - name: Validate repository contracts and assembly boundaries
+        shell: pwsh
+        run: ./tools/validation/validate-repo.ps1
+
+  # Unity compile/tests/build are enabled after a private isolated Unity runner
+  # or Unity Build Automation is configured. Do not expose a licensed runner to
+  # untrusted public pull requests.

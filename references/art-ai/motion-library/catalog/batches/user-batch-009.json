@@ -1,0 +1,1708 @@
+﻿{
+    "schemaVersion":  1,
+    "batchId":  "user-batch-009",
+    "generatedAt":  "2026-08-12T15:28:07.9638788Z",
+    "entries":  [
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-001-green-spear-fighter-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/001-green-spear-fighter-part-1.png",
+                        "sha256":  "08e9f8a5a29d44a3f93fc98c8ee6e4536af4cd8d2408de2b2cd654902d676929",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-002-green-spear-fighter-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/002-green-spear-fighter-part-2.png",
+                        "sha256":  "cc9766f66653eda4abef669c4facfec8049756a6d8167ff71e3581193540df88",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-003-goblin-slinger-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/003-goblin-slinger-part-1.png",
+                        "sha256":  "3d27c0243f12c007216a1797bf15f82a873e6b6f702059bc54bc2f26be5da2b9",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-004-goblin-slinger-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/004-goblin-slinger-part-2.png",
+                        "sha256":  "68c932c24d353c827f22d27e13e5006baa4d9a3bdc98e85622e7d0b5536f186e",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-005-fire-mage-black-robe-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/005-fire-mage-black-robe-part-1.png",
+                        "sha256":  "c85d59c7c559d6c4e306dc17e40375f09f10b48c76e015ab006bb561d8a66fbb",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-006-fire-mage-black-robe-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/006-fire-mage-black-robe-part-2.png",
+                        "sha256":  "1dbada405fc166fc56077f6d937885f10930d20c0fa86c1a3319ee329b4697c2",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-007-dual-club-monk-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/007-dual-club-monk-part-1.png",
+                        "sha256":  "840352f90cc848fe56aae2ca2c89fca557a3b57172802be9cf9000186860f082",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-008-dual-club-monk-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/008-dual-club-monk-part-2.png",
+                        "sha256":  "da1f89d2daddb3d85ec0e7d9a9f7e9ecf4317152fb799ebd1140a2467c2f9679",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-009-hooded-caster-green-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/009-hooded-caster-green-part-1.png",
+                        "sha256":  "b796c3c5760a50f09da27539144a976060e816ec9cd0c4f75ab9d0810be079e7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-010-hooded-caster-green-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/010-hooded-caster-green-part-2.png",
+                        "sha256":  "543871047e096754884e3fe5f19c1896bcfbeaaa0988461d0545c28579707440",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-011-sword-shield-warrior-orange-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/011-sword-shield-warrior-orange-part-1.png",
+                        "sha256":  "803fc07a92d9e8fdc2c96d6a47fea6cb63d7c16c948f4858ce4eb00d55fdd2ab",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-012-sword-shield-warrior-orange-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/012-sword-shield-warrior-orange-part-2.png",
+                        "sha256":  "f607ce4a6847d506f109492084386fc959cc72b76c0de364f57568a51dd22863",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-013-dual-weapon-warrior-blonde-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/013-dual-weapon-warrior-blonde-part-1.png",
+                        "sha256":  "3060683515cd3374038c215b1b06d68fb3e7d988876dfe57b3a7d9e3703f5497",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-014-dual-weapon-warrior-blonde-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/014-dual-weapon-warrior-blonde-part-2.png",
+                        "sha256":  "67b0036d77ca9880d431f35b9cb40daef0ac72782a3b02803bbe38788026f2a1",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-015-curved-sword-warrior-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/015-curved-sword-warrior-part-1.png",
+                        "sha256":  "96321f92ff4d08fd6a1572f8050aa98b8bc00dcce990f32f7a9445e1218c2d9f",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-016-curved-sword-warrior-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/016-curved-sword-warrior-part-2.png",
+                        "sha256":  "e3920121d6d86162852a3ade5e882d6a85c4380c887dc694e9ad8321ff86e52d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-017-gladiator-no-helmet-combat",
+                        "relativePath":  "user-batch-009/action-sheets-preview/017-gladiator-no-helmet-combat.png",
+                        "sha256":  "94365d67215c0625dd43251d198530e478744787a8b7f70521e35d65bb82cba9",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-018-gladiator-no-helmet-locomotion",
+                        "relativePath":  "user-batch-009/action-sheets-preview/018-gladiator-no-helmet-locomotion.png",
+                        "sha256":  "a18146738fa8410b8db23daf094882c6db696d21b48a767aed80411eb2d8108d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-019-gladiator-helmet-combat",
+                        "relativePath":  "user-batch-009/action-sheets-preview/019-gladiator-helmet-combat.png",
+                        "sha256":  "a3230f40165c6675f7f805956332b6e34a95420bfa209594fb3ad3f9363f05d5",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-020-gladiator-helmet-locomotion",
+                        "relativePath":  "user-batch-009/action-sheets-preview/020-gladiator-helmet-locomotion.png",
+                        "sha256":  "e3e65e80a546895d1bf4720e955ebdcfe79139309460c2e21f5a52d2f9d4b337",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-021-cloaked-mage-red-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/021-cloaked-mage-red-part-1.png",
+                        "sha256":  "bb3b1fe7c456e78b0fc115f6c1f33f2afd21732b0014018802cc5e42e77facc5",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-022-cloaked-mage-red-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/022-cloaked-mage-red-part-2.png",
+                        "sha256":  "ec989423c45e5b173430027723c8fc50003dc7dca958531fd745cc0605876b9a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-023-staff-warrior-green-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/023-staff-warrior-green-part-1.png",
+                        "sha256":  "605641ec3eff25d038054ab1cd8cba7615cb0bd21d3deb930b366af1c844f63d",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "idle",
+                                        "walk",
+                                        "run",
+                                        "jump",
+                                        "staff_carry"
+                                    ],
+                        "props":  [
+                                      "staff",
+                                      "polearm"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "two_hand_grip",
+                                          "alternating_support",
+                                          "weapon_counterbalance"
+                                      ],
+                        "usefulFor":  [
+                                          "weapon_idle",
+                                          "weapon_walk",
+                                          "weapon_run",
+                                          "weapon_secondary_lag"
+                                      ],
+                        "limitations":  [
+                                            "staff_has_no_blade",
+                                            "different_character_proportions",
+                                            "motion_only_not_style"
+                                        ],
+                        "notes":  "Gió Vương: secondary locomotion/counterbalance reference after spear-specific rows.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-024-staff-warrior-green-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/024-staff-warrior-green-part-2.png",
+                        "sha256":  "8d4ec6993b74bf868000a665d4c5baece14088ca8391b02ce7fc323582bed406",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "reviewed",
+                        "subjectTypes":  [
+                                             "humanoid"
+                                         ],
+                        "views":  [
+                                      "side"
+                                  ],
+                        "actions":  [
+                                        "staff_sweep",
+                                        "staff_thrust",
+                                        "magic_cast",
+                                        "hurt",
+                                        "dead"
+                                    ],
+                        "props":  [
+                                      "staff",
+                                      "polearm"
+                                  ],
+                        "mechanics":  [
+                                          "grounded",
+                                          "two_hand_grip",
+                                          "hip_rotation",
+                                          "wide_sweep",
+                                          "linear_thrust",
+                                          "follow_through",
+                                          "recoil"
+                                      ],
+                        "usefulFor":  [
+                                          "sweep_anticipation",
+                                          "sweep_contact_arc",
+                                          "sweep_follow_through",
+                                          "short_thrust"
+                                      ],
+                        "limitations":  [
+                                            "staff_has_no_blade",
+                                            "cast_row_not_melee_timing",
+                                            "motion_only_not_style"
+                                        ],
+                        "notes":  "Gió Vương: primary sweep mechanics; redraw with the selected improvised polearm and exact master.",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-025-heavy-mace-fighter-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/025-heavy-mace-fighter-part-1.png",
+                        "sha256":  "0b9ab4eb909dec13734620d4a588c7da343b3dc84fae7ad1c71389161840446a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-026-heavy-mace-fighter-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/026-heavy-mace-fighter-part-2.png",
+                        "sha256":  "b857372d887df20e79d337f56d042b70fa5acbab0e9f0bc07c8ea36d777d3d8a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-027-pickaxe-fighter-red-part-1",
+                        "relativePath":  "user-batch-009/action-sheets-preview/027-pickaxe-fighter-red-part-1.png",
+                        "sha256":  "149eaeece9090ff00643ee7596de0117018a0180a464efc6c4ea60fb216ccca7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-028-pickaxe-fighter-red-part-2",
+                        "relativePath":  "user-batch-009/action-sheets-preview/028-pickaxe-fighter-red-part-2.png",
+                        "sha256":  "ad375a1c93e108ddf138d4f0f0bf41cb00e5bea28d52bdee00dd2d4aaad3f60a",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-029-villager-male-green-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/029-villager-male-green-action-sheet.png",
+                        "sha256":  "5e30abba1938afde2beab6e8b249b69080c88841a96d778b43323acad9460d22",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-030-villager-male-green-protect",
+                        "relativePath":  "user-batch-009/action-sheets-preview/030-villager-male-green-protect.png",
+                        "sha256":  "542d0b24b48c373c4c042e9346ab0f9207b9b0cfc6d22624e54e96866a583c65",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-031-villager-female-dark-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/031-villager-female-dark-action-sheet.png",
+                        "sha256":  "33a9c811bf53daea8d6f0fec16ff5812ab49a0bf0597ce417b19dab4aea9bd0f",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-032-villager-female-dark-protect",
+                        "relativePath":  "user-batch-009/action-sheets-preview/032-villager-female-dark-protect.png",
+                        "sha256":  "8b0dca5d4637ea032ff3c635affe5ad2539d387b3fa8d29710ab655dd8012a16",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-033-blacksmith-seated-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/033-blacksmith-seated-action-sheet.png",
+                        "sha256":  "afc058de4f24f91d8c2ab0559ca62817e2fac1a4b8880585e807612afa676618",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  "motionref.user-batch-005.action-sheets-004-seated-smith-idle-dialogue",
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-034-merchant-female-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/034-merchant-female-action-sheet.png",
+                        "sha256":  "94cb355489a840d650929f3c95de29588822ca0c9baf8a02169c5439acf855fb",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-035-merchant-male-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/035-merchant-male-action-sheet.png",
+                        "sha256":  "f5ab58b5292562e7f3e89bfb391dd2e508ee0b11918b352a1bf9531a89e5968e",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-036-merchant-bald-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/036-merchant-bald-action-sheet.png",
+                        "sha256":  "0adb4ca2ed48d2849c1f48578849c468f4cab622e32ae986a6c9259b3a453c1f",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-037-mimic-chest-action-sheet",
+                        "relativePath":  "user-batch-009/action-sheets-preview/037-mimic-chest-action-sheet.png",
+                        "sha256":  "370910370dd28b00a75632b2ef166ead9b80246464c0fa914d876593a8429716",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    },
+                    {
+                        "schemaVersion":  1,
+                        "id":  "motionref.user-batch-009.action-sheets-preview-038-mimic-chest-dead",
+                        "relativePath":  "user-batch-009/action-sheets-preview/038-mimic-chest-dead.png",
+                        "sha256":  "4c0af3c79c18e755c8631703170b679082a09194d0d6713341b6b0831b5cf6c7",
+                        "dimensions":  {
+                                           "width":  720,
+                                           "height":  480
+                                       },
+                        "duplicateOf":  null,
+                        "reviewStatus":  "unreviewed",
+                        "subjectTypes":  [
+
+                                         ],
+                        "views":  [
+
+                                  ],
+                        "actions":  [
+
+                                    ],
+                        "props":  [
+
+                                  ],
+                        "mechanics":  [
+
+                                      ],
+                        "usefulFor":  [
+
+                                      ],
+                        "limitations":  [
+
+                                        ],
+                        "notes":  "",
+                        "rights":  {
+                                       "classification":  "user_supplied_reference_unverified",
+                                       "allowedRoles":  [
+                                                            "analysis_only"
+                                                        ],
+                                       "visualConditioningAllowed":  false,
+                                       "runtimeEligible":  false
+                                   },
+                        "identityAuthority":  false,
+                        "styleAuthority":  false
+                    }
+                ]
+}

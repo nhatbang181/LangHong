@@ -1,0 +1,1 @@
+styleProfile=style.lang_hong.overworld_pixel_inspired.v0_3_candidate;version=0.3.0;representation=identity_master;attempt=identity_master.v001;rights=confirmed_user_2026-08-08

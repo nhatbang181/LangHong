@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "combat_benchmark.vua_gio.full_chain_target_continuity.v005",
+  "status": "pending_user_full_chain_motion_review",
+  "canonStatus": "paired_motion_block_candidate_only",
+  "owner": "art-character-vfx",
+  "recordedAtUtc": "2026-08-09T00:00:00Z",
+  "canonicalSpec": "docs/features/combat/vua-gio-character-kit.md#1031-v005-full-chain-paired-storyboard--required-before-regeneration",
+  "styleProfile": {
+    "profileId": "style.lang_hong.combat_pixel_inspired.v0_3_candidate",
+    "version": "0.3.0",
+    "path": "../../../config/art/style-profiles/lang-hong-combat-pixel-inspired.v0.3.json",
+    "sha256": "sha256:955d667017dbf910b3d73f5c2e37738ab66571f3e07d48e6342b51f28966e12d"
+  },
+  "references": {
+    "attackerMaster": {
+      "id": "combat_deform_master.phase0_villager.v004",
+      "path": "../phase0_villager/combat-master-v001/deform-master-v004/processed-exact-side/combat_master-1.png",
+      "sha256": "sha256:626acf073559566d3f46f0e76f779eef6d04436a8db7f6177c13ae3d1ff10af9"
+    },
+    "targetProxy": {
+      "role": "intact_complete_frame_skin_variant_not_mannequin",
+      "path": "../phase0_villager/combat-master-v001/deform-master-v004/variants/skin-b/body-complete.png",
+      "sha256": "sha256:ee9c3d1c34e84cc4b7e57853e3078861f73383939c842ab724931231c02073ba"
+    },
+    "fan": {
+      "path": "../combat-benchmark-v002/basic-3-fan/processed-v002/sheet-transparent.png",
+      "sha256": "sha256:d3a8fcc0892f4a7faba748f4fad379d023a40f9254339c4bfc3c7f8b78f48351"
+    },
+    "layoutGuide": {
+      "path": "references/full-chain-layout-guide-4x4.png",
+      "sha256": "sha256:17be31857cfee4db57d808996abeb6a16a93932d59fb78379d32710ddb231008"
+    },
+    "mannequinUsed": false
+  },
+  "generation": {
+    "toolId": "openai.gpt-image-2",
+    "surface": "builtin_imagegen",
+    "processor": "generate2dsprite",
+    "representation": "combat_animation_motion_block_composite",
+    "grid": {"rows": 4, "columns": 4, "frames": 16},
+    "promptPath": "full-chain-motion-block/prompt-used.txt",
+    "promptSha256": "sha256:bc104c5136827b73c77cc60a7f429219c5d17f743c5158a54f87deb29ea12860",
+    "attempts": [
+      {
+        "attemptId": "full_chain.raw.v001",
+        "status": "rejected_technical_containment",
+        "rawPath": "full-chain-motion-block/raw/raw-v001.png",
+        "sha256": "sha256:f948879a94150cca9c10aceb943bb7e055e38371f136178318cc54dbd516640e",
+        "reason": "six cells clamped/touched output and four top-row subjects touched source-cell edges"
+      },
+      {
+        "attemptId": "full_chain.raw.v002",
+        "status": "selected_base_with_frame_8_replacement",
+        "rawPath": "full-chain-motion-block/raw/raw-v002.png",
+        "sha256": "sha256:0cd716325ef2c0623c48f2504471a2e10f778f8ba3676e7f466d24dc720b0209",
+        "reason": "uniform containment edit passed after one shared 0.80 preserve-scale process; frame 8 lost attacker and required a generated bridge replacement"
+      },
+      {
+        "attemptId": "full_chain.raw.v003",
+        "status": "rejected_art_prop_continuity",
+        "rawPath": "full-chain-motion-block/raw/raw-v003.png",
+        "sha256": "sha256:bada709862bd05256e1bcb3bbb0f84fdc82c9351fb9e11cf374e33b547c57c95",
+        "reason": "attacker restored in frame 8 but planted fan disappeared"
+      },
+      {
+        "attemptId": "full_chain.raw.v004",
+        "status": "rejected_art_prop_continuity",
+        "rawPath": "full-chain-motion-block/raw/raw-v004.png",
+        "sha256": "sha256:75e9d5ec7a64c8472be4de650b6cd3b613774ea744c56c9c63ab3e24f934cc89",
+        "reason": "second surgical sheet edit still omitted the planted fan in frame 8"
+      }
+    ],
+    "baseProcessedPath": "full-chain-motion-block/processed-v002-scale-v002",
+    "bridgeFrame": {
+      "sourceEndpoints": [7, 9],
+      "promptPath": "full-chain-motion-block/bridge-frame-8/prompt-used.txt",
+      "promptSha256": "sha256:88dc64b3b28fa55d501fc2c30a6ebab1874dcc0dfc0b9cb531def4f16bf359b3",
+      "rawPath": "full-chain-motion-block/bridge-frame-8/raw/raw-v001.png",
+      "rawSha256": "sha256:85b185b0d2892b4c0bd6f3bb15a099b65f44ce4bb326243c1110646fe0389000",
+      "processedPath": "full-chain-motion-block/bridge-frame-8/processed-v002-scale/full_chain_bridge-1.png",
+      "processedSha256": "sha256:eed1552203617d85d3985cdddecafe43b133b88abb1e06ff54a71cf172a55259",
+      "status": "selected_motion_bridge_candidate_only"
+    },
+    "selectedFramesPath": "full-chain-motion-block/selected-frames-v001",
+    "assemblyScript": {
+      "path": "build_motion_preview.py",
+      "sha256": "sha256:6a17dbeea5ff222e8211ee414861fa5203471e366a8c51f8d4e1e48dfd38c69e"
+    }
+  },
+  "technicalQc": {
+    "baseProcess": {
+      "path": "full-chain-motion-block/processed-v002-scale-v002/pipeline-meta.json",
+      "validFrameCount": 16,
+      "emptyFrameCount": 0,
+      "sourceEdgeTouchCount": 0,
+      "outputEdgeTouchCount": 0,
+      "pasteClampedCount": 0,
+      "uniformFitScale": 0.80,
+      "scaleStrategy": "preserve"
+    },
+    "bridgeProcess": {
+      "path": "full-chain-motion-block/bridge-frame-8/processed-v002-scale/pipeline-meta.json",
+      "validFrameCount": 1,
+      "emptyFrameCount": 0,
+      "outputEdgeTouchCount": 0,
+      "pasteClampedCount": 0
+    },
+    "selectedFrameSet": {
+      "frameCount": 16,
+      "dimensionPixels": [384, 384],
+      "emptyFrameCount": 0,
+      "outputEdgeTouchCount": 0,
+      "validatedBy": "build_motion_preview.py"
+    },
+    "groundedSingleBodyScaleThresholdsApplicable": false,
+    "reason": "paired composite contains two fighters, prop, gust and an intentionally airborne target trajectory"
+  },
+  "preview": {
+    "cadenceMilliseconds": [100, 67, 50, 67, 100, 83, 50, 83, 67, 83, 50, 67, 83, 83, 133, 100],
+    "cadenceApproximateSimulationTicks": 76,
+    "gifPath": "preview/full-chain-v005.gif",
+    "gifSha256": "sha256:39e07f5679f10d5308d84b06e446401a06c1cc36592688fcd520c65e416c1cef",
+    "contactSheetPath": "preview/full-chain-v005-contact-sheet.png",
+    "contactSheetSha256": "sha256:8958ffec572186af13bfd8adf5a6a786e1ae78c101ae4ae3a0cc6c86bfd7811e",
+    "transparentSheetPath": "preview/full-chain-v005-transparent-sheet.png",
+    "transparentSheetSha256": "sha256:6bea34a9350c22e357ec35b33ff69ed0727b4278ab206d98e4342fe473b21583",
+    "gameplayTimingAuthority": false
+  },
+  "artReview": {
+    "status": "pending_user_full_chain_motion_review",
+    "passed": false,
+    "positiveObservations": [
+      "target no longer resets to neutral between Basic 1, Basic 2 and Basic 3",
+      "fan lifecycle reads from hip to handheld use, planted base, remote activation and return to hip",
+      "Basic 3 target trajectory reads contact to grounded skid to short lift to landing/stagger",
+      "no mannequin or jointed body is present"
+    ],
+    "knownRisks": [
+      "bridge frame 8 was generated separately after whole-sheet edits repeatedly omitted one required subject, so rendering density and exact pose interpolation need human cleanup",
+      "fan fold/reel transition from frame 15 to 16 remains compressed and needs a dedicated prop layer before production",
+      "hit, block and whiff production branches remain ungenerated; this composite shows the confirmed-hit branch only",
+      "paired storyboard is not a reusable runtime sheet and must be decomposed after motion approval"
+    ],
+    "reviewQuestions": [
+      "Does Basic 1 -> Basic 2 -> Basic 3 read as one continuous gadget sequence rather than three unrelated attacks?",
+      "Does frame 8 now clearly contain attacker, planted fan/cable and low-buckled target at once?",
+      "Does the target reaction progress naturally through contact, skid, short lift, landing and stagger without teleporting?",
+      "Is the short lift strong enough for a combo finisher without reading as an exaggerated launcher?"
+    ]
+  },
+  "approval": {
+    "artMotion": "pending",
+    "technicalCompositeContainment": "passed_selected_frames",
+    "humanPaintOver": "pending",
+    "productionLayerSeparation": "pending",
+    "hitBlockWhiffBranches": "pending",
+    "runtimeImport": "not_authorized",
+    "ship": "blocked"
+  }
+}

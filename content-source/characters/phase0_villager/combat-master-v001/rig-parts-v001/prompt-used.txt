@@ -1,0 +1,18 @@
+Derive a reusable 2D skeletal-rig parts kit from combat-master v002. Keep the exact same identity, clothing, proportions, pixel density, palette language, outlines, and lighting.
+
+Create exactly a 3-row by 4-column grid with one isolated semantic part per invisible cell:
+
+1. head plus neck, screen-right side profile
+2. shirt-covered torso
+3. black-trouser pelvis/hips
+4. shirt collar/front-placket overlay
+5. near upper arm plus sleeve
+6. near forearm plus complete hand
+7. far upper arm plus sleeve
+8. far forearm plus complete hand
+9. near thigh
+10. near lower leg plus shoe
+11. far thigh
+12. far lower leg plus shoe
+
+Keep every part at one consistent source scale and orientation, centered with generous padding and hidden overlap fill at joints. Near parts use the brighter near-side ramp; far parts are subtly darker. Use a perfectly flat solid #FF00FF background. No assembled character, grid lines, labels, text, shadows, duplicates, missing hands or shoes, weapon, prop, VFX, animation pose, blur, micro-noise, or watermark.

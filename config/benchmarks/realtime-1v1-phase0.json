@@ -1,0 +1,84 @@
+{
+  "$schema": "../schemas/realtime-benchmark-plan.schema.json",
+  "schemaVersion": 1,
+  "benchmarkId": "benchmark.realtime_1v1.phase0.v1",
+  "status": "proposed",
+  "owner": "combat-network",
+  "featureSpec": "docs/features/combat/realtime-1v1-vertical-slice.md",
+  "candidates": [
+    {
+      "candidateId": "network.fishnet-tugboat",
+      "adapter": "FishNet with Tugboat transport",
+      "topology": "dedicated_server",
+      "packageVersion": null,
+      "licenseCostEvidence": null
+    },
+    {
+      "candidateId": "network.photon-fusion-server",
+      "adapter": "Photon Fusion Server Mode",
+      "topology": "server_mode",
+      "packageVersion": null,
+      "licenseCostEvidence": null
+    }
+  ],
+  "workload": {
+    "playersPerMatch": 2,
+    "simulationTickHz": 60,
+    "stateSendRateHz": 20,
+    "simulatedPlayersPerProcess": [2, 16, 64],
+    "arenaPackingTargets": [1, 8, 16, 32],
+    "lifecycleMatches": 1000,
+    "soakMinutes": [30, 120, 480],
+    "targetClients": ["windows_development", "android_mid_range"],
+    "targetServer": "linux_dedicated_server"
+  },
+  "networkMatrix": {
+    "cartesianProduct": true,
+    "rttMs": [0, 20, 80, 150],
+    "jitterMs": [0, 10, 30],
+    "packetLossPercent": [0, 1, 3],
+    "reconnectCases": ["brief_transport_drop", "mobile_background_resume", "server_drain_no_new_match"]
+  },
+  "measurements": [
+    "client_input_to_local_feedback_ms",
+    "server_tick_duration_p50_p95_p99_ms",
+    "state_correction_rate_and_magnitude",
+    "permanent_desync_count",
+    "bandwidth_up_down_per_player_kbps",
+    "server_cpu_memory_per_arena",
+    "memory_growth_after_match_lifecycle",
+    "reconnect_success_and_time_ms",
+    "implementation_time_and_framework_specific_code",
+    "estimated_cost_per_1000_matches"
+  ],
+  "acceptance": {
+    "permanentDesyncCountMax": 0,
+    "serverTickP99MsMax": 16.67,
+    "clientFpsP95Min": 60,
+    "memoryGrowthPercentMaxAfterLifecycle": 5,
+    "correctionP95WorldUnitsMax": null,
+    "bandwidthPerPlayerKbpsMax": null,
+    "costPer1000MatchesUsdMax": null,
+    "qualitativeControlGate": "Không chờ RTT cho local feedback; 80 ms/1% loss không gây correction nhìn thấy thường xuyên, 150 ms vẫn điều khiển được.",
+    "mustLockBeforeExecution": [
+      "exact package versions and license evidence",
+      "correction threshold from local feel calibration",
+      "bandwidth budget from hosting assumption",
+      "cost budget from Phase 1 forecast",
+      "Android mid-range device model and thermal test duration"
+    ]
+  },
+  "manualExecution": {
+    "userAuthorizationRequired": true,
+    "autoInstallPackages": false,
+    "autoRunUnity": false,
+    "autoProvisionPaidService": false
+  },
+  "outputs": [
+    "completed realtime benchmark scorecard per candidate",
+    "raw metrics and log artifact hashes",
+    "same-profile gameplay captures",
+    "dependency and framework-specific-code diff",
+    "ADR-0002 decision update"
+  ]
+}

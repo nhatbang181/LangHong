@@ -1,0 +1,22 @@
+{
+  "name": "LangHong.LiveOpsProgression.Tests",
+  "rootNamespace": "LangHong.LiveOpsProgression.Tests",
+  "references": [
+    "LangHong.Foundation.DomainPrimitives",
+    "LangHong.LiveOpsProgression.Domain"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

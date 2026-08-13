@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "selectionId": "gio-vuong.attack-1-v1.reference-selection",
+  "queryId": "gio-vuong.attack-1-v1",
+  "decision": "SELECTED_FOR_ROUGH",
+  "primary": { "id": "motionref.user-batch-005.action-sheets-018-orange-haired-martial-artist-action-sheet", "path": "references/art-ai/motion-library/user-batch-005/action-sheets/018-orange-haired-martial-artist-action-sheet.png", "role": "open_palm_startup_release", "reason": "Highest-ranked exact match with readable grounded weight shift and straight force line." },
+  "secondary": [],
+  "roles": { "bodyMechanics": "primary", "timing": "storyboard-authored", "contact": "primary", "recovery": "storyboard-authored", "propOrFx": null },
+  "learn": ["rear-foot load", "short horizontal palm force", "guarding rear hand"],
+  "doNotCopy": ["identity", "outfit", "source proportions", "incomplete source recovery"],
+  "rejectedCandidates": [],
+  "approvedBy": "user-data-priority-direction",
+  "approvedAt": "2026-08-10"
+}
